@@ -4,8 +4,8 @@ import { notFound } from "next/navigation";
 import { db } from "@/src/lib/firebase";
 import { collection, query, where, getDocs } from "firebase/firestore";
 
-// 👉 Forces Next.js to ALWAYS fetch live data from the database
-export const dynamic = "force-dynamic";
+// Cache product pages at the edge for 1 hour (ISR) instead of invoking serverless on every hit
+export const revalidate = 3600;
 
 // --- SMART TEXT PARSER FUNCTION ---
 // Converts **text** to bold and [text](url) to blue hoverable links as HTML strings

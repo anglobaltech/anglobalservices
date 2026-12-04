@@ -798,55 +798,55 @@ export default function Footer() {
               </h3>
               <ul className="space-y-4 text-[15px] font-bold text-gray-950">
                 <li>
-                  <Link href="/" className="flex items-center gap-2 hover:text-[#0075B6] transition-colors group">
+                  <Link href="/" prefetch={false} className="flex items-center gap-2 hover:text-[#0075B6] transition-colors group">
                     <ChevronRight className="w-4 h-4 text-[#0075B6] group-hover:translate-x-1 transition-transform" strokeWidth={3} />
                     Home
                   </Link>
                 </li>
                 <li>
-                  <Link href="/aboutus" className="flex items-center gap-2 hover:text-[#0075B6] transition-colors group">
+                  <Link href="/aboutus" prefetch={false} className="flex items-center gap-2 hover:text-[#0075B6] transition-colors group">
                     <ChevronRight className="w-4 h-4 text-[#0075B6] group-hover:translate-x-1 transition-transform" strokeWidth={3} />
                     About Us
                   </Link>
                 </li>
                 <li>
-                  <Link href="/bis-certification" className="flex items-center gap-2 hover:text-[#0075B6] transition-colors group">
+                  <Link href="/bis-certification" prefetch={false} className="flex items-center gap-2 hover:text-[#0075B6] transition-colors group">
                     <ChevronRight className="w-4 h-4 text-[#0075B6] group-hover:translate-x-1 transition-transform" strokeWidth={3} />
                     BIS Certification
                   </Link>
                 </li>
                 <li>
-                  <Link href="/laboratory-equipment-and-setup-services" className="flex items-center gap-2 hover:text-[#0075B6] transition-colors group">
+                  <Link href="/laboratory-equipment-and-setup-services" prefetch={false} className="flex items-center gap-2 hover:text-[#0075B6] transition-colors group">
                     <ChevronRight className="w-4 h-4 text-[#0075B6] group-hover:translate-x-1 transition-transform" strokeWidth={3} />
                     Laboratory Setup
                   </Link>
                 </li>
                 <li>
-                  <Link href="/food-ingredients" className="flex items-center gap-2 hover:text-[#0075B6] transition-colors group">
+                  <Link href="/food-ingredients" prefetch={false} className="flex items-center gap-2 hover:text-[#0075B6] transition-colors group">
                     <ChevronRight className="w-4 h-4 text-[#0075B6] group-hover:translate-x-1 transition-transform" strokeWidth={3} />
                     Food Ingredients
                   </Link>
                 </li>
                 <li>
-                  <Link href="/it-services-and-solutions" className="flex items-center gap-2 hover:text-[#0075B6] transition-colors group">
+                  <Link href="/it-services-and-solutions" prefetch={false} className="flex items-center gap-2 hover:text-[#0075B6] transition-colors group">
                     <ChevronRight className="w-4 h-4 text-[#0075B6] group-hover:translate-x-1 transition-transform" strokeWidth={3} />
                     IT Services
                   </Link>
                 </li>
                 <li>
-                  <Link href="/student-panel" className="flex items-center gap-2 hover:text-[#0075B6] transition-colors group">
+                  <Link href="/student-panel" prefetch={false} className="flex items-center gap-2 hover:text-[#0075B6] transition-colors group">
                     <ChevronRight className="w-4 h-4 text-[#0075B6] group-hover:translate-x-1 transition-transform" strokeWidth={3} />
                     Student Panel
                   </Link>
                 </li>
                 <li>
-                  <Link href="/contact-us" className="flex items-center gap-2 hover:text-[#0075B6] transition-colors group">
+                  <Link href="/contact-us" prefetch={false} className="flex items-center gap-2 hover:text-[#0075B6] transition-colors group">
                     <ChevronRight className="w-4 h-4 text-[#0075B6] group-hover:translate-x-1 transition-transform" strokeWidth={3} />
                     Contact Us
                   </Link>
                 </li>
                 <li>
-                  <Link href="/term-conditions" className="flex items-center gap-2 hover:text-[#0075B6] transition-colors group">
+                  <Link href="/term-conditions" prefetch={false} className="flex items-center gap-2 hover:text-[#0075B6] transition-colors group">
                     <ChevronRight className="w-4 h-4 text-[#0075B6] group-hover:translate-x-1 transition-transform" strokeWidth={3} />
                     Terms & Condition
                   </Link>

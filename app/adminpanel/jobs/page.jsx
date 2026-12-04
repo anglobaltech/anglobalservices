@@ -276,6 +276,7 @@ export default function JobsList() {
           <div className="flex items-center gap-3">
             <Link
               href="/careers"
+              prefetch={false}
               target="_blank"
               className="inline-flex items-center gap-2 bg-white text-gray-700 hover:text-[#0072b1] border border-gray-200 font-bold px-4 py-3 rounded-xl shadow-sm hover:border-[#0072b1]/40 transition-all text-sm"
             >
@@ -505,6 +506,7 @@ export default function JobsList() {
                       {/* View on website */}
                       <Link
                         href={`/careers#job-${job.id}`}
+                        prefetch={false}
                         target="_blank"
                         className="p-2.5 rounded-xl text-gray-600 hover:text-[#0072b1] hover:bg-blue-50 transition-all border border-gray-200/80 shadow-xs"
                         title="View on Careers Page"
