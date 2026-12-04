@@ -128,6 +128,33 @@ const nextConfig = {
       { source: "/lab_servces", destination: "/laboratory-equipment-and-setup-services", permanent: true }
     ];
   },
+  async headers() {
+    return [
+      {
+        source: "/adminpanel",
+        headers: [
+          { key: "X-Robots-Tag", value: "noindex, nofollow, noarchive" },
+          { key: "Cache-Control", value: "private, no-store, max-age=0" },
+        ],
+      },
+      {
+        source: "/adminpanel/:path*",
+        headers: [
+          { key: "X-Robots-Tag", value: "noindex, nofollow, noarchive" },
+          { key: "Cache-Control", value: "private, no-store, max-age=0" },
+        ],
+      },
+      {
+        source: "/:all*(png|jpg|jpeg|webp|gif|svg|ico|woff|woff2|pdf)",
+        headers: [
+          {
+            key: "Cache-Control",
+            value: "public, max-age=86400, stale-while-revalidate=604800",
+          },
+        ],
+      },
+    ];
+  },
 };
 
 export default nextConfig;

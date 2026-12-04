@@ -4,8 +4,8 @@ import { collection, getDocs, query, orderBy } from "firebase/firestore";
 import { blogs as staticBlogs } from "./blogData";
 import BlogList from "./BlogList";
 
-// Forces Next.js to fetch the live database so new blogs appear instantly!
-export const dynamic = "force-dynamic";
+// Cache blog listing at the edge for 1 hour (ISR) instead of hitting Firestore on every request
+export const revalidate = 3600;
 
 export const metadata = {
   title: "Blogs | AN Global Services",
