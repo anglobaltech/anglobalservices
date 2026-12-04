@@ -89,10 +89,13 @@ const baseUrl = 'https://www.anglobalservices.com'
 
   ]
 
+  const lastModified = new Date("2026-11-01T00:00:00.000Z");
+  const frequentPages = new Set(["", "blogs", "latest-notifications", "news-updates"]);
+
   return pages.map((page) => ({
     url: `${baseUrl}/${page}`,
-    lastModified: new Date(),
-    changeFrequency: 'daily',
-    priority: page === '' ? 1 : 0.8,
-  }))
+    lastModified,
+    changeFrequency: frequentPages.has(page) ? "weekly" : "monthly",
+    priority: page === "" ? 1 : 0.8,
+  }));
 }

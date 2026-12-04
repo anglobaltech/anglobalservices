@@ -5,7 +5,7 @@ export default function Header() {
     <header className="bg-white border-b border-gray-400 h-24">
       <div className="max-w-7xl mx-auto px-4 py-2 flex justify-between items-center">
         {/* Logo */}
-        <Link href="/" className="cursor-pointer">
+        <Link href="/" prefetch={false} className="cursor-pointer">
           <div className="flex items-center gap-2 lg:gap-3 h-full">
             <Image
               src="/company-logo.png"

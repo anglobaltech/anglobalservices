@@ -468,6 +468,7 @@ export default function CreateJob() {
         <div className="mb-8">
           <Link
             href="/adminpanel/jobs"
+            prefetch={false}
             className="inline-flex items-center gap-1.5 text-xs font-bold text-gray-500 hover:text-[#0072b1] mb-3 transition-colors"
           >
             <ArrowLeft size={14} /> Back to Job Openings
@@ -774,6 +775,7 @@ export default function CreateJob() {
             <div className="flex flex-col sm:flex-row items-center justify-between gap-4 pt-4">
               <Link
                 href="/adminpanel/jobs"
+                prefetch={false}
                 className="w-full sm:w-auto text-center px-6 py-3.5 rounded-xl border border-gray-200 bg-white hover:bg-gray-50 text-gray-700 font-bold text-sm shadow-sm transition-all"
               >
                 Cancel & Return

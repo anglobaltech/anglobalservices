@@ -3,7 +3,7 @@ import { collection, getDocs, query, orderBy } from "firebase/firestore";
 import { defaultJobs } from "@/data/defaultJobs";
 import CareersClient from "./CareersClient";
 
-export const dynamic = "force-dynamic";
+export const revalidate = 3600;
 
 export const metadata = {
   title: "Careers & Job Openings in Delhi NCR | Regulatory & BIS Compliance Jobs | AN Global Services",
