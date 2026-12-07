@@ -3,6 +3,7 @@
 import { useState, useEffect } from "react";
 import { collection, query, getDocs, orderBy, deleteDoc, doc } from "firebase/firestore";
 import { db } from "@/src/lib/firebase";
+import { revalidatePublishedContent } from "@/utils/revalidateContent";
 import { useRouter } from "next/navigation";
 
 export default function ProductsList() {
@@ -36,7 +37,12 @@ export default function ProductsList() {
   const executeDeleteProduct = async () => {
     if (!deleteModal.id) return;
     try {
+      const targetProduct = publishedProducts.find(product => product.id === deleteModal.id);
       await deleteDoc(doc(db, "isi_products", deleteModal.id));
+      await revalidatePublishedContent({
+        type: "product",
+        slugs: [targetProduct?.slug, deleteModal.id].filter(Boolean),
+      });
       setPublishedProducts(publishedProducts.filter(product => product.id !== deleteModal.id));
       setDeleteModal({ show: false, id: null, title: "" });
     } catch (err) {

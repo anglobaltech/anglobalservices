@@ -4,6 +4,7 @@ import { useState, useEffect } from "react";
 import { collection, addDoc, updateDoc, doc, serverTimestamp, getDoc, setDoc } from "firebase/firestore";
 import { ref, uploadBytes, getDownloadURL } from "firebase/storage";
 import { db, storage } from "@/src/lib/firebase"; 
+import { revalidatePublishedContent } from "@/utils/revalidateContent";
 import { useRouter, useSearchParams } from "next/navigation";
 
 export default function CreateBlog() {
@@ -282,10 +283,12 @@ export default function CreateBlog() {
 
       if (editingId) {
         await updateDoc(doc(db, "blogs", editingId), blogData);
+        await revalidatePublishedContent({ type: "blog", slugs: [slug, editingId] });
         setSuccessMsg("Blog updated successfully!");
       } else {
         blogData.createdAt = serverTimestamp();
         await setDoc(doc(db, "blogs", slug), blogData);
+        await revalidatePublishedContent({ type: "blog", slugs: [slug] });
         setSuccessMsg("Blog published successfully!");
       }
 
