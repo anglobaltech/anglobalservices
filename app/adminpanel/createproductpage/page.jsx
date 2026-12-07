@@ -4,6 +4,7 @@ import { useState, useEffect } from "react";
 import { collection, addDoc, updateDoc, doc, serverTimestamp, getDoc, setDoc } from "firebase/firestore";
 import { ref, uploadBytes, getDownloadURL } from "firebase/storage";
 import { db, storage } from "@/src/lib/firebase";
+import { revalidatePublishedContent } from "@/utils/revalidateContent";
 import { useRouter, useSearchParams } from "next/navigation";
 
 export default function Editor() {
@@ -328,10 +329,12 @@ export default function Editor() {
 
       if (editingId) {
         await updateDoc(doc(db, "isi_products", editingId), productData);
+        await revalidatePublishedContent({ type: "product", slugs: [slug, editingId] });
         setSuccessMsg("Product updated successfully!");
       } else {
         productData.createdAt = serverTimestamp();
         await setDoc(doc(db, "isi_products", slug), productData);
+        await revalidatePublishedContent({ type: "product", slugs: [slug] });
         setSuccessMsg("Product published successfully to live website!");
       }
 
