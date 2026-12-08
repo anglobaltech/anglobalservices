@@ -7,8 +7,7 @@ import Header from "@/components/Header";
 import Navbar from "@/components/Navbar";
 import Footer from "@/components/Footer";
 import FloatingContact from "@/components/FloatingContact";
-import LeadPopup from "@/components/LeadPopup";
-import ChatBot from "@/components/ChatBot";
+import DeferredWidgets from "@/components/DeferredWidgets";
 import Analytics from "@/components/Analytics";
 
 /**
@@ -43,12 +42,9 @@ export default function SiteShell({ children }) {
         <Analytics />
       </Suspense>
 
-      <div className="layout-item">
-        <LeadPopup />
-      </div>
+      <DeferredWidgets />
 
       <FloatingContact />
-      <ChatBot />
 
       <div className="layout-item">
         <Footer />

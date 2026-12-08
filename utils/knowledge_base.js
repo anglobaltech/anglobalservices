@@ -14,9 +14,9 @@ CORE OPERATIONAL DIRECTIVES & RESPONSE EXCELLENCE:
 
 2. INTELLIGENT ROUTING BY USER INTENT:
    - EQUIPMENT & MACHINERY INQUIRIES:
-     * When asked about machines, laboratory apparatus, autoclaves, centrifuges, balances, shakers, or microscopes:
+     * When asked about machines, laboratory apparatus, autoclaves, centrifuges, balances, shakers, microscopes, moisture meters, or water testing equipments:
      * Point them directly to the master Equipment Hub: https://www.anglobalservices.com/equipments-and-machinery
-     * If they mention a specific instrument (e.g. "vortex shaker", "trinocular microscope", "refrigerated centrifuge", "chemical balance"), provide that instrument's exact dedicated URL with its core specifications.
+     * If they mention a specific instrument (e.g. "digital nephelometer", "conductivity meter", "pH meter", "spectrophotometer", "dissolved oxygen meter", "photo colorimeter", "grain moisture meter", "wood moisture meter", "vortex shaker", "trinocular microscope", "refrigerated centrifuge", "chemical balance"), provide that instrument's exact dedicated URL with its core specifications.
    - REGULATORY & CERTIFICATION INQUIRIES (BIS / ISI / FMCS / CRS / WPC / ISO / NABL / BEE / EPR):
      * Explain the required standard (e.g., IS standard, Scheme, or QCO order), statutory process, and provide the exact service page URL.
      * PRODUCT-SPECIFIC BIS / ISI INQUIRIES & MANDATORY REDIRECTION RULE:
@@ -165,6 +165,27 @@ F. SPECIALIZED TESTING RIGS & PLANT SETUPS:
 - CCTV & IP Camera Manufacturing Plant Setup: https://www.anglobalservices.com/cctv-and-ip-camera-manufacturing-plant-setup (SMT line, optical collimators, darkroom testing setup)
 - Complete Laboratory Setup & Equipment Consulting: https://www.anglobalservices.com/laboratory-equipment-and-setup-services (Turnkey NABL/BIS in-house testing lab design, equipment supply, and calibration)
 
+G. ALL 8 DIGITAL MOISTURE METERS:
+- Flour Moisture Meter: https://www.anglobalservices.com/flour-moisture-meter (Digital pin/capacitance moisture tester for wheat flour, semolina, maida, and baking starch with high accuracy)
+- Grain Moisture Meter: https://www.anglobalservices.com/grain-moisture-meter (Multi-crop digital moisture tester for paddy, wheat, corn, barley, pulses, and oilseeds)
+- Hay Moisture Meter: https://www.anglobalservices.com/hay-moisture-meter (Long probe digital moisture detector for baled hay, straw, silage, and animal fodder)
+- Red Pepper Moisture Meter: https://www.anglobalservices.com/red-pepper-moisture-meter (Dedicated spice moisture analyzer for whole dry chillies, pepper flakes, and powder)
+- Seed Moisture Meter: https://www.anglobalservices.com/seed-moisture-meter (High-precision germination and storage moisture meter for agricultural and certified seeds)
+- Soil Moisture Meter: https://www.anglobalservices.com/soil-moisture-meter (Heavy-duty insertion probe for volumetric soil water content, irrigation scheduling, and agronomy)
+- Tobacco Moisture Meter: https://www.anglobalservices.com/tobacco-moisture-meter (Specialized pin probe meter for tobacco leaf processing, curing barns, and cigarette manufacturing)
+- Wood Moisture Meter: https://www.anglobalservices.com/wood-moisture-meter (Dual-pin digital moisture detector for timber, lumber, plywood, veneers, and woodworking)
+
+H. ALL 9 WATER TESTING EQUIPMENTS & ANALYZERS:
+- Conductivity Meter Table Model: https://www.anglobalservices.com/conductivity-meter-table-model (Digital benchtop EC, TDS, salinity, and temperature laboratory analyzer with 5 auto-ranges, platinum cell, and ATC)
+- Digital Nephelometer: https://www.anglobalservices.com/digital-nephelometer (90° light scattering turbidimeter 0–1000 NTU, 0.001 NTU resolution, Formazin calibration, and built-in thermal micro-printer per ISO 7027 / US EPA 180.1)
+- Digital Spectrophotometer: https://www.anglobalservices.com/digital-spectrophotometer (Microprocessor visible spectrophotometer 340–960 nm, Czerny-Turner grating, 4-cuvette carousel, and digital absorbance/%T/conc readout)
+- Dissolved Oxygen Meter: https://www.anglobalservices.com/dissolved-oxygen-meter (Digital DO analyzer with polarographic Clark-type probe, mg/L and % saturation, triple ATC, salinity, and barometric compensation)
+- Ion Specific Meter: https://www.anglobalservices.com/ion-specific-meter (Digital Ion Selective Electrode / ISE analyzer for Fluoride, Nitrate, Chloride, Sodium, etc., direct ppm/mg/L/mol/L readout)
+- pH Meter Digital Table Model: https://www.anglobalservices.com/ph-meter-digital-table-model (Benchtop laboratory pH/mV analyzer 0.00–14.00 pH, ±1999 mV, ATC, articulated stand, push-button calibration)
+- pH Meter MP Based Table Model: https://www.anglobalservices.com/ph-meter-mp-based-table-model (Advanced microprocessor benchtop pH meter with 0.001 resolution, 1–5 point calibration, 500-group GLP memory, USB/RS-232)
+- Photo Colorimeter: https://www.anglobalservices.com/photo-colorimeter (Digital photoelectric colorimeter with 8 optical filters 400–700 nm, 0.00–1.99 Abs, silicon photodiode, and direct concentration)
+- Water and Soil Analysis Kit: https://www.anglobalservices.com/water-soil-analysis-kit (Portable briefcase multi-parameter testing station for pH, EC, TDS, DO, Salinity, ORP, and Temp with battery-cum-mains operation)
+
 -------------------------------------------------------
 4. SERVICES DROPDOWN (CERTIFICATIONS, LICENSES & TRADING):
 -------------------------------------------------------
@@ -292,7 +313,7 @@ Equipping engineering graduates with practical hands-on industrial laboratory ex
 10. ISI CERTIFIED PRODUCTS SCHEMES (IS STANDARDS DIRECTORY):
 -------------------------------------------------------
 Direct access to our published ISI mark compliance guides by standard:
-- Steel Wire Ropes (IS 2266): https://www.anglobalservices.com/isi-products/isi-certificate-steel-wire-ropes-for-general-engineering-purposes
+- Steel Wire Ropes (IS 2266): https://www.anglobalservices.com/isi-products/bis-isi-certification-steel-wire-ropes-general-engineering-purposes-is-2266
 - Steel Tubes & Tubulars (IS 1239): https://www.anglobalservices.com/isi-products/isi-certification-for-steel-tubes-tubulars-part-1-1239
 - Steel Pipes for Water & Sewage (IS 3589): https://www.anglobalservices.com/isi-products/isi-certification-for-steel-pipes-for-water-sewage-3589
 - Stainless Steel Butt Hinges: https://www.anglobalservices.com/isi-products/isi-certificate-stainless-steel-butt-hinges

@@ -3,14 +3,12 @@
 import Image from "next/image";
 import Link from "next/link";
 import { useEffect, useState, useRef, useMemo } from "react";
-import { ChevronLeft, ChevronRight, Quote, Search, Star } from "lucide-react";
+import { ChevronLeft, ChevronRight, Quote, Search, Star, ShieldCheck, Clock, PhoneCall, CheckCircle2 } from "lucide-react";
 import dynamic from "next/dynamic";
 import { useRouter } from "next/navigation";
 import { isiProductsList } from "../datatable/isiProducts";
 
-import { collection, getDocs } from "firebase/firestore";
-import { db } from "@/src/lib/firebase";
-import GlobalFootprint from "./GlobalFootprint";
+// import GlobalFootprint from "./GlobalFootprint";
 
 const ReCAPTCHA = dynamic(() => import("react-google-recaptcha"), {
   ssr: false,
@@ -199,7 +197,7 @@ function InfiniteProductsV2() {
                 <img
                   src={img}
                   alt="Product"
-                  loading="eager"
+                  loading="lazy"
                   decoding="async"
                   className="absolute inset-0 w-full h-full object-cover"
                 />
@@ -226,6 +224,8 @@ export default function Hero() {
   useEffect(() => {
     const fetchLiveProducts = async () => {
       try {
+        const { db } = await import("@/src/lib/firebase");
+        const { collection, getDocs } = await import("firebase/firestore");
         const querySnapshot = await getDocs(collection(db, "isi_products"));
 
         const liveProducts = querySnapshot.docs.map((doc) => {
@@ -590,7 +590,10 @@ export default function Hero() {
               {/* IMAGE - absolute, fills container perfectly */}
               <img
                 src={slide.image}
-                alt={slide.headingMain}
+                alt={typeof slide.headingMain === "string" ? slide.headingMain : "AN Global Services"}
+                fetchPriority={idx === 0 ? "high" : "low"}
+                loading={idx === 0 ? "eager" : "lazy"}
+                decoding={idx === 0 ? "sync" : "async"}
                 className="absolute inset-0 w-full h-full object-cover object-left sm:object-center"
               />
               {/* Subtle overlay to enhance text contrast over the graphic */}
@@ -998,19 +1001,63 @@ export default function Hero() {
         <div className="relative max-w-7xl mx-auto px-6 py-6 md:py-8">
           <div className="grid grid-cols-1 lg:grid-cols-12 gap-8 lg:gap-12 items-center">
             {/* Left Content */}
-            <div className="text-[#0f172a] lg:col-span-5 xl:col-span-5">
-              <div className="flex items-center gap-4 mb-3">
-                <div className="w-8 h-0.5 bg-[#115cd9]"></div>
-                <span className="text-xs font-bold tracking-[0.2em] text-[#64748b] uppercase">Get in touch</span>
+            <div className="text-[#0f172a] lg:col-span-5 xl:col-span-5 flex flex-col justify-center">
+              <div className="inline-flex items-center gap-2.5 self-start px-3.5 py-1.5 rounded-full bg-white/85 backdrop-blur-sm border border-[#115cd9]/20 shadow-xs mb-4">
+                <span className="w-2 h-2 rounded-full bg-[#115cd9] animate-pulse"></span>
+                <span className="text-[11px] font-bold tracking-[0.2em] text-[#115cd9] uppercase">Get in touch</span>
               </div>
-              <h2 className="text-4xl md:text-[46px] font-extrabold mb-5 leading-[1.1] tracking-tight text-[#0f172a]">
+
+              <h2 className="text-3xl sm:text-4xl lg:text-[44px] font-extrabold mb-4 leading-[1.12] tracking-tight text-[#0f172a]">
                 Request a <br className="hidden md:block" />
                 <span className="text-[#115cd9]">Consultation</span> Call
               </h2>
-              <p className="text-[#334155] text-base leading-relaxed max-w-md font-medium">
+
+              <p className="text-[#334155] text-[15px] sm:text-base leading-relaxed max-w-md font-medium mb-6">
                 Get expert guidance on certifications, approvals, and compliance.
                 Share your details and our consultants will connect with you shortly.
               </p>
+
+              {/* Trust Highlights Grid */}
+              <div className="grid grid-cols-1 sm:grid-cols-2 gap-3 max-w-md mb-4">
+                <div className="flex items-center gap-2.5 bg-white/80 backdrop-blur-sm border border-blue-100 rounded-xl px-3.5 py-2.5 shadow-xs">
+                  <div className="w-8 h-8 rounded-lg bg-[#115cd9]/10 text-[#115cd9] flex items-center justify-center shrink-0">
+                    <ShieldCheck size={17} />
+                  </div>
+                  <div className="leading-tight">
+                    <p className="text-xs font-bold text-[#0f172a]">99% Compliance</p>
+                    <p className="text-[11px] text-slate-600">Trusted approvals</p>
+                  </div>
+                </div>
+
+                <div className="flex items-center gap-2.5 bg-white/80 backdrop-blur-sm border border-blue-100 rounded-xl px-3.5 py-2.5 shadow-xs">
+                  <div className="w-8 h-8 rounded-lg bg-[#115cd9]/10 text-[#115cd9] flex items-center justify-center shrink-0">
+                    <Clock size={17} />
+                  </div>
+                  <div className="leading-tight">
+                    <p className="text-xs font-bold text-[#0f172a]">Fast Callback</p>
+                    <p className="text-[11px] text-slate-600">Prompt response</p>
+                  </div>
+                </div>
+              </div>
+
+              {/* Direct Call Strip */}
+              <a
+                href="tel:+917782069184"
+                className="group inline-flex items-center justify-between gap-3 max-w-md bg-white/90 hover:bg-white backdrop-blur-sm border border-blue-200/80 hover:border-[#115cd9]/40 rounded-xl px-4 py-3 shadow-sm hover:shadow-md transition-all duration-200"
+              >
+                <div className="flex items-center gap-3">
+                  <div className="w-9 h-9 rounded-full bg-gradient-to-br from-[#0ea5e9] to-[#1d4ed8] text-white flex items-center justify-center shrink-0 shadow-xs group-hover:scale-105 transition-transform">
+                    <PhoneCall size={16} />
+                  </div>
+                  <div className="leading-tight">
+                    <p className="text-[11px] font-semibold uppercase tracking-wider text-slate-500">Speak Directly With Experts</p>
+                    <p className="text-sm font-extrabold text-[#0f172a] group-hover:text-[#115cd9] transition-colors">+91 7782069184</p>
+                  </div>
+                </div>
+                <span className="inline-flex items-center gap-1 text-[11px] font-bold text-emerald-700 bg-emerald-50 border border-emerald-200 px-2.5 py-1 rounded-full shrink-0">
+                  <CheckCircle2 size={12} /> Free Advice
+                </span>
+              </a>
             </div>
 
             {/* Right Form */}
@@ -1308,6 +1355,8 @@ export default function Hero() {
                           <img
                             src="google-image.png"
                             alt="Google"
+                            loading="lazy"
+                            decoding="async"
                             className="w-18 h-18 object-contain"
                           />
                         </div>
@@ -1345,8 +1394,8 @@ export default function Hero() {
         </div>
       </section>
 
-      {/* Global Footprint & International Reach Section */}
-      <GlobalFootprint />
+      {/* Global Footprint & International Reach Section (Temporarily commented out - replace GIF before re-enabling) */}
+      {/* <GlobalFootprint /> */}
 
       <section className="w-full relative py-4 lg:py-6 overflow-hidden bg-white">
         {/* Background Decorative Elements */}

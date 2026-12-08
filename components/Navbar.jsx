@@ -282,7 +282,6 @@ import { servicesMenu } from "@/data/services";
 import { testingMenu } from "@/data/testing";
 import { equipmentMenu } from "@/data/equipment";
 import { updatesMenu } from "@/data/updates";
-import { foodIngredients } from "@/data/foodIngredients";
 
 const foodMenu = [
   {

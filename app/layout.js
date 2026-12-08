@@ -61,33 +61,33 @@ export default function RootLayout({ children }) {
     `}
         </Script>
 
-        <Script
+        <script
           id="organization-schema"
           type="application/ld+json"
-          strategy="afterInteractive"
-        >
-          {JSON.stringify({
-            "@context": "https://schema.org",
-            "@type": "Organization",
-            name: "AN Global Services",
-            url: "https://www.anglobalservices.com",
-            alternateName: "AN Global Services",
-          })}
-        </Script>
+          dangerouslySetInnerHTML={{
+            __html: JSON.stringify({
+              "@context": "https://schema.org",
+              "@type": "Organization",
+              name: "AN Global Services",
+              url: "https://www.anglobalservices.com",
+              alternateName: "AN Global Services",
+            }),
+          }}
+        />
 
-        <Script
+        <script
           id="website-schema"
           type="application/ld+json"
-          strategy="afterInteractive"
-        >
-          {JSON.stringify({
-            "@context": "https://schema.org",
-            "@type": "WebSite",
-            name: "AN Global Services",
-            alternateName: "AN Global Services",
-            url: "https://www.anglobalservices.com",
-          })}
-        </Script>
+          dangerouslySetInnerHTML={{
+            __html: JSON.stringify({
+              "@context": "https://schema.org",
+              "@type": "WebSite",
+              name: "AN Global Services",
+              alternateName: "AN Global Services",
+              url: "https://www.anglobalservices.com",
+            }),
+          }}
+        />
       </head>
       <body className="antialiased">
         <SiteShell>{children}</SiteShell>

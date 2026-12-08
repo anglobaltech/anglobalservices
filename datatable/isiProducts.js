@@ -23,7 +23,6 @@ export const isiProductsList = [
     { sNo: 23, isNo: "IS 15644", name: "Safety of Electric Toys", slug: "isi-certificate-safety-of-electric-toys-15644" },
     { sNo: 24, isNo: "IS 12817", name: "Stainless Steel Butt Hinges", slug: "isi-certificate-stainless-steel-butt-hinges" },
     { sNo: 25, isNo: "IS 2082", name: "Electric Water Heaters", slug: "isi-certificate-stationary-storage-type-electric-water-heaters" },
-    { sNo: 26, isNo: "IS 2266", name: "Steel Wire Ropes", slug: "isi-certificate-steel-wire-ropes-for-general-engineering-purposes" },
     { sNo: 27, isNo: "IS 733", name: "Wrought Aluminium Bars and Rods", slug: "isi-certificate-wrought-aluminium-and-aluminium-alloy-bars-rods" },
     { sNo: 29, isNo: "IS 736", name: "Wrought Aluminium Plates", slug: "isi-certificate-wrought-aluminium-and-aluminium-alloy-plate" },
     { sNo: 30, isNo: "IS 739", name: "Wrought Aluminium Wires", slug: "isi-certificate-wrought-aluminum-and-aluminum-alloys-wire-for-general-engineering-purposes" },

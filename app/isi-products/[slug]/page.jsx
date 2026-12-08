@@ -1,11 +1,20 @@
 // app/isi-products/[slug]/page.jsx
+import { cache } from "react";
 import Image from "next/image";
 import { notFound } from "next/navigation";
 import { db } from "@/src/lib/firebase";
 import { collection, query, where, getDocs } from "firebase/firestore";
 
-// Cache product pages at the edge for 1 hour (ISR) instead of invoking serverless on every hit
-export const revalidate = 3600;
+// Cache with ISR (5 minutes) for fast TTFB while keeping DB updates fresh
+export const revalidate = 300;
+
+const getProductBySlug = cache(async (slug) => {
+  const productsRef = collection(db, "isi_products");
+  const q = query(productsRef, where("slug", "==", slug));
+  const querySnapshot = await getDocs(q);
+  if (querySnapshot.empty) return null;
+  return querySnapshot.docs[0].data();
+});
 
 // --- SMART TEXT PARSER FUNCTION ---
 // Converts **text** to bold and [text](url) to blue hoverable links as HTML strings
@@ -32,13 +41,10 @@ export async function generateMetadata({ params }) {
   const resolvedParams = await params;
   const currentSlug = resolvedParams.slug;
 
-  const productsRef = collection(db, "isi_products");
-  const q = query(productsRef, where("slug", "==", currentSlug));
-  const querySnapshot = await getDocs(q);
+  const product = await getProductBySlug(currentSlug);
 
-  if (querySnapshot.empty) return { title: "Product Not Found" };
+  if (!product) return { title: "Product Not Found" };
 
-  const product = querySnapshot.docs[0].data();
   const baseUrl = "https://www.anglobalservices.com";
 
   return {
@@ -74,15 +80,11 @@ export default async function DynamicProductPage({ params }) {
   const resolvedParams = await params;
   const currentSlug = resolvedParams.slug;
 
-  const productsRef = collection(db, "isi_products");
-  const q = query(productsRef, where("slug", "==", currentSlug));
-  const querySnapshot = await getDocs(q);
+  const product = await getProductBySlug(currentSlug);
 
-  if (querySnapshot.empty) {
+  if (!product) {
     return notFound();
   }
-
-  const product = querySnapshot.docs[0].data();
 
   const safeHeroImage = (typeof product.hero?.imageUrl === "string" && product.hero.imageUrl.trim() !== "") 
     ? product.hero.imageUrl 
