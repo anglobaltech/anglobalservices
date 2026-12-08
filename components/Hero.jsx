@@ -621,6 +621,7 @@ export default function Hero() {
                     >
                       <Link
                         href="/contact-us"
+                        prefetch={false}
                         className={slide.customButtons ?
                           "bg-[#0075B6] hover:bg-blue-700 text-white px-3 py-1 sm:px-1.5 sm:py-0.5 md:px-4 md:py-1.5 lg:px-4 lg:py-2 xl:px-5 xl:py-2.5 rounded md:rounded-lg font-medium transition-colors shadow-lg text-[12px] sm:text-[9px] md:text-xs lg:text-[13px] xl:text-[15px]"
                           : "bg-[#0075B6] hover:bg-blue-700 text-white px-3 py-1 sm:px-1.5 sm:py-0.5 md:px-4 md:py-1.5 lg:px-5 lg:py-2.5 xl:px-8 xl:py-4 rounded md:rounded-lg font-medium transition-colors shadow-lg text-[12px] sm:text-[9px] md:text-xs lg:text-[14px] xl:text-[18px]"
@@ -634,6 +635,7 @@ export default function Hero() {
                             <Link
                               key={btnIdx}
                               href={btn.link}
+                              prefetch={false}
                               className="bg-white/95 text-[#0075B6] hover:bg-white hover:text-blue-800 px-3 py-1 sm:px-1.5 sm:py-0.5 md:px-4 md:py-1.5 lg:px-4 lg:py-2 xl:px-5 xl:py-2.5 rounded md:rounded-lg font-semibold transition-all shadow-lg text-[12px] sm:text-[9px] md:text-xs lg:text-[13px] xl:text-[15px] cursor-pointer whitespace-nowrap"
                             >
                               {btn.text}
@@ -643,6 +645,7 @@ export default function Hero() {
                       ) : slide.exploreLink ? (
                         <Link
                           href={slide.exploreLink}
+                          prefetch={false}
                           className="bg-white/95 text-[#0075B6] hover:bg-white hover:text-blue-800 px-3 py-1 sm:px-1.5 sm:py-0.5 md:px-4 md:py-1.5 lg:px-5 lg:py-2.5 xl:px-8 xl:py-4 rounded md:rounded-md font-semibold transition-all shadow-lg text-[12px] sm:text-[9px] md:text-xs lg:text-[14px] xl:text-[18px] cursor-pointer"
                         >
                           Explore Services
@@ -822,6 +825,7 @@ export default function Hero() {
               <Link
                 key={index}
                 href={item.link}
+                prefetch={false}
                 className="group p-[2.5px] rounded-xl bg-gradient-to-br from-[#0a3d62] via-[#0072b1] to-[#48cae4] overflow-hidden relative transition-all duration-300 shadow-sm hover:shadow-md block"
               >
                 <div className="bg-white rounded-[9px] h-full w-full relative overflow-hidden">
@@ -907,6 +911,7 @@ export default function Hero() {
             <div className="flex justify-center md:justify-start lg:justify-center">
               <Link
                 href="/contact-us"
+                prefetch={false}
                 className="inline-flex items-center justify-center gap-2 sm:gap-2.5 md:gap-3 px-5 py-2.5 sm:px-6 sm:py-3 md:px-8 md:py-4 text-xs sm:text-sm md:text-base lg:text-lg font-black text-[#0a192f] uppercase tracking-wide bg-gradient-to-r from-[#e3b64c] via-[#ffe082] to-[#e3b64c] bg-[length:200%_auto] rounded-full shadow-[0_0_20px_rgba(227,182,76,0.3)] hover:shadow-[0_0_30px_rgba(227,182,76,0.6)] hover:-translate-y-1 hover:bg-[position:right_center] transition-all duration-300 group"
               >
                 Get Certified Today
@@ -1430,7 +1435,7 @@ export default function Hero() {
             </p>
 
             <div className="flex flex-col sm:flex-row items-center justify-center gap-4">
-              <Link href="/contact-us">
+              <Link href="/contact-us" prefetch={false}>
                 <button className="group relative inline-flex items-center justify-center px-10 py-4 text-base font-bold text-white transition-all duration-300 bg-gradient-to-r from-[#005f86] to-[#0077A8] border border-transparent rounded-full overflow-hidden hover:shadow-[0_0_25px_rgba(0,119,168,0.5)] hover:-translate-y-0.5 w-full sm:w-auto cursor-pointer">
                   <span className="absolute inset-0 w-full h-full -mt-1 rounded-lg opacity-30 bg-gradient-to-b from-transparent via-transparent to-black" />
                   <span className="relative flex items-center gap-2">

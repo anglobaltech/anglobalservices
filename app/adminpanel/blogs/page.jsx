@@ -3,6 +3,7 @@
 import { useState, useEffect } from "react";
 import { collection, query, getDocs, orderBy, deleteDoc, doc } from "firebase/firestore";
 import { db } from "@/src/lib/firebase";
+import { revalidatePublishedContent } from "@/utils/revalidateContent";
 import { useRouter } from "next/navigation";
 
 export default function BlogsList() {
@@ -28,7 +29,12 @@ export default function BlogsList() {
   const executeDeleteBlog = async () => {
     if (!deleteModal.id) return;
     try {
+      const targetBlog = publishedBlogs.find(blog => blog.id === deleteModal.id);
       await deleteDoc(doc(db, "blogs", deleteModal.id));
+      await revalidatePublishedContent({
+        type: "blog",
+        slugs: [targetBlog?.slug, deleteModal.id].filter(Boolean),
+      });
       setPublishedBlogs(publishedBlogs.filter(blog => blog.id !== deleteModal.id));
       setDeleteModal({ show: false, id: null, title: "" });
     } catch (err) {

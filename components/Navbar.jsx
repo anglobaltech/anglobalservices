@@ -687,6 +687,7 @@ function DesktopDropdown({
       {href ? (
         <Link
           href={href}
+          prefetch={false}
           className={`cursor-pointer flex items-center gap-1 transition-all duration-300 whitespace-nowrap ${currentButtonClass} ${currentIndicator}`}
         >
           {buttonContent}
@@ -800,6 +801,7 @@ function DesktopDropdown({
                                                   ? `/${sub2.slug}`
                                                   : `/services/${sub2.slug}`
                                               }
+                                              prefetch={false}
                                               onClick={() => setIsOpen(false)}
                                               className="block w-full"
                                             >
@@ -842,6 +844,7 @@ function DesktopDropdown({
                                         ? `/${sub.slug}`
                                         : `/services/${sub.slug}`
                                     }
+                                    prefetch={false}
                                     onClick={() => setIsOpen(false)}
                                     className="block w-full"
                                   >
@@ -882,6 +885,7 @@ function DesktopDropdown({
                         href={
                           item.root ? `/${item.slug}` : `/services/${item.slug}`
                         }
+                        prefetch={false}
                         onClick={() => setIsOpen(false)}
                         className="block w-full"
                       >
@@ -952,6 +956,7 @@ function MobileNestedAccordion({ item, close }) {
               ) : (
                 <Link
                   href={sub.root ? `/${sub.slug}` : `/services/${sub.slug}`}
+                  prefetch={false}
                   onClick={() => close(false)}
                   className="flex items-start gap-2 text-xs text-gray-300 hover:text-white"
                 >
@@ -1028,6 +1033,7 @@ function MobileAccordion({ title, menu, active, setActive, close, pathname }) {
                         href={
                           item.root ? `/${item.slug}` : `/services/${item.slug}`
                         }
+                        prefetch={false}
                         onClick={() => close(false)}
                         className="flex items-start gap-2 text-xs text-gray-200"
                       >
@@ -1054,6 +1060,7 @@ function NavLink({ href, label, pathname }) {
     <li>
       <Link
         href={href}
+        prefetch={false}
         className={`hover:text-black whitespace-nowrap transition-all duration-200 ${isActive ? "border-b-2 border-white pb-1 text-yellow-300" : ""}`}
       >
         {label}
@@ -1068,6 +1075,7 @@ function MobileLink({ href, label, close, pathname }) {
     <li className="border-b border-white/10">
       <Link
         href={href}
+        prefetch={false}
         onClick={() => close(false)}
         className={`block px-4 py-3 ${isActive ? "bg-[#0075B6]/40 text-yellow-300 border-l-4 border-yellow-300" : ""}`}
       >

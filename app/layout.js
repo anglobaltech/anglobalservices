@@ -1,14 +1,7 @@
 import "./globals.css";
 
-import TopBar from "@/components/TopBar";
-import Header from "@/components/Header";
-import Navbar from "@/components/Navbar";
-import Footer from "@/components/Footer";
-import FloatingContact from "@/components/FloatingContact";
-import DeferredWidgets from "@/components/DeferredWidgets";
 import Script from "next/script";
-import Analytics from "@/components/Analytics";
-import { Suspense } from "react";
+import SiteShell from "@/components/SiteShell";
 
 export const revalidate = 86400;
 
@@ -97,31 +90,7 @@ export default function RootLayout({ children }) {
         />
       </head>
       <body className="antialiased">
-        <div className="layout-item">
-          <TopBar />
-        </div>
-
-        <div className="layout-item bg-white relative z-50">
-          <Header />
-        </div>
-
-        <div className="layout-item">
-          <Navbar />
-        </div>
-
-        <main>{children}</main>
-
-        <Suspense fallback={null}>
-          <Analytics />
-        </Suspense>
-
-        <DeferredWidgets />
-
-        <FloatingContact />
-
-        <div className="layout-item">
-          <Footer />
-        </div>
+        <SiteShell>{children}</SiteShell>
       </body>
     </html>
   );

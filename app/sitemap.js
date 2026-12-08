@@ -7,6 +7,13 @@ export const revalidate = 3600;
 export default async function sitemap() {
   const baseUrl = "https://www.anglobalservices.com";
   const now = new Date();
+  const frequentPages = new Set([
+    "",
+    "blogs",
+    "latest-notifications",
+    "news-updates",
+    "careers",
+  ]);
 
   const staticRoutes = [
     "",
@@ -216,14 +223,14 @@ export default async function sitemap() {
     ]);
 
     isiSnap.forEach((doc) => {
-      const slug = doc.data()?.slug;
+      const slug = doc.data()?.slug?.replace(/^\//, "");
       if (slug && !redirectedSlugs.has(slug)) {
         routeSet.add(`isi-products/${slug}`);
       }
     });
 
     blogSnap.forEach((doc) => {
-      const slug = doc.data()?.slug;
+      const slug = doc.data()?.slug?.replace(/^\//, "");
       if (
         slug &&
         slug !== "bis-isi-mark-product-certification-guide" &&
@@ -233,13 +240,14 @@ export default async function sitemap() {
       }
     });
   } catch (err) {
-    console.error("Sitemap Firestore fetch warning:", err);
+    console.error("Sitemap Firestore fetch warning:", err?.message || err);
   }
 
   return Array.from(routeSet).map((page) => ({
     url: page ? `${baseUrl}/${page}` : baseUrl,
     lastModified: now,
-    changeFrequency: page === "" ? "daily" : "weekly",
+    changeFrequency:
+      page === "" ? "daily" : frequentPages.has(page) ? "weekly" : "monthly",
     priority: page === "" ? 1.0 : 0.8,
   }));
 }
