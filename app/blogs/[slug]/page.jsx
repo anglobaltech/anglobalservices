@@ -1,12 +1,21 @@
 // app/blogs/[slug]/page.jsx
+import { cache } from "react";
 import Image from "next/image";
 import Link from "next/link";
 import { notFound } from "next/navigation";
 import { db } from "@/src/lib/firebase";
 import { collection, query, where, getDocs } from "firebase/firestore";
 
-// Forces Next.js to fetch the live database so new blogs appear instantly!
-export const dynamic = "force-dynamic";
+// Cache with ISR (5 minutes) for fast TTFB while keeping DB updates fresh
+export const revalidate = 300;
+
+const getBlogBySlug = cache(async (slug) => {
+  const blogsRef = collection(db, "blogs");
+  const q = query(blogsRef, where("slug", "==", slug));
+  const querySnapshot = await getDocs(q);
+  if (querySnapshot.empty) return null;
+  return querySnapshot.docs[0].data();
+});
 
 // --- SMART TEXT PARSER FUNCTION ---
 // Converts **text** to bold and [text](url) to blue hoverable links as HTML strings
@@ -33,13 +42,10 @@ export async function generateMetadata({ params }) {
   const resolvedParams = await params;
   const currentSlug = resolvedParams.slug;
 
-  const blogsRef = collection(db, "blogs");
-  const q = query(blogsRef, where("slug", "==", currentSlug));
-  const querySnapshot = await getDocs(q);
+  const blog = await getBlogBySlug(currentSlug);
 
-  if (querySnapshot.empty) return { title: "Blog Not Found" };
+  if (!blog) return { title: "Blog Not Found" };
 
-  const blog = querySnapshot.docs[0].data();
   const baseUrl = "https://www.anglobalservices.com";
 
   // Strips HTML tags from intro for fallback description
@@ -73,15 +79,12 @@ export default async function DynamicBlogPage({ params }) {
   const resolvedParams = await params;
   const currentSlug = resolvedParams.slug;
 
-  const blogsRef = collection(db, "blogs");
-  const q = query(blogsRef, where("slug", "==", currentSlug));
-  const querySnapshot = await getDocs(q);
+  const blog = await getBlogBySlug(currentSlug);
 
-  if (querySnapshot.empty) {
+  if (!blog) {
     return notFound();
   }
 
-  const blog = querySnapshot.docs[0].data();
   const safeHeroImage = blog.heroImage || "/home-about.jpg";
 
   // FAQ Schema Generation (Good for SEO)

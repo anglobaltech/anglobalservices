@@ -1,10 +1,11 @@
 "use client";
 
 import { useState, useRef, useEffect } from "react";
-import { MessageCircle, X, Send, User, Bot, Loader2 } from "lucide-react";
+import { MessageCircle, X, Send, User, Bot, Loader2, Maximize2, Minimize2 } from "lucide-react";
 
 export default function ChatBot() {
   const [isOpen, setIsOpen] = useState(false);
+  const [isExpanded, setIsExpanded] = useState(false);
   const [messages, setMessages] = useState([
     { role: "model", text: "Hello! I am the AN Global Services assistant. How can I help you today?" }
   ]);
@@ -166,7 +167,7 @@ export default function ChatBot() {
     <>
       {/* Floating Button */}
       <button
-        onClick={() => setIsOpen(true)}
+        onClick={() => { setIsOpen(true); setIsExpanded(false); }}
         className={`fixed bottom-6 right-6 z-50 py-3 px-5 bg-[#0075B6] text-white rounded-full shadow-[0_10px_25px_-5px_rgba(0,117,182,0.5)] hover:scale-105 hover:bg-[#005a8f] transition-all duration-300 ease-in-out items-center gap-3 group cursor-pointer ${isOpen ? "hidden" : "flex"}`}
         aria-label="Open Chat"
       >
@@ -182,7 +183,14 @@ export default function ChatBot() {
 
       {/* Chat Window */}
       {isOpen && (
-        <div id="chatbot-window" className="fixed bottom-4 right-4 left-4 sm:left-auto sm:right-6 sm:bottom-6 z-50 w-auto sm:w-[400px] max-w-[420px] max-h-[600px] h-[80vh] bg-white rounded-2xl shadow-2xl flex flex-col overflow-hidden border border-gray-200 animate-in slide-in-from-bottom-5 overscroll-contain">
+        <div
+          id="chatbot-window"
+          className={`fixed bottom-4 right-4 left-4 sm:left-auto sm:right-6 sm:bottom-6 z-50 bg-white rounded-2xl shadow-2xl flex flex-col overflow-hidden border border-gray-200 animate-in slide-in-from-bottom-5 overscroll-contain transition-all duration-300 ease-in-out ${
+            isExpanded
+              ? "w-auto sm:w-[650px] max-w-[700px] max-h-[80vh] h-[80vh]"
+              : "w-auto sm:w-[400px] max-w-[420px] max-h-[600px] h-[80vh]"
+          }`}
+        >
           
           {/* Header */}
           <div className="bg-[#0075B6] p-4 flex justify-between items-center text-white">
@@ -190,13 +198,24 @@ export default function ChatBot() {
               <Bot size={24} />
               <h3 className="font-bold text-lg">Support Assistant</h3>
             </div>
-            <button 
-              onClick={() => setIsOpen(false)}
-              className="text-white/80 hover:text-white hover:bg-[#005a8f] p-1 rounded transition-colors cursor-pointer"
-              title="Close chat"
-            >
-              <X size={24} />
-            </button>
+            <div className="flex items-center gap-1">
+              {/* Expand / Collapse button */}
+              <button
+                onClick={() => setIsExpanded((prev) => !prev)}
+                className="text-white/80 hover:text-white hover:bg-[#005a8f] p-1 rounded transition-colors cursor-pointer"
+                title={isExpanded ? "Collapse chat" : "Expand chat"}
+                aria-label={isExpanded ? "Collapse chat" : "Expand chat"}
+              >
+                {isExpanded ? <Minimize2 size={20} /> : <Maximize2 size={20} />}
+              </button>
+              <button 
+                onClick={() => setIsOpen(false)}
+                className="text-white/80 hover:text-white hover:bg-[#005a8f] p-1 rounded transition-colors cursor-pointer"
+                title="Close chat"
+              >
+                <X size={24} />
+              </button>
+            </div>
           </div>
 
           {/* Messages Area Container */}

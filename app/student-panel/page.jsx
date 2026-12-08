@@ -2,11 +2,12 @@
 
 import { useState, useEffect } from "react";
 import Link from "next/link";
+import Image from "next/image";
 import { 
   Trees, Layers, Sofa, Droplets, Settings, Building2, Mountain, HardHat, Grid, X,
   CheckCircle2, FlaskConical, UserCheck, BookOpen, Factory, FileCheck2, MonitorPlay, 
   TrendingUp, Target, Users, BookMarked, Award, Activity, Smile, GraduationCap, Briefcase,
-  AlertCircle, Info, Cog, Zap, Cpu
+  AlertCircle, Info, Cog, Zap, Cpu, Mail, Phone
 } from "lucide-react";
 import EnrollmentModal from "./components/EnrollmentModal";
 
@@ -93,45 +94,97 @@ export default function StudentPanelPage() {
       </div>
 
       {/* ================= HERO SECTION ================= */}
-      <section 
-        className="relative w-full min-h-[70vh] lg:min-h-[80vh] flex flex-col justify-center py-20 md:py-28 bg-cover bg-center overflow-hidden"
-        style={{ backgroundImage: "url('/student-panel/student-panel-1.webp')" }}
-      >
-        <div className="absolute inset-0 bg-black/70"></div>
+      <section className="relative w-full bg-[#051c35] min-h-[calc(100vh-140px)] lg:min-h-[calc(100vh-177px)] flex items-center py-6 sm:py-8 lg:py-8 overflow-hidden">
+        <Image
+          src="/student-panel/student-panel-1.webp"
+          alt="AN Global Services Student Panel - NABL & BIS Standards Laboratory Material Testing and Free Student Training Program"
+          fill
+          priority
+          className="object-cover object-center brightness-110 contrast-105"
+        />
+        {/* Left-focused gradient overlay so text stays crisp while lab imagery shines clearly */}
+        <div className="absolute inset-0 bg-gradient-to-r from-[#04142b]/82 via-[#04142b]/45 to-[#04142b]/10" />
 
         <div className="relative z-10 max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 w-full">
-          <div className="max-w-3xl">
-            <h1 className="text-4xl md:text-5xl lg:text-6xl font-bold text-white leading-tight mb-4">
+          <div className="max-w-2xl lg:max-w-3xl">
+            {/* SEO Eyebrow Badge */}
+            <div className="inline-flex items-center gap-2 px-3.5 py-1.5 rounded-full bg-white/15 backdrop-blur-md border border-white/25 text-sky-100 text-[11px] sm:text-xs font-semibold tracking-wide mb-3 sm:mb-4 shadow-sm">
+              <GraduationCap size={15} className="text-[#00c3ff] shrink-0" />
+              <span>NABL &amp; BIS Standards-Aligned Laboratory Training • 100% Free Skill Certification</span>
+            </div>
+
+            <h1 className="text-2xl sm:text-3xl md:text-4xl lg:text-[44px] font-extrabold text-white leading-[1.15] tracking-tight drop-shadow-lg mb-3 sm:mb-4">
               Precision Testing for <br />
-              <span className="text-[#0075B6]">Construction Materials</span>
+              <span className="text-[#0075B6] bg-white/95 px-2.5 sm:px-3.5 py-0.5 sm:py-1 rounded-md sm:rounded-lg inline-block mt-1.5 sm:mt-2 text-lg sm:text-2xl md:text-3xl lg:text-[32px] shadow-md">
+                Construction Materials
+              </span>
             </h1>
             
-            <p className="text-gray-300 text-sm md:text-base lg:text-lg mb-8 leading-relaxed">
-              Trusted laboratory for comprehensive quality testing of <span className="font-semibold text-white">Wood, Plywood, Water, Furniture, Hinges, Cement, Aggregates, Soil & Concrete Paver Blocks.</span> Ensuring safety, durability, and compliance with national and international standards.
+            <p className="text-gray-100 text-xs sm:text-sm md:text-base lg:text-[16px] mb-4 sm:mb-5 leading-relaxed drop-shadow-sm max-w-2xl">
+              Trusted laboratory for comprehensive quality testing of <span className="font-semibold text-white">Wood, Plywood, Water, Furniture, Hinges, Cement, Aggregates, Soil &amp; Concrete Paver Blocks.</span> Ensuring safety, durability, and compliance with national and international standards.
             </p>
 
-            <div className="flex flex-wrap items-center gap-4 mb-12">
+            {/* SEO Keyword & Training Highlights */}
+            <div className="grid grid-cols-1 sm:grid-cols-2 gap-2.5 max-w-2xl mb-5">
+              <div className="flex items-center gap-2.5 px-3 py-2 rounded-lg bg-[#04142b]/45 backdrop-blur-sm border border-white/15 text-xs sm:text-[13px] text-gray-100">
+                <FlaskConical size={15} className="text-[#00c3ff] shrink-0" />
+                <span><strong className="text-white">IS-Code Testing:</strong> Mechanical, Electrical &amp; Civil Labs</span>
+              </div>
+              <div className="flex items-center gap-2.5 px-3 py-2 rounded-lg bg-[#04142b]/45 backdrop-blur-sm border border-white/15 text-xs sm:text-[13px] text-gray-100">
+                <CheckCircle2 size={15} className="text-emerald-400 shrink-0" />
+                <span><strong className="text-white">Hands-On Training:</strong> Calibrated Lab Instruments</span>
+              </div>
+              <div className="flex items-center gap-2.5 px-3 py-2 rounded-lg bg-[#04142b]/45 backdrop-blur-sm border border-white/15 text-xs sm:text-[13px] text-gray-100">
+                <Award size={15} className="text-amber-300 shrink-0" />
+                <span><strong className="text-white">QA/QC Readiness:</strong> ISO 17025 &amp; BIS Protocols</span>
+              </div>
+              <div className="flex items-center gap-2.5 px-3 py-2 rounded-lg bg-[#04142b]/45 backdrop-blur-sm border border-white/15 text-xs sm:text-[13px] text-gray-100">
+                <Briefcase size={15} className="text-sky-300 shrink-0" />
+                <span><strong className="text-white">Career Focus:</strong> Verified Training Certification</span>
+              </div>
+            </div>
+
+            <div className="flex flex-wrap items-center gap-3 sm:gap-4 mb-5">
               <Link 
                 href="/contact-us"
-                className="bg-[#0075B6] hover:bg-blue-700 text-white px-8 py-3 rounded-md font-medium transition-colors"
+                className="bg-[#0075B6] hover:bg-[#005a8f] text-white px-5 sm:px-7 py-2 sm:py-2.5 rounded-lg font-semibold text-xs sm:text-sm md:text-base shadow-lg transition-all"
               >
                 Contact Us
               </Link>
               <button 
                 onClick={() => setShowEnrollModal(true)}
-                className="bg-transparent border border-white text-white hover:bg-white hover:text-black px-8 py-3 rounded-md font-medium cursor-pointer hover:scale-105 transition-all"
+                className="bg-white/95 text-[#0075B6] hover:bg-white hover:text-blue-800 px-5 sm:px-7 py-2 sm:py-2.5 rounded-lg font-bold text-xs sm:text-sm md:text-base shadow-lg cursor-pointer hover:scale-[1.02] transition-all"
               >
                 Enroll Now
               </button>
             </div>
 
-            <div className="border border-white/20 bg-white/10 backdrop-blur-md p-6 rounded-xl max-w-2xl">
-              <h3 className="text-[#0075B6] text-xl font-bold mb-2">
-                A N Global Services Private Limited
-              </h3>
-              <p className="text-gray-300 text-sm leading-relaxed">
+            <div className="border border-white/20 bg-[#04142b]/60 backdrop-blur-md p-4 sm:p-5 rounded-xl shadow-xl max-w-2xl">
+              <div className="flex flex-wrap items-center justify-between gap-2 mb-1.5">
+                <h3 className="text-[#00c3ff] text-sm sm:text-base md:text-lg font-bold">
+                  A N Global Services Private Limited
+                </h3>
+                <span className="text-[10px] sm:text-[11px] font-semibold uppercase tracking-wider text-emerald-300 bg-emerald-500/15 border border-emerald-400/25 px-2.5 py-0.5 rounded-full">
+                  NABL &amp; BIS Testing Expertise
+                </span>
+              </div>
+              <p className="text-gray-100 text-xs sm:text-sm leading-relaxed mb-3">
                 Delivering reliable and accurate testing services for wood, plywood, water, furniture, cement, and construction materials. We help manufacturers and builders meet quality, safety, and compliance standards with complete confidence.
               </p>
+              <div className="flex flex-wrap items-center gap-4 sm:gap-6 pt-2.5 border-t border-white/10">
+                <a href="mailto:info@anglobalservices.com" className="flex items-center gap-2 text-xs sm:text-sm text-gray-100 hover:text-[#00c3ff] transition-colors">
+                  <span className="w-6 h-6 rounded-full bg-white/15 flex items-center justify-center text-[#00c3ff] shrink-0">
+                    <Mail size={13} />
+                  </span>
+                  <span>info@anglobalservices.com</span>
+                </a>
+                <a href="tel:+917782069184" className="flex items-center gap-2 text-xs sm:text-sm text-gray-100 hover:text-[#00c3ff] transition-colors">
+                  <span className="w-6 h-6 rounded-full bg-white/15 flex items-center justify-center text-[#00c3ff] shrink-0">
+                    <Phone size={13} />
+                  </span>
+                  <span>+91 7782069184</span>
+                </a>
+              </div>
             </div>
           </div>
         </div>

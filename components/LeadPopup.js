@@ -201,8 +201,6 @@
 
 import { useEffect, useState, useRef } from "react";
 import { usePathname } from "next/navigation"; // 1. Added this import
-import { doc, runTransaction, serverTimestamp } from "firebase/firestore";
-import { db } from "@/src/lib/firebase";
 
 import { FaUser, FaEnvelope, FaPhoneAlt, FaCommentDots, FaArrowRight } from "react-icons/fa";
 
@@ -313,6 +311,8 @@ export default function LeadPopup() {
     setLoading(true);
 
     try {
+      const { db } = await import("@/src/lib/firebase");
+      const { doc, runTransaction, serverTimestamp } = await import("firebase/firestore");
       const counterRef = doc(db, "counters", "enquiries");
       let enquiryId = "";
 

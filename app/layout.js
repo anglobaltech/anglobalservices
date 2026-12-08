@@ -5,8 +5,7 @@ import Header from "@/components/Header";
 import Navbar from "@/components/Navbar";
 import Footer from "@/components/Footer";
 import FloatingContact from "@/components/FloatingContact";
-import LeadPopup from "@/components/LeadPopup";
-import ChatBot from "@/components/ChatBot";
+import DeferredWidgets from "@/components/DeferredWidgets";
 import Script from "next/script";
 import Analytics from "@/components/Analytics";
 import { Suspense } from "react";
@@ -69,33 +68,33 @@ export default function RootLayout({ children }) {
     `}
         </Script>
 
-        <Script
+        <script
           id="organization-schema"
           type="application/ld+json"
-          strategy="afterInteractive"
-        >
-          {JSON.stringify({
-            "@context": "https://schema.org",
-            "@type": "Organization",
-            name: "AN Global Services",
-            url: "https://www.anglobalservices.com",
-            alternateName: "AN Global Services",
-          })}
-        </Script>
+          dangerouslySetInnerHTML={{
+            __html: JSON.stringify({
+              "@context": "https://schema.org",
+              "@type": "Organization",
+              name: "AN Global Services",
+              url: "https://www.anglobalservices.com",
+              alternateName: "AN Global Services",
+            }),
+          }}
+        />
 
-        <Script
+        <script
           id="website-schema"
           type="application/ld+json"
-          strategy="afterInteractive"
-        >
-          {JSON.stringify({
-            "@context": "https://schema.org",
-            "@type": "WebSite",
-            name: "AN Global Services",
-            alternateName: "AN Global Services",
-            url: "https://www.anglobalservices.com",
-          })}
-        </Script>
+          dangerouslySetInnerHTML={{
+            __html: JSON.stringify({
+              "@context": "https://schema.org",
+              "@type": "WebSite",
+              name: "AN Global Services",
+              alternateName: "AN Global Services",
+              url: "https://www.anglobalservices.com",
+            }),
+          }}
+        />
       </head>
       <body className="antialiased">
         <div className="layout-item">
@@ -116,12 +115,9 @@ export default function RootLayout({ children }) {
           <Analytics />
         </Suspense>
 
-        <div className="layout-item">
-          <LeadPopup />
-        </div>
+        <DeferredWidgets />
 
         <FloatingContact />
-        <ChatBot />
 
         <div className="layout-item">
           <Footer />

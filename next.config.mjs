@@ -72,6 +72,16 @@ const nextConfig = {
         destination: "blogs/bis-isi-mark-product-certificate-guide",
         permanent: true, 
       },
+      {
+        source: "/blogs/nabl-accreditation-consultant-india-iso-17025-iso-15189-laboratory-services",
+        destination: "/blogs/nabl-accreditation-consultant-india",
+        permanent: true,
+      },
+      {
+        source: "/nabl-accreditation-consultant-india-iso-17025-iso-15189-laboratory-services",
+        destination: "/blogs/nabl-accreditation-consultant-india",
+        permanent: true,
+      },
        {
         source: "/steel-products",
         destination: "/bis-isi-certification-metal-products",
@@ -95,6 +105,11 @@ const nextConfig = {
       {
         source: "/isi-products/isi-certificate-aluminium-and-aluminium-alloy-bare-foil-for-food-packaging",
         destination: "/isi-products/bis-isi-certification-aluminium-alloy-bare-foil-food-packaging-is-15392",
+        permanent: true,
+      },
+      {
+        source: "/isi-products/isi-certificate-steel-wire-ropes-for-general-engineering-purposes",
+        destination: "/isi-products/bis-isi-certification-steel-wire-ropes-general-engineering-purposes-is-2266",
         permanent: true,
       },
        {

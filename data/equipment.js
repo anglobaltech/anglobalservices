@@ -353,6 +353,57 @@ export const equipmentMenu = [
         ]
       },
       {
+        name: "Water Testing Equipments",
+        isSubMenu: true,
+        subItems: [
+          {
+            name: "Conductivity Meter Table Model",
+            slug: "conductivity-meter-table-model",
+            root: true,
+          },
+          {
+            name: "Digital Nephelometer",
+            slug: "digital-nephelometer",
+            root: true,
+          },
+          {
+            name: "Digital Spectrophotometer",
+            slug: "digital-spectrophotometer",
+            root: true,
+          },
+          {
+            name: "Dissolved Oxygen Meter",
+            slug: "dissolved-oxygen-meter",
+            root: true,
+          },
+          {
+            name: "Ion Specific Meter",
+            slug: "ion-specific-meter",
+            root: true,
+          },
+          {
+            name: "pH Meter Digital Table Model",
+            slug: "ph-meter-digital-table-model",
+            root: true,
+          },
+          {
+            name: "pH Meter MP Based Table Model",
+            slug: "ph-meter-mp-based-table-model",
+            root: true,
+          },
+          {
+            name: "Photo Colorimeter",
+            slug: "photo-colorimeter",
+            root: true,
+          },
+          {
+            name: "Water and Soil Analysis Kit",
+            slug: "water-soil-analysis-kit",
+            root: true,
+          },
+        ],
+      },
+      {
         name: "EQUIPMENT FOR SOLAR PANEL PRODUCT TESTING",
         slug: "eqipmentforsolar",
         root: true,
