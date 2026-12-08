@@ -2,7 +2,11 @@
 
 import Image from "next/image";
 import { useState } from "react";
-import ContactSlideForm from "./ContactSlideForm";
+import dynamic from "next/dynamic";
+
+const ContactSlideForm = dynamic(() => import("./ContactSlideForm"), {
+  ssr: false,
+});
 
 export default function FloatingContact() {
   const [open, setOpen] = useState(false);

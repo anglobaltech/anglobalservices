@@ -1,5 +1,6 @@
 import React from "react";
 import Link from "next/link";
+import Image from "next/image";
 import AboutServicesTabs from "@/components/AboutServicesTabs";
 export const metadata = {
   title:
@@ -94,39 +95,75 @@ export default function AboutPage() {
   return (
     <div className="min-h-screen bg-white">
       {/* Hero & Stats Section */}
-      <div
-        className="relative overflow-hidden text-white"
-        style={{
-          backgroundImage: "url('/about-us-dash-2.webp')",
-          backgroundSize: "100% 100%",
-          backgroundPosition: "center",
-          backgroundRepeat: "no-repeat",
-        }}
-      >
-        <div className="absolute inset-0 bg-[#020617]/30"></div>
+      <div className="relative min-h-[calc(100vh-140px)] lg:min-h-[calc(100vh-177px)] flex flex-col justify-between pt-4 pb-4 sm:pt-5 sm:pb-5 overflow-hidden text-white">
+        <Image
+          src="/about-us-dash-2-clean.jpg"
+          alt="About AN Global Services - BIS Certification, ISI Mark, FMCS & NABL Compliance Consultancy"
+          fill
+          priority
+          className="object-fill pointer-events-none brightness-[1.18] contrast-105"
+        />
+        <div className="absolute inset-0 bg-[radial-gradient(circle_at_center,rgba(2,6,23,0.28)_0%,rgba(2,6,23,0.02)_75%)]"></div>
         
-        <div className="relative z-10">
+        <div className="relative z-10 w-full flex-1 flex flex-col justify-evenly gap-4">
           {/* Header Content */}
-          <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 pt-28 pb-16 md:pt-28 md:pb-20 flex flex-col items-center">
+          <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 flex flex-col items-center text-center">
             
+            {/* SEO Eyebrow Badge */}
+            <div className="inline-flex items-center gap-2 px-4 py-1.5 rounded-full bg-[#072445]/65 backdrop-blur-md border border-cyan-400/35 text-cyan-200 text-[11px] sm:text-xs font-semibold tracking-wide mb-2.5 shadow-[0_0_20px_rgba(56,189,248,0.15)]">
+              <ShieldCheck size={15} className="text-[#38bdf8] shrink-0" />
+              <span>India&apos;s Leading Regulatory Compliance, BIS, ISI &amp; NABL Consultancy</span>
+            </div>
+
             {/* Top decorative line */}
-            <div className="flex items-center justify-center gap-1 mb-6">
+            <div className="flex items-center justify-center gap-1 mb-2">
               <div className="h-[1px] w-8 bg-cyan-400/50"></div>
               <div className="h-[2px] w-12 bg-cyan-400"></div>
               <div className="h-[1px] w-8 bg-cyan-400/50"></div>
             </div>
 
-            <div className="text-center">
-              <h1 className="text-3xl md:text-[50px] font-bold mb-4 tracking-tight text-white">
+            <div className="text-center max-w-4xl mx-auto">
+              <h1 className="text-3xl sm:text-4xl lg:text-[52px] font-extrabold mb-2 tracking-tight text-white leading-tight drop-shadow-md">
                 About <span className="text-[#38bdf8]">AN Global Services</span>
               </h1>
-              <p className="text-md md:text-[18px] text-gray-300 max-w-3xl mx-auto font-normal tracking-wide">
-                Your Trusted Partner in Industrial Certification & Compliance
+              <p className="text-sm sm:text-base md:text-[19px] text-cyan-100 max-w-3xl mx-auto font-medium tracking-wide mb-2.5">
+                Your Trusted Partner in Industrial Certification &amp; Compliance
+              </p>
+              <p className="text-xs sm:text-sm md:text-[15px] text-slate-100/95 max-w-4xl mx-auto leading-relaxed mb-4 drop-shadow-xs">
+                Headquartered in India and serving manufacturers across 50+ countries, AN Global Services delivers end-to-end <strong className="text-white font-semibold">BIS Certification, ISI Mark, CRS Registration, FMCS, Gold Hallmarking, WPC &amp; TEC Approval, EPR Authorization, NABL Accreditation</strong>, and turnkey testing laboratory setups with guaranteed regulatory accuracy.
               </p>
             </div>
 
+            {/* Core Practice Pills */}
+            <div className="flex flex-wrap items-center justify-center gap-2 max-w-3xl mx-auto mb-4">
+              {["BIS & ISI Mark", "CRS Registration", "FMCS Foreign Licensing", "NABL ISO 17025", "WPC & EPR Approval", "Turnkey Lab Setup"].map((tag) => (
+                <span
+                  key={tag}
+                  className="px-3 py-1 rounded-full bg-[#072445]/55 backdrop-blur-sm border border-cyan-400/25 text-[11px] sm:text-xs font-medium text-cyan-100"
+                >
+                  {tag}
+                </span>
+              ))}
+            </div>
+
+            {/* Action Buttons */}
+            <div className="flex flex-wrap items-center justify-center gap-3 sm:gap-4 mb-3">
+              <Link
+                href="/contact-us"
+                className="bg-[#0075B6] hover:bg-[#0ea5e9] text-white font-semibold px-6 py-2.5 rounded-lg shadow-[0_4px_20px_rgba(0,117,182,0.45)] transition-all text-xs sm:text-sm"
+              >
+                Contact Our Experts
+              </Link>
+              <Link
+                href="/bis-isi-mark-certification"
+                className="bg-[#072445]/60 hover:bg-[#072445]/80 text-white border border-white/25 font-semibold px-6 py-2.5 rounded-lg backdrop-blur-sm transition-all text-xs sm:text-sm"
+              >
+                Explore BIS &amp; ISI Services
+              </Link>
+            </div>
+
             {/* Bottom decorative line */}
-            <div className="flex items-center justify-center gap-1 mt-6">
+            <div className="flex items-center justify-center gap-1">
               <div className="h-[1px] w-8 bg-cyan-400/50"></div>
               <div className="h-[2px] w-12 bg-cyan-400"></div>
               <div className="h-[1px] w-8 bg-cyan-400/50"></div>
@@ -135,27 +172,27 @@ export default function AboutPage() {
           </div>
 
           {/* Stats Section */}
-          <div className="pb-20 md:pb-28">
+          <div>
             <div className="max-w-6xl mx-auto px-4 sm:px-6 lg:px-8">
-              <div className="grid grid-cols-2 md:grid-cols-4 gap-4 md:gap-6">
+              <div className="grid grid-cols-2 md:grid-cols-4 gap-3 sm:gap-4 md:gap-6">
                 {stats.map((stat, index) => (
                   <div 
                     key={index} 
-                    className="flex flex-col items-center justify-center bg-[#072445]/60 backdrop-blur-md rounded-xl py-8 px-4 border border-[#1e466b] shadow-[0_8px_32px_rgba(0,0,0,0.3)] relative overflow-hidden group hover:bg-[#0c3158]/80 transition-all duration-300"
+                    className="flex flex-col items-center justify-center bg-[#072445]/60 backdrop-blur-md rounded-xl py-6 sm:py-7 px-4 border border-[#1e466b] shadow-[0_8px_32px_rgba(0,0,0,0.3)] relative overflow-hidden group hover:bg-[#0c3158]/80 transition-all duration-300"
                   >
                     {/* Glowing bottom edge */}
                     <div className="absolute bottom-0 left-0 right-0 h-[3px] bg-[#38bdf8] shadow-[0_-5px_20px_rgba(56,189,248,0.7)] opacity-90"></div>
                     
-                    {/* Glowing top corners effect (optional subtlety) */}
+                    {/* Glowing top corners effect */}
                     <div className="absolute top-0 left-0 w-24 h-24 bg-[#38bdf8]/10 blur-3xl rounded-full"></div>
 
                     {/* Icon */}
-                    <div className="text-[#38bdf8] mb-4 drop-shadow-[0_0_8px_rgba(56,189,248,0.3)]">
+                    <div className="text-[#38bdf8] mb-3 drop-shadow-[0_0_8px_rgba(56,189,248,0.3)]">
                       {stat.icon}
                     </div>
 
                     {/* Number */}
-                    <div className="text-3xl md:text-[34px] font-bold text-white mb-2 leading-none">
+                    <div className="text-2xl sm:text-3xl md:text-[36px] font-bold text-white mb-1.5 leading-none">
                       {stat.number}
                     </div>
 
@@ -165,6 +202,19 @@ export default function AboutPage() {
                     </div>
                   </div>
                 ))}
+              </div>
+
+              {/* Bottom Accreditation & Reach Strip */}
+              <div className="mt-4 flex flex-wrap items-center justify-center gap-x-6 gap-y-2 text-[11px] sm:text-xs text-slate-200/95">
+                <span className="flex items-center gap-1.5">
+                  <CheckCircle size={13} className="text-[#38bdf8] shrink-0" /> End-to-End Documentation &amp; Lab Testing
+                </span>
+                <span className="flex items-center gap-1.5">
+                  <Globe size={13} className="text-[#38bdf8] shrink-0" /> Domestic &amp; Foreign Manufacturers (FMCS)
+                </span>
+                <span className="flex items-center gap-1.5">
+                  <Award size={13} className="text-[#38bdf8] shrink-0" /> Fast Approvals &amp; Turnkey Lab Setups
+                </span>
               </div>
             </div>
           </div>

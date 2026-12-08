@@ -464,6 +464,69 @@ const equipments = [
     category: "Moisture Meter",
     image: "/equipment/moisture-meter/wood-moisture-meter.webp",
     excerpt: "Dual-pin digital moisture detector for timber, lumber, plywood, and woodworking moisture verification."
+  },
+  {
+    title: "Conductivity Meter Table Model",
+    slug: "conductivity-meter-table-model",
+    category: "Water Testing",
+    image: "/equipment/water-testing-equipments/conductivity-meter-table-model.webp",
+    excerpt: "Digital benchtop conductivity, TDS, and salinity meter with automatic temperature compensation for laboratory and industrial water analysis."
+  },
+  {
+    title: "Digital Nephelometer",
+    slug: "digital-nephelometer",
+    category: "Water Testing",
+    image: "/equipment/water-testing-equipments/digital-nephelometer.webp",
+    excerpt: "Digital nephelometric turbidity meter (0–1000 NTU) using 90° scattered light detection for water clarity and suspended solids determination."
+  },
+  {
+    title: "Digital Spectrophotometer",
+    slug: "digital-spectrophotometer",
+    category: "Water Testing",
+    image: "/equipment/water-testing-equipments/digital-spectrophotometer.webp",
+    excerpt: "Microprocessor-based digital visible spectrophotometer (340–960 nm) with 4-cell holder for chemical, environmental, and water testing."
+  },
+  {
+    title: "Dissolved Oxygen Meter",
+    slug: "dissolved-oxygen-meter",
+    category: "Water Testing",
+    image: "/equipment/water-testing-equipments/dissolved-oxygen-meter.webp",
+    excerpt: "High-accuracy digital dissolved oxygen analyzer with automatic temperature, salinity, and barometric compensation for water and wastewater testing."
+  },
+  {
+    title: "Ion Specific Meter",
+    slug: "ion-specific-meter",
+    category: "Water Testing",
+    image: "/equipment/water-testing-equipments/ion-specific-meter.webp",
+    excerpt: "Microprocessor-based digital Ion Selective Electrode (ISE) meter with direct concentration readout (ppm, mg/L, mol/L), 2 to 5-point calibration, and ATC."
+  },
+  {
+    title: "pH Meter Digital Table Model",
+    slug: "ph-meter-digital-table-model",
+    category: "Water Testing",
+    image: "/equipment/water-testing-equipments/ph-meter-digital-table-model.webp",
+    excerpt: "Precision benchtop digital pH & mV analyzer (0.00–14.00 pH, ±1999.9 mV) with automatic temperature compensation (ATC) and articulated stand."
+  },
+  {
+    title: "pH Meter MP Based Table Model",
+    slug: "ph-meter-mp-based-table-model",
+    category: "Water Testing",
+    image: "/equipment/water-testing-equipments/ph-meter-mp-based-table-model.webp",
+    excerpt: "Advanced microprocessor-controlled benchtop pH & mV meter with 0.001 pH resolution, 5-point calibration, GLP data logging, and ATC."
+  },
+  {
+    title: "Photo Colorimeter",
+    slug: "photo-colorimeter",
+    category: "Water Testing",
+    image: "/equipment/water-testing-equipments/photo-colorimeter.webp",
+    excerpt: "High-stability digital photoelectric colorimeter with 8 optical filters (400–700 nm) for solution absorbance, transmittance, and concentration."
+  },
+  {
+    title: "Water and Soil Analysis Kit",
+    slug: "water-soil-analysis-kit",
+    category: "Water Testing",
+    image: "/equipment/water-testing-equipments/water-soil-analysis-kit.webp",
+    excerpt: "Portable multi-parameter field analysis kit testing pH, conductivity, TDS, DO, salinity, ORP, and temperature with battery-cum-mains operation."
   }
 ];
 
@@ -489,40 +552,53 @@ export default function EquipmentsAndMachinery() {
               {/* TEXT CONTENT LAYER */}
               <div className="col-start-1 row-start-1 relative z-10 w-full flex items-center">
                 <div className="w-full max-w-7xl 2xl:max-w-[1600px] mx-auto px-4 py-8 sm:py-1 md:px-4 md:py-1 xl:py-6 lg:px-8 2xl:px-12">
-                  <div className="w-full sm:w-[50%] md:w-[33%] lg:w-[31%] lg:-ml-4 lg:-mt-8 xl:-mt-8 2xl:mt-0 xl:w-[34%] xl:-ml-8 2xl:w-[30%] 2xl:-ml-0 xl:max-w-[650px] 2xl:max-w-[750px]">
+                  <div className="w-full sm:w-[50%] md:w-[36%] lg:w-[38.5%] lg:-ml-4 lg:-mt-8 xl:-mt-8 2xl:mt-0 xl:w-[38%] xl:-ml-8 2xl:w-[34%] 2xl:-ml-0 xl:max-w-[515px] 2xl:max-w-[610px]">
                     <h1 className="text-[26px] leading-tight sm:text-[14px] md:text-[18px] lg:text-[24px] xl:text-[36px] 2xl:text-[42px] font-black text-[#0a192f] md:leading-tight mb-3 sm:mb-1 md:mb-2 lg:mb-2 xl:mb-4 2xl:mb-6 tracking-tight">
-                      <span className="whitespace-normal sm:whitespace-nowrap">Premium Industrial</span> <br className="hidden sm:block" />
-                      <span className="text-[#0075B6] drop-shadow-sm bg-white/95 px-2 md:px-2 xl:px-3 2xl:px-4 py-1 md:py-1 xl:py-1.5 2xl:py-2 rounded md:rounded-lg inline-block mt-2 sm:mt-0.5 md:mt-1 lg:mt-1 xl:mt-2 2xl:mt-3 text-[14px] sm:text-[9px] md:text-[11px] lg:text-[16px] xl:text-[24px] 2xl:text-[30px] whitespace-normal sm:whitespace-nowrap border border-[#0075B6]/10">
-                        Equipments & Machinery
+                      <span className="whitespace-normal sm:whitespace-nowrap drop-shadow-xs">Premium Industrial</span> <br className="hidden sm:block" />
+                      <span className="relative inline-flex items-center bg-gradient-to-r from-white/95 via-white/90 to-sky-50/90 backdrop-blur-md px-2.5 sm:px-1.5 md:px-2 xl:px-3.5 2xl:px-4 py-1 sm:py-0.5 md:py-0.5 lg:py-1 xl:py-1.5 2xl:py-2 rounded-lg sm:rounded-md md:rounded-lg xl:rounded-xl mt-2 sm:mt-0.5 md:mt-1 lg:mt-1 xl:mt-2 2xl:mt-3 text-[14px] sm:text-[9px] md:text-[11px] lg:text-[16px] xl:text-[24px] 2xl:text-[30px] whitespace-normal sm:whitespace-nowrap border border-[#0075B6]/25 shadow-[0_4px_20px_-3px_rgba(0,117,182,0.22)]">
+                        <span className="bg-gradient-to-r from-[#0075B6] via-[#0085cc] to-[#005a8f] bg-clip-text text-transparent font-black drop-shadow-[0_1px_1px_rgba(0,117,182,0.15)]">
+                          Equipments & Machinery
+                        </span>
                       </span>
                     </h1>
 
-                    <p className="text-[#112340] font-bold text-[13px] sm:text-[7.5px] md:text-[10px] lg:text-[13px] xl:text-[15px] 2xl:text-[18px] mb-5 sm:mb-1.5 md:mb-3 lg:mb-3 xl:mb-6 2xl:mb-10 leading-relaxed sm:leading-tight md:leading-snug lg:leading-relaxed bg-white/70 border border-white/50 p-3 sm:p-1.5 md:p-2 lg:p-2 xl:px-4 xl:py-3 2xl:px-6 2xl:py-5 rounded-xl md:rounded-lg backdrop-blur-md shadow-sm inline-block w-full">
-                      Empower your production facility with our comprehensive range of state-of-the-art industrial machinery. We supply top-tier, globally certified testing and manufacturing equipment engineered for rigorous compliance, exceptional accuracy, uncompromised safety, and maximum operational efficiency across all major industrial sectors.
-                    </p>
+                    <div className="relative mb-5 sm:mb-1.5 md:mb-3 lg:mb-3 xl:mb-6 2xl:mb-10 w-full group">
+                      <div className="relative bg-transparent sm:bg-white/[0.04] hover:bg-white/[0.08] border border-white/60 sm:border-white/40 shadow-xs p-3 sm:p-1.5 md:p-2 lg:p-2.5 xl:px-4.5 xl:py-3.5 2xl:px-6 2xl:py-5 rounded-xl md:rounded-2xl transition-all duration-300 overflow-hidden border-l-3 sm:border-l-2 md:border-l-3 border-l-[#0075B6]">
+                        <div className="absolute top-0 inset-x-0 h-[2px] bg-gradient-to-r from-transparent via-[#0075B6]/30 to-transparent pointer-events-none"></div>
+                        <p className="text-slate-800 font-semibold sm:font-medium text-[13px] sm:text-[7.5px] md:text-[10px] lg:text-[13px] xl:text-[15px] 2xl:text-[17.5px] leading-relaxed sm:leading-tight md:leading-snug lg:leading-relaxed">
+                          Empower your production facility with our comprehensive range of state-of-the-art industrial machinery. We supply top-tier, globally certified testing and manufacturing equipment engineered for rigorous compliance, exceptional accuracy, uncompromised safety, and maximum operational efficiency across all major industrial sectors.
+                        </p>
+                      </div>
+                    </div>
 
-                    <div className="flex flex-row flex-nowrap items-center gap-2 sm:gap-1 md:gap-2 lg:gap-3 xl:gap-4 2xl:gap-6 mb-4 sm:mb-1.5 md:mb-3 lg:mb-3 xl:mb-6 2xl:mb-10 overflow-visible">
+                    <div className="flex flex-row flex-nowrap items-center gap-2 sm:gap-1 md:gap-2 lg:gap-3 xl:gap-4 2xl:gap-5 mb-4 sm:mb-1.5 md:mb-3 lg:mb-3 xl:mb-6 2xl:mb-10 overflow-visible">
                       <Link
                         href="/contact-us"
-                        className="bg-[#0a192f] hover:bg-[#112340] text-white flex items-center justify-center flex-1 sm:flex-none px-4 py-2 sm:px-1 sm:py-0.5 md:px-3 md:py-1.5 lg:px-4 lg:py-2 xl:px-6 xl:py-3 2xl:px-8 2xl:py-4 rounded md:rounded-md font-bold transition-colors shadow-lg text-[13px] sm:text-[8px] md:text-[10px] lg:text-[13px] xl:text-[16px] 2xl:text-[18px] whitespace-nowrap"
-                        style={{ minWidth: "120px" }}
+                        className="group bg-gradient-to-r from-[#0a192f] via-[#0f2d52] to-[#0075B6] hover:from-[#0075B6] hover:to-[#005a8f] text-white flex items-center justify-center gap-1 sm:gap-0.5 md:gap-1 lg:gap-1.5 flex-1 sm:flex-none px-4 py-2 sm:px-2 sm:py-0.5 md:px-3 md:py-1.5 lg:px-4.5 lg:py-2 xl:px-6 xl:py-3 2xl:px-8 2xl:py-3.5 rounded-lg md:rounded-xl font-bold transition-all duration-200 shadow-md shadow-blue-950/25 hover:shadow-cyan-600/30 hover:scale-[1.02] active:scale-[0.98] text-[13px] sm:text-[8px] md:text-[10px] lg:text-[13px] xl:text-[15px] 2xl:text-[17px] whitespace-nowrap border border-white/15"
                       >
-                        Contact Us
+                        <span>Contact Us</span>
+                        <ArrowRight className="w-3.5 h-3.5 sm:w-2 sm:h-2 md:w-2.5 md:h-2.5 lg:w-3.5 lg:h-3.5 xl:w-4 xl:h-4 group-hover:translate-x-0.5 transition-transform shrink-0" />
                       </Link>
                       <Link
                         href="#equipment-list"
-                        className="bg-white text-[#0075B6] border-2 border-[#0075B6] hover:bg-[#0075B6] hover:text-white flex items-center justify-center flex-1 sm:flex-none px-4 py-1.5 sm:px-1 sm:py-0 md:px-3 md:py-1 lg:px-4 lg:py-2 xl:px-6 xl:py-2.5 2xl:px-8 2xl:py-3.5 rounded md:rounded-md font-bold transition-all shadow-lg text-[13px] sm:text-[8px] md:text-[10px] lg:text-[13px] xl:text-[16px] 2xl:text-[18px] cursor-pointer whitespace-nowrap"
-                        style={{ minWidth: "120px" }}
+                        className="group bg-white/90 hover:bg-white text-[#0075B6] hover:text-[#005a8f] border border-[#0075B6]/30 hover:border-[#0075B6] backdrop-blur-md flex items-center justify-center gap-1 sm:gap-0.5 md:gap-1 lg:gap-1.5 flex-1 sm:flex-none px-4 py-2 sm:px-2 sm:py-0.5 md:px-3 md:py-1.5 lg:px-4.5 lg:py-2 xl:px-6 xl:py-3 2xl:px-8 2xl:py-3.5 rounded-lg md:rounded-xl font-bold transition-all duration-200 shadow-sm hover:shadow-md hover:scale-[1.02] active:scale-[0.98] text-[13px] sm:text-[8px] md:text-[10px] lg:text-[13px] xl:text-[15px] 2xl:text-[17px] cursor-pointer whitespace-nowrap"
                       >
-                        Explore Equipment
+                        <span>Explore Equipment</span>
                       </Link>
                     </div>
 
-                    <div className="flex flex-col gap-2 md:gap-1 lg:gap-2 xl:gap-3 2xl:gap-4">
-                      <div className="flex flex-wrap gap-2 sm:gap-1 md:gap-2 lg:gap-2 xl:gap-4 2xl:gap-5 text-[10px] sm:text-[7px] md:text-[8.5px] lg:text-[12px] xl:text-[14px] 2xl:text-[16px] text-[#0a192f] font-extrabold">
-                        <span className="flex items-center gap-0.5"><span className="text-[#0075B6] text-sm md:text-[10px] lg:text-[14px] xl:text-[18px] 2xl:text-[20px] leading-none mt-[-1px]">✔</span> High Precision</span>
-                        <span className="flex items-center gap-0.5"><span className="text-[#0075B6] text-sm md:text-[10px] lg:text-[14px] xl:text-[18px] 2xl:text-[20px] leading-none mt-[-1px]">✔</span> Globally Certified</span>
-                        <span className="flex items-center gap-0.5"><span className="text-[#0075B6] text-sm md:text-[10px] lg:text-[14px] xl:text-[18px] 2xl:text-[20px] leading-none mt-[-1px]">✔</span> Uncompromised Safety</span>
+                    <div className="flex flex-wrap items-center gap-1.5 sm:gap-1 md:gap-1.5 lg:gap-2 xl:gap-2.5">
+                      <div className="inline-flex items-center gap-1 sm:gap-0.5 md:gap-1 lg:gap-1.5 px-2.5 py-1 sm:px-1.5 sm:py-0.5 md:px-2 md:py-0.5 lg:px-2.5 lg:py-1 xl:px-3 xl:py-1.5 rounded-lg bg-white/85 hover:bg-white backdrop-blur-md border border-slate-200/90 shadow-[0_2px_8px_rgba(0,0,0,0.04)] text-slate-800 transition-all">
+                        <CheckCircle2 className="text-emerald-500 shrink-0 w-3.5 h-3.5 sm:w-2 sm:h-2 md:w-2.5 md:h-2.5 lg:w-3.5 lg:h-3.5 xl:w-4 xl:h-4" />
+                        <span className="text-[11px] sm:text-[7px] md:text-[8.5px] lg:text-[11.5px] xl:text-[13.5px] 2xl:text-[15px] font-bold text-slate-800 whitespace-nowrap">High Precision</span>
+                      </div>
+                      <div className="inline-flex items-center gap-1 sm:gap-0.5 md:gap-1 lg:gap-1.5 px-2.5 py-1 sm:px-1.5 sm:py-0.5 md:px-2 md:py-0.5 lg:px-2.5 lg:py-1 xl:px-3 xl:py-1.5 rounded-lg bg-white/85 hover:bg-white backdrop-blur-md border border-slate-200/90 shadow-[0_2px_8px_rgba(0,0,0,0.04)] text-slate-800 transition-all">
+                        <CheckCircle2 className="text-emerald-500 shrink-0 w-3.5 h-3.5 sm:w-2 sm:h-2 md:w-2.5 md:h-2.5 lg:w-3.5 lg:h-3.5 xl:w-4 xl:h-4" />
+                        <span className="text-[11px] sm:text-[7px] md:text-[8.5px] lg:text-[11.5px] xl:text-[13.5px] 2xl:text-[15px] font-bold text-slate-800 whitespace-nowrap">Globally Certified</span>
+                      </div>
+                      <div className="inline-flex items-center gap-1 sm:gap-0.5 md:gap-1 lg:gap-1.5 px-2.5 py-1 sm:px-1.5 sm:py-0.5 md:px-2 md:py-0.5 lg:px-2.5 lg:py-1 xl:px-3 xl:py-1.5 rounded-lg bg-white/85 hover:bg-white backdrop-blur-md border border-slate-200/90 shadow-[0_2px_8px_rgba(0,0,0,0.04)] text-slate-800 transition-all">
+                        <CheckCircle2 className="text-emerald-500 shrink-0 w-3.5 h-3.5 sm:w-2 sm:h-2 md:w-2.5 md:h-2.5 lg:w-3.5 lg:h-3.5 xl:w-4 xl:h-4" />
+                        <span className="text-[11px] sm:text-[7px] md:text-[8.5px] lg:text-[11.5px] xl:text-[13.5px] 2xl:text-[15px] font-bold text-slate-800 whitespace-nowrap">Uncompromised Safety</span>
                       </div>
                     </div>
                   </div>
@@ -545,7 +621,7 @@ export default function EquipmentsAndMachinery() {
           <EquipmentList equipments={equipments} />
         </div>
       </section>
-      
+
       {/* SEO Content Section */}
       <section className="bg-white py-16 border-t border-gray-100">
         <div className="max-w-7xl mx-auto px-6">

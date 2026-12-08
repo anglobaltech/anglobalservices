@@ -9,10 +9,14 @@ export const metadata = {
 export default function TestingToysPage() {
   return (
     <main className="w-full bg-white">
-      <section
-        className="relative w-full h-60 md:h-65 flex items-center justify-center"
-        style={{ backgroundImage: "url('/service/pages-of-services-dash-1.webp')", backgroundSize: "cover", backgroundPosition: "center" }}
-      >
+      <section className="relative w-full h-60 md:h-65 flex items-center justify-center overflow-hidden">
+        <Image
+          src="/service/pages-of-services-dash-1.webp"
+          alt="Toys Testing Services"
+          fill
+          priority
+          className="object-cover object-center"
+        />
         <div className="absolute inset-0 bg-[#0a3d62]/40" />
 
         <h1 className="relative z-10 text-white text-2xl md:text-4xl font-extrabold text-center px-4 leading-snug tracking-wide drop-shadow-[0_4px_4px_rgba(0,0,0,0.9)]">

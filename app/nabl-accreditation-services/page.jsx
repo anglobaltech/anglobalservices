@@ -53,10 +53,14 @@ export default function NABLAccreditationPage() {
         }}
       />
 
-      <section
-        className="relative w-full h-55 md:h-70 flex items-center justify-center"
-        style={{ backgroundImage: "url('/service/pages-of-services-dash-1.webp')", backgroundSize: "cover", backgroundPosition: "center" }}
-      >
+      <section className="relative w-full h-55 md:h-70 flex items-center justify-center overflow-hidden">
+        <Image
+          src="/service/pages-of-services-dash-1.webp"
+          alt="NABL Accreditation Services"
+          fill
+          priority
+          className="object-cover object-center"
+        />
         <div className="absolute inset-0 bg-[#0a3d62]/40" />
 
         <h1 className="relative z-10 text-white text-2xl md:text-4xl font-extrabold text-center uppercase px-4 leading-snug tracking-wide drop-shadow-[0_4px_4px_rgba(0,0,0,0.9)]">
