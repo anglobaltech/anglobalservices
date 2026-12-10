@@ -802,7 +802,7 @@ export default function Hero() {
                 img: "/services/nabl-certification-service.png",
                 link: "/nabl-accreditation-services",
               },
-              { img: "/services/bee.jpg", link: "/bee_services" },
+              { img: "/services/bee.jpg", link: "/bee-registration-services" },
               {
                 img: "/services/wpc-certification.png",
                 link: "/wpc-certification-services",
