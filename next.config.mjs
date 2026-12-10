@@ -140,7 +140,9 @@ const nextConfig = {
       { source: "/food-ingredients/mullins-whey-lactose-200-mesh-mullins-whey-inc-usa", destination: "/food-ingredients/mullins-whey-lactose-200-mesh", permanent: true },
       { source: "/food-ingredients/l-carnitine-base-hubei-grand-life-science-technology-co-ltd-china", destination: "/food-ingredients/l-carnitine-base", permanent: true },
       { source: "/food-ingredients/l-glutamine-xinjiang-fufeng-biotechnologies-co-ltd-china", destination: "/food-ingredients/l-glutamine", permanent: true },
-      { source: "/lab_servces", destination: "/laboratory-equipment-and-setup-services", permanent: true }
+      { source: "/lab_servces", destination: "/laboratory-equipment-and-setup-services", permanent: true },
+      { source: "/bee_services", destination: "/bee-registration-services", permanent: true },
+      { source: "/gem_services", destination: "/gem-registration-services", permanent: true }
     ];
   },
   async headers() {
