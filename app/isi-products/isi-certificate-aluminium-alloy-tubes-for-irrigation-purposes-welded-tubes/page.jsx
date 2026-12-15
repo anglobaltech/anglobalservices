@@ -5,7 +5,7 @@ export const revalidate = 86400;
 
 export const metadata = {
   title:
-    "BIS ISI Certification for Aluminium Alloy Tubes for Irrigation Purposes – Welded Tubes (IS 7092 Part 1:1992) | AN Global Services",
+    "BIS ISI Certification for Aluminium Alloy Tubes for Irrigation Purposes \u2013 Welded Tubes (IS 7092 Part 1:1992)",
 
   description:
     "Get BIS ISI Certification for Aluminium Alloy Tubes for Irrigation Purposes – Welded Tubes as per IS 7092 (Part 1):1992. Complete assistance for BIS documentation, product testing, factory inspection, and ISI license approval in India.",
@@ -52,6 +52,11 @@ export const metadata = {
   alternates: {
     canonical:
       "https://www.anglobalservices.com/isi-products/isi-certificate-aluminium-alloy-tubes-for-irrigation-purposes-welded-tubes",
+  },
+  twitter: {
+    card: "summary_large_image",
+    title: "BIS ISI Certification for Aluminium Alloy Tubes for Irrigation Purposes \u2013 Welded Tubes (IS 7092 Part 1:1992)",
+    description: "Get BIS ISI Certification for Aluminium Alloy Tubes for Irrigation Purposes \u2013 Welded Tubes as per IS 7092 (Part 1):1992. Complete assistance for BIS documentation, product testing, factory inspection, and ISI license approval in India.",
   },
 };
 

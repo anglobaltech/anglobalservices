@@ -1,15 +1,13 @@
 import Image from "next/image";
 import Link from "next/link";
-import Script from "next/script";
-
 export const revalidate = 86400;
 
 export const metadata = {
   title:
-    "BIS Certification in India – Schemes, Process, Documents & Validity | AN Global Services",
+    "BIS Certification in India – Schemes, Process, Documents & Validity",
 
   description:
-    "Get BIS Certification in India with AN Global Services. We assist manufacturers and importers with ISI Mark, FMCS, CRS Registration, and BIS Hallmarking – complete end-to-end support including documentation, testing, and BIS coordination.",
+    "Get BIS Certification in India with AN Global Services for ISI Mark, FMCS, CRS Registration & Hallmarking with complete testing and approval support.",
 
   keywords: [
     "BIS certification",
@@ -39,20 +37,32 @@ export const metadata = {
   ],
 
   alternates: {
-    canonical: "https://www.anglobalservices.com//bis-certification",
+    canonical: "https://www.anglobalservices.com/bis-certification",
   },
 
   robots: {
     index: true,
     follow: true,
   },
+  openGraph: {
+    title: "BIS Certification in India \u2013 Schemes, Process, Documents & Validity | AN Global Services",
+    description: "Get BIS Certification in India with AN Global Services for ISI Mark, FMCS, CRS Registration & Hallmarking with complete testing and approval support.",
+    url: "https://www.anglobalservices.com/bis-certification",
+    siteName: "AN Global Services",
+    locale: "en_IN",
+    type: "website",
+  },
+  twitter: {
+    card: "summary_large_image",
+    title: "BIS Certification in India \u2013 Schemes, Process, Documents & Validity",
+    description: "Get BIS Certification in India with AN Global Services for ISI Mark, FMCS, CRS Registration & Hallmarking with complete testing and approval support.",
+  },
 };
 
 export default function BISPage() {
   return (
     <main className="w-full">
-      <Script id="bis-schema" type="application/ld+json">
-        {JSON.stringify({
+      <script id="bis-schema" type="application/ld+json" dangerouslySetInnerHTML={{ __html: JSON.stringify({
           "@context": "https://schema.org",
           "@graph": [
             {
@@ -123,8 +133,7 @@ export default function BISPage() {
               ],
             },
           ],
-        })}
-      </Script>
+        }) }} />
 
       {/* Hero Banner */}
       <section className="relative w-full h-65 md:h-68">

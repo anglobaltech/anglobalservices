@@ -5,7 +5,7 @@ export const revalidate = 86400;
 
 export const metadata = {
   title:
-    "BIS ISI Certification for Wrought Aluminium and Aluminium Alloy Bars, Rods and Sections (IS 733:1983) | AN Global Services",
+    "BIS ISI Certification for Wrought Aluminium and Aluminium Alloy Bars, Rods and Sections (IS 733:1983)",
 
   description:
     "Get BIS ISI Certification for Wrought Aluminium and Aluminium Alloy Bars, Rods and Sections as per IS 733:1983. Complete assistance for BIS documentation, product testing, factory inspection, and ISI license approval for aluminium manufacturers in India.",
@@ -56,6 +56,11 @@ export const metadata = {
   alternates: {
     canonical:
       "https://www.anglobalservices.com/isi-products/isi-certificate-wrought-aluminium-and-aluminium-alloy-bars-rods",
+  },
+  twitter: {
+    card: "summary_large_image",
+    title: "BIS ISI Certification for Wrought Aluminium and Aluminium Alloy Bars, Rods and Sections (IS 733:1983)",
+    description: "Get BIS ISI Certification for Wrought Aluminium and Aluminium Alloy Bars, Rods and Sections as per IS 733:1983. Complete assistance for BIS documentation, product testing, factory inspection, and ISI license approval for aluminium manufacturers in India.",
   },
 };
 export default function AlluminiumAlloyBarsRodsSections() {

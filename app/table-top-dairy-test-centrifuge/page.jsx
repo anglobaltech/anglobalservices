@@ -1,6 +1,5 @@
 import Image from "next/image";
 import Link from "next/link";
-import Script from "next/script";
 import { CheckCircle2, ShieldCheck, ArrowRight, Sparkles } from "lucide-react";
 import CentrifugeBreadcrumbs from "@/components/CentrifugeBreadcrumbs";
 
@@ -28,14 +27,26 @@ export const metadata = {
     index: true,
     follow: true,
   },
+  openGraph: {
+    title: "Table Top Dairy Test Centrifuge | Milk Testing Centrifuge Machine | AN Global Services",
+    description: "Buy premium table top dairy test centrifuge machines for milk testing laboratories and dairies. Find the best Gerber centrifuge setups by AN Global Services.",
+    url: "https://www.anglobalservices.com/table-top-dairy-test-centrifuge",
+    siteName: "AN Global Services",
+    locale: "en_IN",
+    type: "website",
+  },
+  twitter: {
+    card: "summary_large_image",
+    title: "Table Top Dairy Test Centrifuge | Milk Testing Centrifuge Machine",
+    description: "Buy premium table top dairy test centrifuge machines for milk testing laboratories and dairies. Find the best Gerber centrifuge setups by AN Global Services.",
+  },
 };
 
 export default function TableTopDairyTestCentrifugePage() {
   return (
     <main className="w-full bg-gray-50 min-h-screen">
       {/* Schema Markup */}
-      <Script id="table-top-dairy-centrifuge-schema" type="application/ld+json" strategy="afterInteractive">
-        {`
+      <script id="table-top-dairy-centrifuge-schema" type="application/ld+json" dangerouslySetInnerHTML={{ __html: `
         {
           "@context": "https://schema.org",
           "@graph": [
@@ -95,8 +106,7 @@ export default function TableTopDairyTestCentrifugePage() {
             }
           ]
         }
-        `}
-      </Script>
+        ` }} />
 
       {/* Hero Banner Section */}
       <section className="relative w-full bg-gradient-to-r from-[#001c3d] via-[#002f63] to-[#004e8c] text-white py-14 md:py-20 overflow-hidden shadow-md">

@@ -4,7 +4,7 @@ import Link from "next/link";
 export const revalidate = 86400
 
 export const metadata = {
-  title: "ISO Certification Services in India | ISO 9001, 14001, 45001 | AN Global Services",
+  title: "ISO Certification Services in India | ISO 9001, 14001, 45001",
   description:
     "Get ISO Certification services in India including ISO 9001, ISO 14001, ISO 45001, ISO 27001 & more. Fast, affordable & trusted ISO registration with AN Global Services.",
   keywords: [
@@ -33,7 +33,20 @@ export const metadata = {
   robots: {
     index: true,
     follow: true
-  }
+  },
+  openGraph: {
+    title: "ISO Certification Services in India | ISO 9001, 14001, 45001 | AN Global Services",
+    description: "Get ISO Certification services in India including ISO 9001, ISO 14001, ISO 45001, ISO 27001 & more. Fast, affordable & trusted ISO registration with AN Global Services.",
+    url: "https://www.anglobalservices.com/iso-certification-services",
+    siteName: "AN Global Services",
+    locale: "en_IN",
+    type: "website",
+  },
+  twitter: {
+    card: "summary_large_image",
+    title: "ISO Certification Services in India | ISO 9001, 14001, 45001",
+    description: "Get ISO Certification services in India including ISO 9001, ISO 14001, ISO 45001, ISO 27001 & more. Fast, affordable & trusted ISO registration with AN Global Services.",
+  },
 };
 
 
@@ -50,7 +63,7 @@ export default function ISOPage() {
         />
         <div className="absolute inset-0 bg-[#0a3d62]/40 flex items-center justify-center">
           <div className="max-w-6xl mx-auto px-4">
-            <h1 className="text-white text-3xl md:text-4xl font-extrabold tracking-wide drop-shadow-[0_4px_4px_rgba(0,0,0,0.9)]">
+            <h1 className="text-white text-center text-3xl md:text-4xl font-extrabold tracking-wide drop-shadow-[0_4px_4px_rgba(0,0,0,0.9)]">
               ISO CERTIFICATION SERVICES
             </h1>
           </div>

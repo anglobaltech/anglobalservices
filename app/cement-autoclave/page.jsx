@@ -1,11 +1,10 @@
 import Image from "next/image";
 import Link from "next/link";
-import Script from "next/script";
 import { ArrowRight, CheckCircle2, ShieldCheck, Sparkles } from "lucide-react";
 import AutoclaveBreadcrumbs from "@/components/AutoclaveBreadcrumbs";
 
 export const metadata = {
-  title: "Cement Autoclave for Soundness Testing | AN Global Services",
+  title: "Cement Autoclave for Soundness Testing",
   description:
     "High-pressure Cement Autoclave designed to measure the soundness and delayed expansion of cement. Features ASTM C151 compliance and premium safety controls. Setup by AN Global Services.",
   keywords: [
@@ -25,14 +24,26 @@ export const metadata = {
     index: true,
     follow: true,
   },
+  openGraph: {
+    title: "Cement Autoclave for Soundness Testing | AN Global Services",
+    description: "High-pressure Cement Autoclave designed to measure the soundness and delayed expansion of cement. Features ASTM C151 compliance and premium safety controls. Setup by AN Global Services.",
+    url: "https://www.anglobalservices.com/cement-autoclave",
+    siteName: "AN Global Services",
+    locale: "en_IN",
+    type: "website",
+  },
+  twitter: {
+    card: "summary_large_image",
+    title: "Cement Autoclave for Soundness Testing",
+    description: "High-pressure Cement Autoclave designed to measure the soundness and delayed expansion of cement. Features ASTM C151 compliance and premium safety controls. Setup by AN Global Services.",
+  },
 };
 
 export default function CementAutoclavePage() {
   return (
     <main className="w-full bg-gray-50 min-h-screen">
       {/* Schema Markup */}
-      <Script id="cement-autoclave-schema" type="application/ld+json" strategy="afterInteractive">
-        {`
+      <script id="cement-autoclave-schema" type="application/ld+json" dangerouslySetInnerHTML={{ __html: `
         {
           "@context": "https://schema.org",
           "@graph": [
@@ -77,8 +88,7 @@ export default function CementAutoclavePage() {
             }
           ]
         }
-        `}
-      </Script>
+        ` }} />
 
       {/* Hero Banner Section */}
       <section className="relative w-full bg-gradient-to-r from-[#001c3d] via-[#002f63] to-[#004e8c] text-white py-14 md:py-20 overflow-hidden shadow-md">

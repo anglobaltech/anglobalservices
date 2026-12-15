@@ -1,11 +1,10 @@
 import Image from "next/image";
 import Link from "next/link";
-import Script from "next/script";
 import { CheckCircle2, ShieldCheck, ArrowRight, Sparkles } from "lucide-react";
 import MoistureMeterBreadcrumbs from "@/components/MoistureMeterBreadcrumbs";
 
 export const metadata = {
-  title: "Hay Moisture Meter Manufacturer & Supplier | Digital Straw & Forage Moisture Tester | AN Global Services",
+  title: "Hay Moisture Meter Manufacturer & Supplier | Digital Straw & Forage Moisture Tester",
   description:
     "Leading manufacturer, supplier & exporter of high-precision Digital Hay Moisture Meters in India. Features dual-pin stainless steel probe with flexible coiled cable, automatic temperature compensation (ATC), wide 0.0%–80.0% moisture range, ±0.5% accuracy, 0.1% resolution, tri-color LED alert (Low/Medium/High), and data hold. Essential for baled hay, straw, alfalfa, silage, and animal fodder. Certified by AN Global Services.",
   keywords: [
@@ -62,14 +61,18 @@ export const metadata = {
     locale: "en_US",
     type: "website",
   },
+  twitter: {
+    card: "summary_large_image",
+    title: "Hay Moisture Meter Manufacturer & Supplier | Digital Straw & Forage Moisture Tester",
+    description: "Leading manufacturer, supplier & exporter of high-precision Digital Hay Moisture Meters in India. Features dual-pin stainless steel probe with flexible coiled cable, automatic temperature compensation (ATC), wide 0.0%\u201380.0% moisture range, \u00b10.5% accuracy, 0.1% resolution, tri-color LED alert (Low/Medium/High), and data hold. Essential for baled hay, straw, alfalfa, silage, and animal fodder. Certified by AN Global Services.",
+  },
 };
 
 export default function HayMoistureMeterPage() {
   return (
     <main className="w-full bg-gray-50 min-h-screen">
       {/* Schema Markup for Top-Notch SEO Ranking */}
-      <Script id="hay-moisture-meter-schema" type="application/ld+json" strategy="afterInteractive">
-        {`
+      <script id="hay-moisture-meter-schema" type="application/ld+json" dangerouslySetInnerHTML={{ __html: `
         {
           "@context": "https://schema.org",
           "@graph": [
@@ -205,8 +208,7 @@ export default function HayMoistureMeterPage() {
             }
           ]
         }
-        `}
-      </Script>
+        ` }} />
 
       {/* Hero Banner Section */}
       <section className="relative w-full bg-gradient-to-r from-[#001c3d] via-[#002f63] to-[#004e8c] text-white py-14 md:py-20 overflow-hidden shadow-md">

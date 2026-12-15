@@ -2,9 +2,25 @@ import Image from "next/image";
 export const revalidate = 86400
 
 export const metadata = {
-  title: "Solar Panel Testing Services under BIS Certification | AN Global Services",
+  title: "Solar Panel Testing Services under BIS Certification",
   description:
     "AN Global Services provides professional Solar Panel Testing services under BIS Certification. We assist with performance testing, power output evaluation, voltage and current measurement, and compliance with applicable Indian Standards for solar panels.",
+  alternates: {
+    canonical: "https://www.anglobalservices.com/solar-panel-testing-services",
+  },
+  openGraph: {
+    title: "Solar Panel Testing Services under BIS Certification | AN Global Services",
+    description: "AN Global Services provides professional Solar Panel Testing services under BIS Certification. We assist with performance testing, power output evaluation, voltage and current measurement, and compliance with applicable Indian Standards for solar panels.",
+    url: "https://www.anglobalservices.com/solar-panel-testing-services",
+    siteName: "AN Global Services",
+    locale: "en_IN",
+    type: "website",
+  },
+  twitter: {
+    card: "summary_large_image",
+    title: "Solar Panel Testing Services under BIS Certification",
+    description: "AN Global Services provides professional Solar Panel Testing services under BIS Certification. We assist with performance testing, power output evaluation, voltage and current measurement, and compliance with applicable Indian Standards for solar panels.",
+  },
 };
 
 export default function TestingSolarPanelPage() {

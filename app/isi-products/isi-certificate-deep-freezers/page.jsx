@@ -5,7 +5,7 @@ export const revalidate = 86400
 
 export const metadata = {
   title:
-    "BIS ISI Certification for Deep Freezers (IS 7872:2020) | AN Global Services",
+    "BIS ISI Certification for Deep Freezers (IS 7872:2020)",
 
   description:
     "Get BIS ISI Certification for Deep Freezers as per IS 7872:2020. Complete assistance for BIS documentation, product testing, factory inspection, and ISI license approval for deep freezer manufacturers in India.",
@@ -55,6 +55,11 @@ export const metadata = {
   alternates: {
     canonical:
       "https://www.anglobalservices.com/isi-products/isi-certificate-deep-freezers",
+  },
+  twitter: {
+    card: "summary_large_image",
+    title: "BIS ISI Certification for Deep Freezers (IS 7872:2020)",
+    description: "Get BIS ISI Certification for Deep Freezers as per IS 7872:2020. Complete assistance for BIS documentation, product testing, factory inspection, and ISI license approval for deep freezer manufacturers in India.",
   },
 };
 export default function DeepFreezerISI() {

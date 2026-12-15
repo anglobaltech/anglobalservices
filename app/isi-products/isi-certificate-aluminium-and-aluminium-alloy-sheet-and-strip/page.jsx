@@ -5,7 +5,7 @@ export const revalidate = 86400;
 
 export const metadata = {
   title:
-    "BIS ISI Certification for Wrought Aluminium and Aluminium Alloy Sheet and Strip (IS 737:2008) | AN Global Services",
+    "BIS ISI Certification for Wrought Aluminium and Aluminium Alloy Sheet and Strip (IS 737:2008)",
 
   description:
     "Get BIS ISI Certification for Wrought Aluminium and Aluminium Alloy Sheet and Strip as per IS 737:2008. Complete assistance for BIS documentation, product testing, factory inspection, and ISI license approval for aluminium sheet and strip manufacturers in India.",
@@ -55,6 +55,11 @@ export const metadata = {
   alternates: {
     canonical:
       "https://www.anglobalservices.com/isi-products/isi-certificate-aluminium-and-aluminium-alloy-sheet-and-strip",
+  },
+  twitter: {
+    card: "summary_large_image",
+    title: "BIS ISI Certification for Wrought Aluminium and Aluminium Alloy Sheet and Strip (IS 737:2008)",
+    description: "Get BIS ISI Certification for Wrought Aluminium and Aluminium Alloy Sheet and Strip as per IS 737:2008. Complete assistance for BIS documentation, product testing, factory inspection, and ISI license approval for aluminium sheet and strip manufacturers in India.",
   },
 };
 export default function AluminiumAlloySheetStrip() {

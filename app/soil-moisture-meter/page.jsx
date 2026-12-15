@@ -1,11 +1,10 @@
 import Image from "next/image";
 import Link from "next/link";
-import Script from "next/script";
 import { CheckCircle2, ShieldCheck, ArrowRight, Sparkles } from "lucide-react";
 import MoistureMeterBreadcrumbs from "@/components/MoistureMeterBreadcrumbs";
 
 export const metadata = {
-  title: "Soil Moisture Meter Manufacturer & Supplier | Digital Soil Probe SM-200 | AN Global Services",
+  title: "Soil Moisture Meter Manufacturer & Supplier | Digital Soil Probe SM-200",
   description:
     "Leading manufacturer, supplier & exporter of high-precision Digital Soil Moisture Meters (Model SM-200) in India. Features stainless steel T-bar insertion probe with conical tip, dual moisture & soil temperature sensors, automatic temperature compensation (ATC), 0.0%–50.0% VWC range, ±1.0% accuracy, 0.1% resolution, and digital LCD. Essential for precision irrigation, agronomy research, greenhouse horticulture & soil compaction testing. Certified by AN Global Services.",
   keywords: [
@@ -58,14 +57,18 @@ export const metadata = {
     locale: "en_US",
     type: "website",
   },
+  twitter: {
+    card: "summary_large_image",
+    title: "Soil Moisture Meter Manufacturer & Supplier | Digital Soil Probe SM-200",
+    description: "Leading manufacturer, supplier & exporter of high-precision Digital Soil Moisture Meters (Model SM-200) in India. Features stainless steel T-bar insertion probe with conical tip, dual moisture & soil temperature sensors, automatic temperature compensation (ATC), 0.0%\u201350.0% VWC range, \u00b11.0% accuracy, 0.1% resolution, and digital LCD. Essential for precision irrigation, agronomy research, greenhouse horticulture & soil compaction testing. Certified by AN Global Services.",
+  },
 };
 
 export default function SoilMoistureMeterPage() {
   return (
     <main className="w-full bg-gray-50 min-h-screen">
       {/* Schema Markup for Top-Notch SEO Ranking */}
-      <Script id="soil-moisture-meter-schema" type="application/ld+json" strategy="afterInteractive">
-        {`
+      <script id="soil-moisture-meter-schema" type="application/ld+json" dangerouslySetInnerHTML={{ __html: `
         {
           "@context": "https://schema.org",
           "@graph": [
@@ -198,8 +201,7 @@ export default function SoilMoistureMeterPage() {
             }
           ]
         }
-        `}
-      </Script>
+        ` }} />
 
       {/* Hero Banner Section */}
       <section className="relative w-full bg-gradient-to-r from-[#001c3d] via-[#002f63] to-[#004e8c] text-white py-14 md:py-20 overflow-hidden shadow-md">

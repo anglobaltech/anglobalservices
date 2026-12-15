@@ -5,7 +5,7 @@ export const revalidate = 86400
 
 export const metadata = {
   title:
-    "BIS ISI Certification for Stainless Steel Butt Hinges (IS 12817:2020) | AN Global Services",
+    "BIS ISI Certification for Stainless Steel Butt Hinges (IS 12817:2020)",
 
   description:
     "Get BIS ISI Certification for Stainless Steel Butt Hinges as per IS 12817:2020. Complete assistance for BIS documentation, product testing, factory inspection, and ISI license approval for stainless steel hinge manufacturers in India.",
@@ -56,6 +56,11 @@ export const metadata = {
   alternates: {
     canonical:
       "https://www.anglobalservices.com/isi-products/isi-certificate-stainless-steel-butt-hinges",
+  },
+  twitter: {
+    card: "summary_large_image",
+    title: "BIS ISI Certification for Stainless Steel Butt Hinges (IS 12817:2020)",
+    description: "Get BIS ISI Certification for Stainless Steel Butt Hinges as per IS 12817:2020. Complete assistance for BIS documentation, product testing, factory inspection, and ISI license approval for stainless steel hinge manufacturers in India.",
   },
 };
 export default function SteelButtHinges() {

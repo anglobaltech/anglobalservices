@@ -1,11 +1,10 @@
 import Image from "next/image";
 import Link from "next/link";
-import Script from "next/script";
 import { CheckCircle2, ShieldCheck, ArrowRight, Sparkles } from "lucide-react";
 import WaterTestingBreadcrumbs from "@/components/WaterTestingBreadcrumbs";
 
 export const metadata = {
-  title: "Digital Nephelometer Manufacturer & Supplier | Digital Turbidity Meter | AN Global Services",
+  title: "Digital Nephelometer Manufacturer & Supplier | Digital Turbidity Meter",
   description:
     "Leading manufacturer, supplier & exporter of high-accuracy Digital Nephelometers (Digital Turbidity Meters) in India. Features 90° light scattering optical nephelometry (ISO 7027 / US EPA 180.1 / IS 3025 Part 10), multi-range 0 to 1000 NTU, 0.001 NTU resolution, high-sensitivity silicon photodiode detector, long-life light source, optical glass cuvettes, and optional built-in micro-printer. Certified by AN Global Services.",
   keywords: [
@@ -68,6 +67,11 @@ export const metadata = {
     ],
     locale: "en_US",
     type: "website",
+  },
+  twitter: {
+    card: "summary_large_image",
+    title: "Digital Nephelometer Manufacturer & Supplier | Digital Turbidity Meter",
+    description: "Leading manufacturer, supplier & exporter of high-accuracy Digital Nephelometers (Digital Turbidity Meters) in India. Features 90\u00b0 light scattering optical nephelometry (ISO 7027 / US EPA 180.1 / IS 3025 Part 10), multi-range 0 to 1000 NTU, 0.001 NTU resolution, high-sensitivity silicon photodiode detector, long-life light source, optical glass cuvettes, and optional built-in micro-printer. Certified by AN Global Services.",
   },
 };
 
@@ -220,10 +224,9 @@ export default function DigitalNephelometerPage() {
   return (
     <main className="w-full bg-gray-50 min-h-screen">
       {/* Schema Markup for Top-Notch SEO Ranking */}
-      <Script
+      <script
         id="digital-nephelometer-schema"
         type="application/ld+json"
-        strategy="afterInteractive"
         dangerouslySetInnerHTML={{ __html: JSON.stringify(schemaData) }}
       />
 

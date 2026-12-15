@@ -41,6 +41,11 @@ export const metadata = {
     index: true,
     follow: true,
   },
+  twitter: {
+    card: "summary_large_image",
+    title: "Calibration Certificate Services in India | NABL ISO 17025 Calibration",
+    description: "Get NABL calibration certificate services in India with ISO 17025 compliance. On-site & lab calibration, audit-ready documentation, ISO 9001 support.",
+  },
 };
 
 export default function CalibrationCertificatePage() {

@@ -5,7 +5,7 @@ export const revalidate = 86400;
 
 export const metadata = {
   title:
-    "ISI Certification for UPVC Pipes for Soil & Waste Discharge Systems IS 13592 | AN Global Services",
+    "ISI Certification for UPVC Pipes for Soil & Waste Discharge Systems IS 13592",
 
   description:
     "Get ISI Certification for UPVC Pipes for Soil and Waste Discharge Systems as per IS 13592:2013. Expert BIS support for documentation, product testing, factory inspection, and ISI license approval for Indian and foreign manufacturers.",
@@ -53,6 +53,11 @@ export const metadata = {
   alternates: {
     canonical:
       "https://www.anglobalservices.com/isi-products/isi-certification-for-upvc-pipes-for-soil-and-waste-discharge-13592",
+  },
+  twitter: {
+    card: "summary_large_image",
+    title: "ISI Certification for UPVC Pipes for Soil & Waste Discharge Systems IS 13592",
+    description: "Get ISI Certification for UPVC Pipes for Soil and Waste Discharge Systems as per IS 13592:2013. Expert BIS support for documentation, product testing, factory inspection, and ISI license approval for Indian and foreign manufacturers.",
   },
 };
 

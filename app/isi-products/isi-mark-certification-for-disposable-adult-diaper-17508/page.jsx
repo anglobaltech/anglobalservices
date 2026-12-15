@@ -5,7 +5,7 @@ export const revalidate = 86400
 
 export const metadata = {
   title:
-    "ISI Certification for Disposable Adult Diaper IS 17508 | AN Global Services",
+    "ISI Certification for Disposable Adult Diaper IS 17508",
 
   description:
     "Get ISI Certification for Disposable Adult Diapers as per IS 17508:2020. Expert BIS support for documentation, testing, in-house lab setup, factory audit, and ISI license approval in India.",
@@ -52,6 +52,11 @@ export const metadata = {
   alternates: {
     canonical:
       "https://www.anglobalservices.com/isi-products/isi-mark-certification-for-disposable-adult-diaper-17508",
+  },
+  twitter: {
+    card: "summary_large_image",
+    title: "ISI Certification for Disposable Adult Diaper IS 17508",
+    description: "Get ISI Certification for Disposable Adult Diapers as per IS 17508:2020. Expert BIS support for documentation, testing, in-house lab setup, factory audit, and ISI license approval in India.",
   },
 };
 

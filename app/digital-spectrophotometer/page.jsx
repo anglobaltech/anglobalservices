@@ -1,11 +1,10 @@
 import Image from "next/image";
 import Link from "next/link";
-import Script from "next/script";
 import { CheckCircle2, ShieldCheck, ArrowRight, Sparkles } from "lucide-react";
 import WaterTestingBreadcrumbs from "@/components/WaterTestingBreadcrumbs";
 
 export const metadata = {
-  title: "Digital Spectrophotometer Manufacturer & Supplier | Visible Optical Lab Spectrometer | AN Global Services",
+  title: "Digital Spectrophotometer Manufacturer & Supplier | Visible Optical Lab Spectrometer",
   description:
     "Leading manufacturer, supplier & exporter of high-precision Digital Spectrophotometers in India. Covers wide 340 nm to 960 nm visible spectrum, 5 nm spectral bandwidth, high-sensitivity silicon photodiode, 4-position cuvette carousel, and microprocessor digital readout (%T, Absorbance, Concentration, Factor). Perfect for water & wastewater analysis, pharmaceutical QA, clinical biochemistry, and chemical testing laboratories. Certified by AN Global Services.",
   keywords: [
@@ -72,6 +71,11 @@ export const metadata = {
     ],
     locale: "en_US",
     type: "website",
+  },
+  twitter: {
+    card: "summary_large_image",
+    title: "Digital Spectrophotometer Manufacturer & Supplier | Visible Optical Lab Spectrometer",
+    description: "Leading manufacturer, supplier & exporter of high-precision Digital Spectrophotometers in India. Covers wide 340 nm to 960 nm visible spectrum, 5 nm spectral bandwidth, high-sensitivity silicon photodiode, 4-position cuvette carousel, and microprocessor digital readout (%T, Absorbance, Concentration, Factor). Perfect for water & wastewater analysis, pharmaceutical QA, clinical biochemistry, and chemical testing laboratories. Certified by AN Global Services.",
   },
 };
 
@@ -230,10 +234,9 @@ export default function DigitalSpectrophotometerPage() {
   return (
     <main className="w-full bg-gray-50 min-h-screen">
       {/* Schema Markup for Top-Notch SEO Ranking */}
-      <Script
+      <script
         id="digital-spectrophotometer-schema"
         type="application/ld+json"
-        strategy="afterInteractive"
         dangerouslySetInnerHTML={{ __html: JSON.stringify(schemaData) }}
       />
 

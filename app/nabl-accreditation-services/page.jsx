@@ -1,11 +1,9 @@
 import Image from "next/image";
-import Script from "next/script";
-
 export const revalidate = 86400
 
 export const metadata = {
   title:
-    "NABL Certification & Accreditation Services | ISO 17025 & ISO 15189 Consultants | AN Global Services",
+    "NABL Certification & Accreditation Services | ISO 17025 & ISO 15189 Consultants",
   description:
     "AN Global Services provides expert NABL certification and accreditation services for testing, calibration, and medical laboratories. Get end-to-end consultancy for ISO/IEC 17025 & ISO 15189, including documentation, audit preparation, NABL certificate assistance, and compliance support across India.",
   keywords:
@@ -21,16 +19,19 @@ export const metadata = {
   siteName: "AN Global Services",
   type: "website",
 },
-
+  twitter: {
+    card: "summary_large_image",
+    title: "NABL Certification & Accreditation Services | ISO 17025 & ISO 15189 Consultants",
+    description: "AN Global Services provides expert NABL certification and accreditation services for testing, calibration, and medical laboratories. Get end-to-end consultancy for ISO/IEC 17025 & ISO 15189, including documentation, audit preparation, NABL certificate assistance, and compliance support across India.",
+  },
 };
 
 export default function NABLAccreditationPage() {
   return (
     <main className="w-full bg-white">
-      <Script
+      <script
         id="nabl-service-schema"
         type="application/ld+json"
-        strategy="afterInteractive"
         dangerouslySetInnerHTML={{
           __html: JSON.stringify({
             "@context": "https://schema.org",

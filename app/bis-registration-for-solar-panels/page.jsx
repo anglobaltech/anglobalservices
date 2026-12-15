@@ -3,7 +3,7 @@ import Link from "next/link";
 
 export const metadata = {
   title:
-    "Solar Panel BIS Certification in India | AN Global Services",
+    "Solar Panel BIS Certification in India",
   description:
     "Get complete BIS CRS registration for solar panels in India. Mandatory BIS certification for solar modules, photovoltaic panels & MNRE-approved products. End-to-end compliance support for manufacturers and importers.",
   keywords: [
@@ -23,6 +23,22 @@ export const metadata = {
     "Solar PV BIS Certification",
     "Solar Panel Approval India"
   ],
+  alternates: {
+    canonical: "https://www.anglobalservices.com/bis-registration-for-solar-panels",
+  },
+  openGraph: {
+    title: "Solar Panel BIS Certification in India | AN Global Services",
+    description: "Get complete BIS CRS registration for solar panels in India. Mandatory BIS certification for solar modules, photovoltaic panels & MNRE-approved products. End-to-end compliance support for manufacturers and importers.",
+    url: "https://www.anglobalservices.com/bis-registration-for-solar-panels",
+    siteName: "AN Global Services",
+    locale: "en_IN",
+    type: "website",
+  },
+  twitter: {
+    card: "summary_large_image",
+    title: "Solar Panel BIS Certification in India",
+    description: "Get complete BIS CRS registration for solar panels in India. Mandatory BIS certification for solar modules, photovoltaic panels & MNRE-approved products. End-to-end compliance support for manufacturers and importers.",
+  },
 };
 
 
@@ -39,7 +55,7 @@ export default function BISRegistrationForSolarPanelsPage() {
         />
         <div className="absolute inset-0 bg-[#0a3d62]/40 flex items-center justify-center">
           <div className="max-w-6xl mx-auto px-4">
-            <h1 className="text-white text-3xl md:text-4xl font-extrabold tracking-wide drop-shadow-[0_4px_4px_rgba(0,0,0,0.9)]">
+            <h1 className="text-white text-center text-3xl md:text-4xl font-extrabold tracking-wide drop-shadow-[0_4px_4px_rgba(0,0,0,0.9)]">
               SOLAR PANEL BIS REGISTRATION
             </h1>
           </div>

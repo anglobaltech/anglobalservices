@@ -5,7 +5,7 @@ export const revalidate = 86400;
 
 export const metadata = {
   title:
-    "BIS ISI Certification for Medical Textile Bedsheets and Pillow Covers | AN Global Services",
+    "BIS ISI Certification for Medical Textile Bedsheets and Pillow Covers",
 
   description:
     "Get BIS ISI Certification for medical textile bedsheets and pillow covers in India. Complete assistance for BIS documentation, product testing, factory inspection, and ISI license approval for healthcare textile manufacturers.",
@@ -56,6 +56,11 @@ export const metadata = {
   alternates: {
     canonical:
       "https://www.anglobalservices.com/isi-products/isi-certificate-medical-textile-bedsheet-and-pillow-cover",
+  },
+  twitter: {
+    card: "summary_large_image",
+    title: "BIS ISI Certification for Medical Textile Bedsheets and Pillow Covers",
+    description: "Get BIS ISI Certification for medical textile bedsheets and pillow covers in India. Complete assistance for BIS documentation, product testing, factory inspection, and ISI license approval for healthcare textile manufacturers.",
   },
 };
 

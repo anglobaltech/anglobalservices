@@ -4,7 +4,7 @@ import Link from "next/link";
 export const revalidate = 86400
 
 export const metadata = {
-  title: "BIS CRS Registration for Electronic Products | AN Global Services",
+  title: "BIS CRS Registration for Electronic Products",
 
   description:
     "AN Global Services offers BIS CRS registration for electronic & IT products in India. End-to-end support for testing, documentation, application & BIS compliance. Serving Noida, Delhi NCR & PAN India.",
@@ -30,6 +30,22 @@ export const metadata = {
   },
 
   authors: [{ name: "AN Global Services" }],
+  alternates: {
+    canonical: "https://www.anglobalservices.com/bis-crs-registration-electronic-products",
+  },
+  openGraph: {
+    title: "BIS CRS Registration for Electronic Products | AN Global Services",
+    description: "AN Global Services offers BIS CRS registration for electronic & IT products in India. End-to-end support for testing, documentation, application & BIS compliance. Serving Noida, Delhi NCR & PAN India.",
+    url: "https://www.anglobalservices.com/bis-crs-registration-electronic-products",
+    siteName: "AN Global Services",
+    locale: "en_IN",
+    type: "website",
+  },
+  twitter: {
+    card: "summary_large_image",
+    title: "BIS CRS Registration for Electronic Products",
+    description: "AN Global Services offers BIS CRS registration for electronic & IT products in India. End-to-end support for testing, documentation, application & BIS compliance. Serving Noida, Delhi NCR & PAN India.",
+  },
 };
 
 const products = [
@@ -152,7 +168,7 @@ export default function BISCRSRegistrationElectronicProducts() {
         />
         <div className="absolute inset-0 bg-[#0a3d62]/40 flex items-center justify-center">
           <div className="max-w-6xl mx-auto px-4">
-            <h1 className="text-white text-3xl md:text-4xl font-extrabold tracking-wide drop-shadow-[0_4px_4px_rgba(0,0,0,0.9)]">
+            <h1 className="text-white text-center text-3xl md:text-4xl font-extrabold tracking-wide drop-shadow-[0_4px_4px_rgba(0,0,0,0.9)]">
               BIS (CRS) REGISTRATION FOR ELECTRONIC PRODUCTS
             </h1>
           </div>

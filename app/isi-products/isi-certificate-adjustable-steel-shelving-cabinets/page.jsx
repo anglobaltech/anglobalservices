@@ -4,7 +4,7 @@ export const revalidate = 86400
 
 export const metadata = {
   title:
-    "ISI Certification for Steel Shelving Cabinets (Adjustable Type) IS 3312:2021 | AN Global Services",
+    "ISI Certification for Steel Shelving Cabinets (Adjustable Type) IS 3312:2021",
 
   description:
     "Get BIS ISI Certification for Steel Shelving Cabinets (Adjustable Type) as per IS 3312:2021. Complete assistance for BIS documentation, product testing, factory inspection, and ISI license approval for steel shelving cabinet manufacturers in India.",
@@ -56,6 +56,11 @@ export const metadata = {
   alternates: {
     canonical:
       "https://www.anglobalservices.com/isi-products/isi-certificate-adjustable-steel-shelving-cabinets",
+  },
+  twitter: {
+    card: "summary_large_image",
+    title: "ISI Certification for Steel Shelving Cabinets (Adjustable Type) IS 3312:2021",
+    description: "Get BIS ISI Certification for Steel Shelving Cabinets (Adjustable Type) as per IS 3312:2021. Complete assistance for BIS documentation, product testing, factory inspection, and ISI license approval for steel shelving cabinet manufacturers in India.",
   },
 };
 export default function SteelShelvingCabinet() {

@@ -1,11 +1,10 @@
 import Image from "next/image";
 import Link from "next/link";
-import Script from "next/script";
 import { CheckCircle2, ShieldCheck, ArrowRight, Sparkles } from "lucide-react";
 import MoistureMeterBreadcrumbs from "@/components/MoistureMeterBreadcrumbs";
 
 export const metadata = {
-  title: "Red Pepper Moisture Meter Manufacturer & Supplier | Digital Chili Moisture Tester | AN Global Services",
+  title: "Red Pepper Moisture Meter Manufacturer & Supplier | Digital Chili Moisture Tester",
   description:
     "Leading manufacturer, supplier & exporter of high-precision Digital Red Pepper Moisture Meters in India. Features compression cell technology, automatic temperature compensation (ATC), 5.0%–30.0% moisture range, ±0.5% accuracy, 0.1% resolution, clear digital LCD, and multi-sample averaging for whole dried red chilies, flakes, paprika & chili powder. Essential for Spices Board compliance, aflatoxin prevention & spice processing. Certified by AN Global Services.",
   keywords: [
@@ -62,14 +61,18 @@ export const metadata = {
     locale: "en_US",
     type: "website",
   },
+  twitter: {
+    card: "summary_large_image",
+    title: "Red Pepper Moisture Meter Manufacturer & Supplier | Digital Chili Moisture Tester",
+    description: "Leading manufacturer, supplier & exporter of high-precision Digital Red Pepper Moisture Meters in India. Features compression cell technology, automatic temperature compensation (ATC), 5.0%\u201330.0% moisture range, \u00b10.5% accuracy, 0.1% resolution, clear digital LCD, and multi-sample averaging for whole dried red chilies, flakes, paprika & chili powder. Essential for Spices Board compliance, aflatoxin prevention & spice processing. Certified by AN Global Services.",
+  },
 };
 
 export default function RedPepperMoistureMeterPage() {
   return (
     <main className="w-full bg-gray-50 min-h-screen">
       {/* Schema Markup for Top-Notch SEO Ranking */}
-      <Script id="red-pepper-moisture-meter-schema" type="application/ld+json" strategy="afterInteractive">
-        {`
+      <script id="red-pepper-moisture-meter-schema" type="application/ld+json" dangerouslySetInnerHTML={{ __html: `
         {
           "@context": "https://schema.org",
           "@graph": [
@@ -205,8 +208,7 @@ export default function RedPepperMoistureMeterPage() {
             }
           ]
         }
-        `}
-      </Script>
+        ` }} />
 
       {/* Hero Banner Section */}
       <section className="relative w-full bg-gradient-to-r from-[#001c3d] via-[#002f63] to-[#004e8c] text-white py-14 md:py-20 overflow-hidden shadow-md">

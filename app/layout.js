@@ -19,10 +19,6 @@ export const metadata = {
 
   applicationName: "AN Global Services",
 
-  alternates: {
-    canonical: "https://www.anglobalservices.com",
-  },
-
   openGraph: {
     title: "BIS Certification Consultants | ISI Mark, FMCS, CRS & Calibration",
     description:

@@ -1,6 +1,6 @@
 export const metadata = {
   title:
-    "Electrical Training & Testing | Free Course | Insulation, HV, Earthing Test – AN Global Services",
+    "Electrical Training & Testing | Free Course | Insulation, HV, Earthing Test",
 
   description:
     "Enroll in our free Electrical Training and Testing program. Learn insulation resistance testing, high voltage testing, earth resistance testing, relay testing, transformer testing, cable testing, power quality analysis, and electrical safety as per IS, IEC & IEEE standards. Hands-on laboratory training with certification by AN Global Services.",

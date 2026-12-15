@@ -1,6 +1,5 @@
 import Image from "next/image";
 import Link from "next/link";
-import Script from "next/script";
 import { CheckCircle2, ShieldCheck, ArrowRight, Sparkles } from "lucide-react";
 import CentrifugeBreadcrumbs from "@/components/CentrifugeBreadcrumbs";
 
@@ -25,14 +24,26 @@ export const metadata = {
     index: true,
     follow: true,
   },
+  openGraph: {
+    title: "Bench Top Low Capacity Centrifuge | Small Lab Centrifuge | AN Global Services",
+    description: "Buy premium bench top low capacity centrifuge machines. Perfect for small clinical labs, universities, and point-of-care testing by AN Global Services.",
+    url: "https://www.anglobalservices.com/bench-top-low-capacity-centrifuge",
+    siteName: "AN Global Services",
+    locale: "en_IN",
+    type: "website",
+  },
+  twitter: {
+    card: "summary_large_image",
+    title: "Bench Top Low Capacity Centrifuge | Small Lab Centrifuge",
+    description: "Buy premium bench top low capacity centrifuge machines. Perfect for small clinical labs, universities, and point-of-care testing by AN Global Services.",
+  },
 };
 
 export default function BenchTopLowCapacityCentrifugePage() {
   return (
     <main className="w-full bg-gray-50 min-h-screen">
       {/* Schema Markup */}
-      <Script id="low-capacity-centrifuge-schema" type="application/ld+json" strategy="afterInteractive">
-        {`
+      <script id="low-capacity-centrifuge-schema" type="application/ld+json" dangerouslySetInnerHTML={{ __html: `
         {
           "@context": "https://schema.org",
           "@graph": [
@@ -92,8 +103,7 @@ export default function BenchTopLowCapacityCentrifugePage() {
             }
           ]
         }
-        `}
-      </Script>
+        ` }} />
 
       {/* Hero Banner Section */}
       <section className="relative w-full bg-gradient-to-r from-[#001c3d] via-[#002f63] to-[#004e8c] text-white py-14 md:py-20 overflow-hidden shadow-md">

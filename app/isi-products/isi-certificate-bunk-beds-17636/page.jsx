@@ -2,7 +2,7 @@ import Image from "next/image";
 import Link from "next/link";
 export const revalidate = 86400
 export const metadata = {
-  title: "ISI Certification for Bunk Beds IS 17636:2022 | AN Global Services",
+  title: "ISI Certification for Bunk Beds IS 17636:2022",
 
   description:
     "Get BIS ISI Certification for Bunk Beds as per IS 17636:2022. Complete support for product testing, factory inspection, documentation, and ISI license approval under BIS Product Certification Scheme-I.",
@@ -45,6 +45,11 @@ export const metadata = {
   alternates: {
     canonical:
       "https://www.anglobalservices.com/isi-products/isi-certificate-bunk-beds-17636",
+  },
+  twitter: {
+    card: "summary_large_image",
+    title: "ISI Certification for Bunk Beds IS 17636:2022",
+    description: "Get BIS ISI Certification for Bunk Beds as per IS 17636:2022. Complete support for product testing, factory inspection, documentation, and ISI license approval under BIS Product Certification Scheme-I.",
   },
 };
 

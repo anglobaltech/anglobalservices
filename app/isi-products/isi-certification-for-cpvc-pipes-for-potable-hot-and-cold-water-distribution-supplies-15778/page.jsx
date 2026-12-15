@@ -5,7 +5,7 @@ export const revalidate = 86400;
 
 export const metadata = {
   title:
-    "ISI Certification for CPVC Pipes for Hot & Cold Water IS 15778 | AN Global Services",
+    "ISI Certification for CPVC Pipes for Hot & Cold Water IS 15778",
 
   description:
     "Get ISI Certification for CPVC Pipes for Potable Hot and Cold Water Distribution Supplies as per IS 15778:2007. Expert BIS support for documentation, product testing, factory inspection, and ISI license approval for Indian and foreign manufacturers.",
@@ -52,6 +52,11 @@ export const metadata = {
   alternates: {
     canonical:
       "https://www.anglobalservices.com/isi-products/isi-certification-for-cpvc-pipes-for-potable-hot-and-cold-water-distribution-supplies-15778",
+  },
+  twitter: {
+    card: "summary_large_image",
+    title: "ISI Certification for CPVC Pipes for Hot & Cold Water IS 15778",
+    description: "Get ISI Certification for CPVC Pipes for Potable Hot and Cold Water Distribution Supplies as per IS 15778:2007. Expert BIS support for documentation, product testing, factory inspection, and ISI license approval for Indian and foreign manufacturers.",
   },
 };
 

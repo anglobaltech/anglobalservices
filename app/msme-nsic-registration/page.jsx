@@ -5,7 +5,7 @@ export const revalidate = 86400
 
 export const metadata = {
   title:
-    "MSME & NSIC Registration Services in India | AN Global Services",
+    "MSME & NSIC Registration Services in India",
 
   description:
     "AN Global Services offers professional MSME (Udyam) and NSIC Registration services in India. Get expert assistance for MSME registration under the MSMED Act and NSIC SPRS certification to avail government subsidies, easy bank loans, EMD exemption, tender benefits, and priority sector support.",
@@ -31,6 +31,19 @@ export const metadata = {
     index: true,
     follow: true,
   },
+  openGraph: {
+    title: "MSME & NSIC Registration Services in India | AN Global Services",
+    description: "AN Global Services offers professional MSME (Udyam) and NSIC Registration services in India. Get expert assistance for MSME registration under the MSMED Act and NSIC SPRS certification to avail government subsidies, easy bank loans, EMD exemption, tender benefits, and priority sector support.",
+    url: "https://www.anglobalservices.com/msme-nsic-registration",
+    siteName: "AN Global Services",
+    locale: "en_IN",
+    type: "website",
+  },
+  twitter: {
+    card: "summary_large_image",
+    title: "MSME & NSIC Registration Services in India",
+    description: "AN Global Services offers professional MSME (Udyam) and NSIC Registration services in India. Get expert assistance for MSME registration under the MSMED Act and NSIC SPRS certification to avail government subsidies, easy bank loans, EMD exemption, tender benefits, and priority sector support.",
+  },
 };
 
 export default function MSMENSICRegistrationPage() {
@@ -46,7 +59,7 @@ export default function MSMENSICRegistrationPage() {
         />
         <div className="absolute inset-0 bg-[#0a3d62]/40 flex items-center justify-center">
           <div className="max-w-6xl mx-auto px-4">
-            <h1 className="text-white text-3xl md:text-4xl font-extrabold tracking-wide drop-shadow-[0_4px_4px_rgba(0,0,0,0.9)]">
+            <h1 className="text-white text-center text-3xl md:text-4xl font-extrabold tracking-wide drop-shadow-[0_4px_4px_rgba(0,0,0,0.9)]">
               MSME NSIC REGISTRATION SERVICES
             </h1>
           </div>

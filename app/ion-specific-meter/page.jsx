@@ -1,11 +1,10 @@
 import Image from "next/image";
 import Link from "next/link";
-import Script from "next/script";
 import { CheckCircle2, ShieldCheck, ArrowRight, Sparkles } from "lucide-react";
 import WaterTestingBreadcrumbs from "@/components/WaterTestingBreadcrumbs";
 
 export const metadata = {
-  title: "Ion Specific Meter Manufacturer & Supplier | Digital ISE Meter | AN Global Services",
+  title: "Ion Specific Meter Manufacturer & Supplier | Digital ISE Meter",
   description:
     "Leading manufacturer, supplier & exporter of high-accuracy Ion Specific Meters (ISE Meters) in India. Features direct ion concentration readout in ppm, mg/L, mol/L & mV, 2 to 5-point non-linear calibration, Automatic Temperature Compensation (ATC -10°C to 110°C), and pre-programmed incremental addition methods. Compatible with Fluoride, Nitrate, Chloride, Ammonium, Sodium, Potassium, and Calcium ion-selective electrodes. Certified by AN Global Services.",
   keywords: [
@@ -73,6 +72,11 @@ export const metadata = {
     ],
     locale: "en_US",
     type: "website",
+  },
+  twitter: {
+    card: "summary_large_image",
+    title: "Ion Specific Meter Manufacturer & Supplier | Digital ISE Meter",
+    description: "Leading manufacturer, supplier & exporter of high-accuracy Ion Specific Meters (ISE Meters) in India. Features direct ion concentration readout in ppm, mg/L, mol/L & mV, 2 to 5-point non-linear calibration, Automatic Temperature Compensation (ATC -10\u00b0C to 110\u00b0C), and pre-programmed incremental addition methods. Compatible with Fluoride, Nitrate, Chloride, Ammonium, Sodium, Potassium, and Calcium ion-selective electrodes. Certified by AN Global Services.",
   },
 };
 
@@ -227,10 +231,9 @@ export default function IonSpecificMeterPage() {
   return (
     <main className="w-full bg-gray-50 min-h-screen">
       {/* Schema Markup for Top-Notch SEO Ranking */}
-      <Script
+      <script
         id="ion-specific-meter-schema"
         type="application/ld+json"
-        strategy="afterInteractive"
         dangerouslySetInnerHTML={{ __html: JSON.stringify(schemaData) }}
       />
 

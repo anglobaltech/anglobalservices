@@ -1,11 +1,10 @@
 import Image from "next/image";
 import Link from "next/link";
-import Script from "next/script";
 import { CheckCircle2, ShieldCheck, ArrowRight, Sparkles, Cpu, Gauge, Settings, Zap } from "lucide-react";
 import ShakerBreadcrumbs from "@/components/ShakerBreadcrumbs";
 
 export const metadata = {
-  title: "Magnetic Shaker Manufacturer & Supplier | Laboratory Magnetic Shaker Machine | AN Global Services",
+  title: "Magnetic Shaker Manufacturer & Supplier | Laboratory Magnetic Shaker Machine",
   description:
     "Leading manufacturer & supplier of high-precision Magnetic Shakers (Electromagnetic Lab Shakers) in India. Features high-frequency electromagnetic agitation, spring-suspended stainless steel platform, dual digital LCD display, continuous & programmable timer modes, whisper-quiet brushless operation, and vibration-damped benchtop base. Complete lab setup & calibration by AN Global Services.",
   keywords: [
@@ -58,14 +57,18 @@ export const metadata = {
     locale: "en_US",
     type: "website",
   },
+  twitter: {
+    card: "summary_large_image",
+    title: "Magnetic Shaker Manufacturer & Supplier | Laboratory Magnetic Shaker Machine",
+    description: "Leading manufacturer & supplier of high-precision Magnetic Shakers (Electromagnetic Lab Shakers) in India. Features high-frequency electromagnetic agitation, spring-suspended stainless steel platform, dual digital LCD display, continuous & programmable timer modes, whisper-quiet brushless operation, and vibration-damped benchtop base. Complete lab setup & calibration by AN Global Services.",
+  },
 };
 
 export default function MagneticShakerPage() {
   return (
     <main className="w-full bg-gray-50 min-h-screen">
       {/* Schema Markup for Top-Notch SEO Ranking */}
-      <Script id="magnetic-shaker-schema" type="application/ld+json" strategy="afterInteractive">
-        {`
+      <script id="magnetic-shaker-schema" type="application/ld+json" dangerouslySetInnerHTML={{ __html: `
         {
           "@context": "https://schema.org",
           "@graph": [
@@ -205,8 +208,7 @@ export default function MagneticShakerPage() {
             }
           ]
         }
-        `}
-      </Script>
+        ` }} />
 
       {/* Hero Banner Section */}
       <section className="relative w-full bg-gradient-to-r from-[#001c3d] via-[#002f63] to-[#004e8c] text-white py-14 md:py-20 overflow-hidden shadow-md">

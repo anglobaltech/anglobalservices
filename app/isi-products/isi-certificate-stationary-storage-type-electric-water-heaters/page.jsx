@@ -4,7 +4,7 @@ export const revalidate = 86400
 
 export const metadata = {
   title:
-    "ISI Certification for Stationary Storage Type Electric Water Heaters IS 2082:2018 | AN Global Services",
+    "ISI Certification for Stationary Storage Type Electric Water Heaters IS 2082:2018",
 
   description:
     "Get BIS ISI Certification for Stationary Storage Type Electric Water Heaters as per IS 2082:2018. Complete assistance for BIS documentation, product testing, factory inspection, and ISI license approval for electric water heaters in India.",
@@ -55,6 +55,11 @@ export const metadata = {
   alternates: {
     canonical:
       "https://www.anglobalservices.com/isi-products/isi-certificate-stationary-storage-type-electric-water-heaters",
+  },
+  twitter: {
+    card: "summary_large_image",
+    title: "ISI Certification for Stationary Storage Type Electric Water Heaters IS 2082:2018",
+    description: "Get BIS ISI Certification for Stationary Storage Type Electric Water Heaters as per IS 2082:2018. Complete assistance for BIS documentation, product testing, factory inspection, and ISI license approval for electric water heaters in India.",
   },
 };
 export default function StationaryStorageTypeElectricWaterHeaters() {

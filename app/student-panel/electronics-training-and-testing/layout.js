@@ -1,6 +1,6 @@
 export const metadata = {
   title:
-    "Electronics Training & Testing | Free Course | PCB, SMD, IC, Soldering Test – AN Global Services",
+    "Electronics Training & Testing | Free Course | PCB, SMD, IC, Soldering Test",
 
   description:
     "Enroll in our free Electronics Training and Testing program. Learn PCB testing, SMD soldering, IC testing, oscilloscope operation, signal analysis, embedded systems, electronic component testing, and circuit debugging as per IPC, IEC & BIS standards. Hands-on laboratory training with certification by AN Global Services.",

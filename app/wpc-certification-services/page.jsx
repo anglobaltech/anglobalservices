@@ -4,7 +4,7 @@ import Link from "next/link";
 export const revalidate = 86400
 
 export const metadata = {
-  title: "WPC Certification in India | AN Global Services",
+  title: "WPC Certification in India",
   description:
     "Get WPC Certification in India with expert assistance. AN Global Services provides complete WPC ETA approval, RF testing, Saral Sanchar filing, and import clearance support for wireless and RF-enabled products.",
   keywords: [
@@ -25,6 +25,22 @@ export const metadata = {
     index: true,
     follow: true,
   },
+  alternates: {
+    canonical: "https://www.anglobalservices.com/wpc-certification-services",
+  },
+  openGraph: {
+    title: "WPC Certification in India | AN Global Services",
+    description: "Get WPC Certification in India with expert assistance. AN Global Services provides complete WPC ETA approval, RF testing, Saral Sanchar filing, and import clearance support for wireless and RF-enabled products.",
+    url: "https://www.anglobalservices.com/wpc-certification-services",
+    siteName: "AN Global Services",
+    locale: "en_IN",
+    type: "website",
+  },
+  twitter: {
+    card: "summary_large_image",
+    title: "WPC Certification in India",
+    description: "Get WPC Certification in India with expert assistance. AN Global Services provides complete WPC ETA approval, RF testing, Saral Sanchar filing, and import clearance support for wireless and RF-enabled products.",
+  },
 };
 
 export default function WPCCertificationServicesPage() {
@@ -40,7 +56,7 @@ export default function WPCCertificationServicesPage() {
         />
         <div className="absolute inset-0 bg-[#0a3d62]/40 flex items-center justify-center">
           <div className="max-w-6xl mx-auto px-4">
-            <h1 className="text-white text-3xl md:text-4xl font-extrabold tracking-wide drop-shadow-[0_4px_4px_rgba(0,0,0,0.9)]">
+            <h1 className="text-white text-center text-3xl md:text-4xl font-extrabold tracking-wide drop-shadow-[0_4px_4px_rgba(0,0,0,0.9)]">
               WPC CERTIFICATE SERVICES
             </h1>
           </div>

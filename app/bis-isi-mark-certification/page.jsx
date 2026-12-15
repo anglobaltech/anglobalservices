@@ -1,25 +1,39 @@
 import Image from "next/image";
 import Link from "next/link";
-import Script from "next/script";
+import { collection, getDocs } from "firebase/firestore";
+import { db } from "@/src/lib/firebase";
+import { isiProductsList as staticProducts } from "../../datatable/isiProducts";
 import IsiProductsTable from "../../components/IsiProductsTable";
 
-export const revalidate = 86400;
+export const revalidate = 3600;
 
 export const metadata = {
-  title:
-    "ISI Certificate - Process, Documents, Cost, Benefits | AN Global Services",
+  title: "BIS ISI Mark Certification: Process, Documents, Cost",
 
   description:
-    "Apply for ISI Certificate & BIS Certificate in India with AN Global Services. Trusted BIS ISI certificate services for manufacturers & importers. End-to-end support including documentation, product testing, factory inspection & fast BIS approval.",
+    "Apply for BIS ISI Mark Certification in India with AN Global Services. Complete ISI certificate support for testing, factory inspection & fast approval.",
 
   keywords: [
+    "BIS ISI Mark Certification",
+    "BIS ISI certification",
+    "ISI mark certification",
+    "BIS ISI mark",
     "ISI certificate",
     "ISI certification",
     "BIS certification",
     "BIS certificate",
-    "BIS ISI certification",
-    "ISI mark certification",
-    "BIS ISI mark",
+    "BIS Scheme I registration",
+    "BIS Conformity Assessment Regulations 2018",
+    "Manak Online ISI certificate",
+    "Form V BIS application",
+    "CM/L number BIS",
+    "BIS Care app ISI mark verification",
+    "Option 1 vs Option 2 ISI certification",
+    "Simplified procedure BIS ISI mark",
+    "Scheme of Inspection and Testing SIT",
+    "ISI license renewal 5 years",
+    "BIS marking fee MSME concession",
+    "BIS Act 2016 QCO compliance",
     "ISI certificate in India",
     "apply for ISI certification",
     "how to get ISI mark",
@@ -41,11 +55,37 @@ export const metadata = {
     "mandatory ISI certification",
     "products under ISI certificate",
     "list of products under ISI mark",
+    "BIS Quality Control Order products",
     "electrical products ISI certification",
     "AN Global Services ISI certificate",
-    "BIS certificate services",
-    "BIS certification services India",
+    "BIS ISI mark certification services India",
   ],
+
+  openGraph: {
+    title: "BIS ISI Mark Certification: Process, Documents, Cost | AN Global Services",
+    description:
+      "Apply for BIS ISI Mark Certification in India with AN Global Services. End-to-end ISI certificate support for testing, documentation, factory inspection & fast approval.",
+    url: "https://www.anglobalservices.com/bis-isi-mark-certification",
+    siteName: "AN Global Services",
+    locale: "en_IN",
+    type: "website",
+    images: [
+      {
+        url: "https://www.anglobalservices.com/service/isi/isi-certificate-2.webp",
+        width: 800,
+        height: 800,
+        alt: "BIS ISI Mark Certification Services in India",
+      },
+    ],
+  },
+
+  twitter: {
+    card: "summary_large_image",
+    title: "BIS ISI Mark Certification: Process, Documents, Cost",
+    description:
+      "Apply for BIS ISI Mark Certification in India with AN Global Services. Complete ISI certificate support for testing, factory inspection & fast approval.",
+    images: ["https://www.anglobalservices.com/service/isi/isi-certificate-2.webp"],
+  },
 
   alternates: {
     canonical: "https://www.anglobalservices.com/bis-isi-mark-certification",
@@ -54,128 +94,197 @@ export const metadata = {
   robots: {
     index: true,
     follow: true,
+    googleBot: {
+      index: true,
+      follow: true,
+      "max-snippet": -1,
+      "max-image-preview": "large",
+      "max-video-preview": -1,
+    },
   },
 };
 
-export default function ISIPage() {
+async function getCombinedIsiProducts() {
+  try {
+    const querySnapshot = await getDocs(collection(db, "isi_products"));
+    const liveProducts = querySnapshot.docs.map((doc) => {
+      const data = doc.data();
+      const title = data.title || "";
+      let finalIsNo = data.dataTableIsNumber?.trim();
+      let finalName = data.dataTableProductName?.trim();
+
+      if (!finalIsNo || !finalName) {
+        let extractedIsNo = "N/A";
+        const isMatch = title.match(/IS\s*\d+(?:\s*(?:\(|:)?\s*Part\s*\d+\)?)?/i);
+        if (isMatch) {
+          extractedIsNo = isMatch[0]
+            .replace(/\(/g, " : ")
+            .replace(/\)/g, "")
+            .replace(/\s+:\s+/g, " : ");
+        }
+        const extractedName = title
+          .replace(/^BIS ISI Certification\s+(?:for\s+)?/i, "")
+          .replace(/IS\s*\d+.*$/i, "")
+          .replace(/[-–—]+\s*$/, "")
+          .trim();
+
+        if (!finalIsNo) finalIsNo = extractedIsNo !== "N/A" ? extractedIsNo : "Custom";
+        if (!finalName) finalName = extractedName || title;
+      }
+
+      return {
+        isNo: finalIsNo,
+        name: finalName,
+        slug: data.slug || doc.id,
+      };
+    });
+
+    const liveSlugs = new Set(liveProducts.map((p) => p.slug));
+    const filteredStatic = staticProducts.filter((p) => !liveSlugs.has(p.slug));
+    const combined = [...liveProducts, ...filteredStatic];
+    combined.sort((a, b) => a.name.trim().localeCompare(b.name.trim()));
+    return combined;
+  } catch (err) {
+    console.error("SSR ISI products fetch warning:", err?.message || err);
+    return staticProducts;
+  }
+}
+
+export default async function ISIPage() {
+  const initialProducts = await getCombinedIsiProducts();
+
+  const schemaData = {
+    "@context": "https://schema.org",
+    "@graph": [
+      {
+        "@type": "Organization",
+        name: "AN Global Services",
+        url: "https://www.anglobalservices.com",
+        logo: "https://www.anglobalservices.com/company-logo.png",
+        sameAs: [
+          "https://www.facebook.com/anglobalservices",
+          "https://x.com/anglobalservic1",
+          "https://www.linkedin.com/company/an-global-services/?originalSubdomain=in",
+          "https://www.instagram.com/anglobalservices/",
+          "https://www.youtube.com/@anglobalservicespvtltd",
+        ],
+      },
+      {
+        "@type": "Service",
+        serviceType: "BIS ISI Mark Certification Consultancy",
+        url: "https://www.anglobalservices.com/bis-isi-mark-certification",
+        provider: {
+          "@type": "Organization",
+          name: "AN Global Services",
+        },
+        areaServed: {
+          "@type": "Country",
+          name: "India",
+        },
+        description:
+          "Professional BIS ISI Mark certification consultancy services for manufacturers, importers and brand owners including documentation, BIS product testing, factory inspection and license approval.",
+      },
+      {
+        "@type": "BreadcrumbList",
+        itemListElement: [
+          {
+            "@type": "ListItem",
+            position: 1,
+            name: "Home",
+            item: "https://www.anglobalservices.com",
+          },
+          {
+            "@type": "ListItem",
+            position: 2,
+            name: "BIS ISI Mark Certification",
+            item: "https://www.anglobalservices.com/bis-isi-mark-certification",
+          },
+        ],
+      },
+      {
+        "@type": "FAQPage",
+        mainEntity: [
+          {
+            "@type": "Question",
+            name: "What is ISI Mark Certification?",
+            acceptedAnswer: {
+              "@type": "Answer",
+              text: "ISI Mark Certification is a quality certificate issued by the Bureau of Indian Standards (BIS) that confirms a product complies with the applicable Indian Standard for safety, quality, and performance.",
+            },
+          },
+          {
+            "@type": "Question",
+            name: "Is ISI Mark Certification mandatory in India?",
+            acceptedAnswer: {
+              "@type": "Answer",
+              text: "Yes, ISI certification is mandatory for products notified under BIS Quality Control Orders (QCOs). Under the BIS Act, 2016, manufacturing, importing, or selling notified products without a valid ISI Mark license is a punishable offense.",
+            },
+          },
+          {
+            "@type": "Question",
+            name: "Who needs ISI Mark Certification?",
+            acceptedAnswer: {
+              "@type": "Answer",
+              text: "Indian manufacturers, foreign manufacturers exporting to India (via FMCS), importers, brand owners, and sellers of notified products are required to obtain ISI Mark Certification.",
+            },
+          },
+          {
+            "@type": "Question",
+            name: "How long does it take to get ISI Certification?",
+            acceptedAnswer: {
+              "@type": "Answer",
+              text: "The ISI Certification process typically takes 45 to 60 days under Option-1 (Normal Procedure) and around 30 days under Option-2 (Simplified Procedure), depending on product type, testing requirements, factory readiness, and BIS inspection scheduling.",
+            },
+          },
+          {
+            "@type": "Question",
+            name: "What is the cost of ISI Certification in India?",
+            acceptedAnswer: {
+              "@type": "Answer",
+              text: "The government fee structure includes a Rs. 1,000 application fee, Rs. 7,000 factory inspection fee, Rs. 1,000 annual license fee, BIS-recognized lab testing charges, and product-specific Minimum Marking Fee (with 50% to 90% concessions for eligible MSMEs, startups, and women entrepreneurs).",
+            },
+          },
+          {
+            "@type": "Question",
+            name: "What is the difference between Option-1 (Normal Procedure) and Option-2 (Simplified Procedure) for BIS ISI Certification?",
+            acceptedAnswer: {
+              "@type": "Answer",
+              text: "Under Option-1 (Normal Procedure), BIS inspects the factory first and draws sealed samples for independent lab testing. Under Option-2 (Simplified Procedure), manufacturers submit a valid pre-test report (not older than 90 days) from a BIS-recognized laboratory along with Form-V on Manak Online to shorten overall processing time.",
+            },
+          },
+          {
+            "@type": "Question",
+            name: "What is a CM/L number and how can buyers verify an ISI Mark Certificate?",
+            acceptedAnswer: {
+              "@type": "Answer",
+              text: "A CM/L (Certification Manufacturing Licence) number is a unique 10-digit license number printed beside or below the ISI Mark on certified products. Manufacturers, importers, and consumers can verify its live validity anytime through the BIS Care App or Manak Online portal.",
+            },
+          },
+          {
+            "@type": "Question",
+            name: "What is the validity and renewal process for a BIS ISI Mark License?",
+            acceptedAnswer: {
+              "@type": "Answer",
+              text: "A BIS Scheme-I ISI Mark license is typically granted initially for 1 to 2 years and can be renewed for up to 5 years through the Manak Online portal by submitting the annual license fee, Minimum Marking Fee, and CA-certified production details.",
+            },
+          },
+        ],
+      },
+    ],
+  };
+
   return (
     <main className="w-full">
-      <Script
+      <script
         id="isi-schema"
         type="application/ld+json"
-        strategy="afterInteractive"
-      >
-        {`
-{
-  "@context": "https://schema.org",
-  "@graph": [
-
-    {
-      "@type": "Organization",
-      "name": "AN Global Services",
-      "url": "https://www.anglobalservices.com",
-      "logo": "https://www.anglobalservices.com/logo.png",
-      "sameAs": [
-        "https://www.linkedin.com",
-        "https://www.facebook.com"
-      ]
-    },
-
-    {
-      "@type": "Service",
-      "serviceType": "ISI Certificate Consultancy",
-      "provider": {
-        "@type": "Organization",
-        "name": "AN Global Services"
-      },
-      "areaServed": {
-        "@type": "Country",
-        "name": "India"
-      },
-      "description": "Professional ISI certificate consultancy services for manufacturers, importers and brand owners including documentation, BIS product testing, factory inspection and license approval."
-    },
-
-    {
-      "@type": "BreadcrumbList",
-      "itemListElement": [
-        {
-          "@type": "ListItem",
-          "position": 1,
-          "name": "Home",
-          "item": "https://www.anglobalservices.com"
-        },
-        {
-          "@type": "ListItem",
-          "position": 3,
-          "name": "ISI Certificate",
-          "item": "https://www.anglobalservices.com/bis-isi-mark-certification"
-        }
-      ]
-    },
-
-    {
-      "@type": "FAQPage",
-      "mainEntity": [
-        {
-          "@type": "Question",
-          "name": "What is ISI Certificate in India?",
-          "acceptedAnswer": {
-            "@type": "Answer",
-            "text": "ISI Certificate is a product certification issued by the Bureau of Indian Standards (BIS) confirming that a product complies with the relevant Indian Standard for safety, quality and performance."
-          }
-        },
-        {
-          "@type": "Question",
-          "name": "Is ISI Certificate mandatory in India?",
-          "acceptedAnswer": {
-            "@type": "Answer",
-            "text": "Yes, ISI certification is mandatory for products notified under BIS Quality Control Orders. Manufacturing or selling such products without ISI certification can lead to penalties under the BIS Act."
-          }
-        },
-        {
-          "@type": "Question",
-          "name": "Who needs an ISI Certificate?",
-          "acceptedAnswer": {
-            "@type": "Answer",
-            "text": "Indian manufacturers, foreign manufacturers exporting to India, importers, brand owners and traders dealing in notified products must obtain ISI certification before selling products in the Indian market."
-          }
-        },
-        {
-          "@type": "Question",
-          "name": "How long does it take to obtain an ISI Certificate?",
-          "acceptedAnswer": {
-            "@type": "Answer",
-            "text": "The ISI certificate approval process usually takes between 30 to 60 days depending on the product category, BIS inspection schedule, factory readiness and product testing timelines."
-          }
-        },
-        {
-          "@type": "Question",
-          "name": "What is the cost of ISI Certificate in India?",
-          "acceptedAnswer": {
-            "@type": "Answer",
-            "text": "ISI certification cost includes BIS application fee, inspection charges, product testing fees, marking fee and license fee. The total cost varies depending on the product category and applicable Indian Standard."
-          }
-        },
-        {
-          "@type": "Question",
-          "name": "How to apply for ISI Certificate in India?",
-          "acceptedAnswer": {
-            "@type": "Answer",
-            "text": "Manufacturers can apply for ISI certification by submitting an application to BIS, arranging product testing in BIS-recognized laboratories, undergoing factory inspection and complying with the relevant Indian Standard."
-          }
-        }
-      ]
-    }
-
-  ]
-}
-`}
-      </Script>
+        dangerouslySetInnerHTML={{ __html: JSON.stringify(schemaData) }}
+      />
 
       <section className="relative w-full h-65 md:h-68">
         <Image
           src="/service/pages-of-services-dash-1.webp"
-          alt="BIS ISI Certification Service"
+          alt="BIS ISI Mark Certification Consultancy Services in India"
           fill
           priority
           className="object-cover"
@@ -187,8 +296,8 @@ export default function ISIPage() {
             </h1>
 
             <p className="mt-4 text-md max-w-3xl mx-auto leading-relaxed text-white text-lg md:text-xl font-medium mt-3 drop-shadow-[0_4px_4px_rgba(0,0,0,0.9)]">
-              Expert ISI C ertificate & BIS Certificate Consultants in India for
-              manufacturers, importers & brand owners.
+              Expert BIS ISI Mark &amp; ISI Certificate Consultants in India for
+              manufacturers, importers &amp; brand owners.
             </p>
           </div>
         </div>
@@ -199,7 +308,7 @@ export default function ISIPage() {
           <div className="rounded-xl overflow-hidden shadow-md">
             <Image
               src="/service/isi/isi-certificate-2.webp"
-              alt="ISI Mark Certificate in India"
+              alt="BIS ISI Mark Certification Scheme-I Process and License in India"
               width={800}
               height={800}
               className="w-full h-auto object-contain"
@@ -214,27 +323,43 @@ export default function ISIPage() {
 
           <div className="space-y-5 text-gray-500 leading-7 text-[15px]">
             <p className="font-medium text-gray-500">
-              BIS ISI Certificate is a mandatory product certificate scheme in
-              India that ensures products comply with Indian Standards for
-              safety, quality, and performance.
+              BIS ISI Certificate (granted under Scheme-I of the BIS Conformity
+              Assessment Regulations, 2018) is India&apos;s flagship product
+              certification mark ensuring products comply with applicable Indian
+              Standards (IS) for safety, quality, and performance.
             </p>
             <p>
-              The Bureau of Indian Standards (BIS) is the National Certification
-              body of India that issues BIS licenses to manufacturers and
-              importers for various products under voluntary or mandatory
-              certification schemes. BIS certificate is a third-party assurance
-              of product quality, consumer safety, and reliability.
+              Operated under the{" "}
+              <strong className="font-semibold text-gray-800">
+                BIS Act, 2016
+              </strong>
+              , the Bureau of Indian Standards (BIS) issues BIS licenses to
+              domestic and foreign manufacturers under mandatory Quality Control
+              Orders (QCOs) as well as voluntary certification schemes. Upon
+              grant of license, each unit receives a unique 10-digit{" "}
+              <strong className="font-semibold text-gray-800">
+                CM/L (Certification Manufacturing Licence) Number
+              </strong>{" "}
+              alongside the Standard ISI Mark.
             </p>
 
             <p>
-              BIS certificate ensures that a product conforms to relevant Indian
-              Standards and is safe for use in the Indian market. Certain
-              products listed under the Mandatory Product Certification Scheme
-              of BIS must obtain certificate before being sold in India.
+              Applications are filed online via Form-V on the{" "}
+              <strong className="font-semibold text-gray-800">
+                Manak Online portal
+              </strong>
+              , backed by an approved Scheme of Inspection and Testing (SIT) and
+              calibrated in-house quality control facilities. Buyers and
+              authorities can verify any licensed product in real time using the
+              official BIS Care App.
             </p>
 
             <p>
-              AN Global Services is an established ISI Certificate service provider for both Indian and international manufacturers. We assist in managing the complete process required to obtain ISI Certificate for mandatory as well as optional products.
+              AN Global Services is an established BIS ISI Certificate
+              consultancy for Indian and international manufacturers. We assist
+              in managing the complete process required to obtain ISI Mark
+              Certification for mandatory as well as voluntary product
+              categories.
             </p>
           </div>
         </div>
@@ -311,7 +436,7 @@ export default function ISIPage() {
       <section className="w-full bg-white pb-12">
         <div className="max-w-7xl mx-auto px-4">
           <h2 className="text-xl font-bold text-gray-900 uppercase">
-            BIS Certification Services in India
+            BIS ISI Mark Scheme &amp; Quality Control Orders (QCOs) in India
           </h2>
 
           <div className="h-0.5 w-full bg-gray-200 mb-3">
@@ -328,9 +453,11 @@ export default function ISIPage() {
             </p>
 
             <p>
-              Our BIS certification consultants assist businesses in obtaining
-              BIS ISI Mark Certification, managing approvals, and avoiding
-              regulatory penalties by ensuring timely and accurate compliance.
+              Our BIS certification consultants assist businesses in preparing
+              for BIS ISI Mark Certification under Scheme-I (Option-1 Normal or
+              Option-2 Simplified Procedure), configuring in-house laboratories,
+              managing Manak Online submissions, and maintaining compliance with
+              QCO enforcement under the BIS Act, 2016.
             </p>
           </div>
         </div>
@@ -424,47 +551,80 @@ export default function ISIPage() {
 
           <ul className="space-y-3 text-gray-500 text-[15px] leading-6 list-disc pl-6">
             <li>
-              The legal identity of the establishment (GST certificate,
-              Partnership Deed, Certificate of Incorporation, etc.).
+              Completed{" "}
+              <strong className="font-semibold text-gray-700">
+                Form-V application
+              </strong>{" "}
+              submitted via the BIS Manak Online portal along with applicable
+              fee receipts.
             </li>
 
             <li>
-              Flow-chart process including all the manufacturing processes,
-              information regarding in-process control of each stage, including
-              outsourced stages.
-            </li>
-
-            <li>If applicable, submit the product or component drawing.</li>
-
-            <li>In-house testing report.</li>
-
-            <li>
-              List including information of raw materials used and copies of
-              test certificates of raw materials.
+              Legal identity &amp; manufacturing premises proof (GST
+              Certificate, MSME/Udyam Registration if claiming concessions,
+              Partnership Deed, or Certificate of Incorporation).
             </li>
 
             <li>
-              A layout plan indicating the location of manufacturing machinery
-              or laboratory.
+              Process flow chart detailing manufacturing stages, quality checks,
+              and outsourced operations (if any).
             </li>
 
-            <li>Details of manufacturing machinery.</li>
-
-            <li>Documents of brand trademark.</li>
+            <li>Product specifications, technical datasheets, or drawings.</li>
 
             <li>
-              List of quality testing personnel & copies of certificates of
-              qualification of quality control personnel.
+              In-house laboratory test reports and calibration certificates ({" "}
+              <Link
+                href="/calibration-certificate"
+                className="text-[#0072b1] hover:underline font-medium"
+              >
+                NABL-traceable equipment calibration
+              </Link>{" "}
+              ) as per the relevant Indian Standard.
             </li>
 
             <li>
-              Factory location plan from nearby railway station / airport /
-              landmark along with guidance on how to reach the BIS office.
+              List of raw materials with supplier details and raw material test
+              certificates.
             </li>
 
-            <li>List of test equipment.</li>
+            <li>
+              Factory layout plan indicating the location of manufacturing
+              machinery and the in-house quality testing laboratory.
+            </li>
 
-            <li>Undertaking or declaration (will be provided by us).</li>
+            <li>
+              List of manufacturing machinery, plant capacity, and test
+              equipment matching Scheme of Inspection and Testing (SIT) norms.
+            </li>
+
+            <li>
+              Brand name ownership documents (Trademark Certificate, TM
+              application, or Brand NOC).
+            </li>
+
+            <li>
+              List of quality control personnel with qualification and experience
+              certificates.
+            </li>
+
+            <li>
+              Factory location map from the nearest landmark, railway station,
+              or airport, plus Authorized Indian Representative (AIR) nomination
+              and{" "}
+              <Link
+                href="/foreign-manufacturers-certification-scheme-fmcs"
+                className="text-[#0072b1] hover:underline font-medium"
+              >
+                FMCS undertakings
+              </Link>{" "}
+              for overseas factories.
+            </li>
+
+            <li>
+              Signed Scheme of Inspection and Testing (SIT) acceptance, marking
+              undertaking, and compliance declarations.
+            </li>
           </ul>
         </div>
       </section>
@@ -478,53 +638,86 @@ export default function ISIPage() {
 
             <ul className="space-y-2 text-[15px] list-disc pl-6">
               <li>
-                Step1: Organize the Lab Test Report (LTR) from a BIS-recognized
-                laboratory
+                Step 1: Organize Product Testing &amp; Test Report from a
+                BIS-recognized laboratory (mandatory upfront under Option-2
+                Simplified Procedure)
               </li>
-              <li>Step2: Filling of Application</li>
-              <li>Step3: Preparation of Manual</li>
-              <li>Step4: Documentations</li>
-              <li>Step5: Inspections by the Department</li>
-              <li>Step6: Submission of Test Report & Request for Inspection</li>
-              <li>Step7: Closure of Non-Conformity (if any)</li>
-              <li>Step8: Get the ISI Marking / Registration</li>
+              <li>Step 2: Filing of Form-V Application on BIS Manak Online Portal</li>
+              <li>
+                Step 3: Preparation of Quality Manual &amp; Scheme of Inspection
+                and Testing (SIT)
+              </li>
+              <li>
+                Step 4: Verification of Legal, Lab Calibration &amp; Brand
+                Documentation
+              </li>
+              <li>
+                Step 5: Preliminary Factory Inspection &amp; Verification by BIS
+                Officer
+              </li>
+              <li>
+                Step 6: Sealed Sample Testing at BIS-Approved Laboratory (under
+                Option-1 Normal Procedure)
+              </li>
+              <li>
+                Step 7: Closure of Non-Conformities (if any) &amp; Payment of
+                Minimum Marking Fee
+              </li>
+              <li>
+                Step 8: Grant of BIS ISI Mark License (CM/L Number) &amp;
+                BIS Care Listing
+              </li>
             </ul>
           </div>
 
           <div className="grid grid-cols-1 lg:grid-cols-2 gap-14 lg:gap-20 items-center">
             <div className="bg-[#6b57a6] text-white p-6 md:p-8 rounded-lg">
               <h3 className="text-xl font-semibold mb-6 text-center tracking-wide">
-                NORMAL PROCESS FOR BIS ISI MARK CERTIFICATION
+                OPTION-1 (NORMAL) VS OPTION-2 (SIMPLIFIED) PROCESS
               </h3>
 
               <p className="mb-4 font-semibold">
-                Normal Procedure (takes 60 – 65 days)
+                Normal Procedure: ~45 – 60 days | Simplified Procedure: ~30 days
               </p>
 
               <p className="mb-4">
-                The following steps will take place under normal procedure:
+                Depending on the applicable Indian Standard, manufacturers apply
+                via one of two Scheme-I pathways on Manak Online:
               </p>
 
               <ul className="space-y-3 text-[15px] list-disc pl-6 leading-[1.8]">
                 <li>
-                  First, the applicant prepares for BIS certification
-                  requirements, including setting up in-house labs and preparing
-                  products as per Indian Standards with required documentation.
+                  <strong className="font-semibold">
+                    Option-1 (Normal Procedure):
+                  </strong>{" "}
+                  First, the applicant sets up the{" "}
+                  <Link
+                    href="/laboratory-equipment-and-setup-services"
+                    className="underline font-medium text-white"
+                  >
+                    in-house testing laboratory
+                  </Link>{" "}
+                  and submits Form-V. A BIS officer inspects the factory, verifies
+                  equipment &amp; records, and seals samples for independent lab
+                  testing. Upon conforming test reports, the license typically
+                  issues within 45–60 days.
                 </li>
 
                 <li>
-                  Afterwards, the BIS official conducts an inspection of the
-                  product along with the factory/industry.
-                </li>
-
-                <li>
-                  After inspection, sealed samples are sent for testing at BIS
-                  approved laboratories.
-                </li>
-
-                <li>
-                  If the product passes all test parameters, BIS issues the ISI
-                  certificate within 60–65 days from application submission.
+                  <strong className="font-semibold">
+                    Option-2 (Simplified Procedure):
+                  </strong>{" "}
+                  Eligible products can submit an existing complete test report
+                  (not older than 90 days) from a BIS-recognized or{" "}
+                  <Link
+                    href="/nabl-accreditation-services"
+                    className="underline font-medium text-white"
+                  >
+                    accredited testing laboratory
+                  </Link>{" "}
+                  alongside the Manak Online application. BIS inspects the
+                  factory to verify conformity and grants the CM/L license
+                  faster (typically around 30 days).
                 </li>
               </ul>
             </div>
@@ -532,7 +725,7 @@ export default function ISIPage() {
             <div className="flex justify-center lg:justify-end pl-0 lg:pl-8">
               <Image
                 src="/service/isi/isi-3.jpg"
-                alt="ISI Certification Process Flow"
+                alt="Step-by-Step BIS ISI Mark Certification Process via Manak Online"
                 width={600}
                 height={460}
                 className="w-full max-w-lg h-auto"
@@ -773,7 +966,7 @@ export default function ISIPage() {
                   Electrical & Electronics Products
                 </h3>
                 <p className="text-sm text-gray-500">
-                  Mandatory ISI marking for electronic & IT products.
+                  ISI Mark (Scheme-I) &amp; BIS compliance for electrical &amp; electronic equipment.
                 </p>
               </div>
             </Link>
@@ -782,7 +975,7 @@ export default function ISIPage() {
       </section>
 
 
-      <IsiProductsTable />
+      <IsiProductsTable initialProducts={initialProducts} />
       <section className="bg-[#0f172a] py-12 ">
         <div className="max-w-6xl mx-auto px-4 text-white text-center">
           <h2 className="text-xl sm:text-3xl  font-bold mb-4">
@@ -893,25 +1086,92 @@ export default function ISIPage() {
               <tr>
                 <td className="border border-gray-200 px-4 py-2">4</td>
                 <td className="border border-gray-200 px-4 py-2">
-                  Marking Fee
+                  Annual License Fee
                 </td>
-                <td className="border border-gray-200 px-4 py-2">As per IS</td>
                 <td className="border border-gray-200 px-4 py-2">
-                  Calculated based on production volume
+                  ₹1,000 / year
+                </td>
+                <td className="border border-gray-200 px-4 py-2">
+                  Payable annually on Manak Online at grant &amp; renewal
+                </td>
+              </tr>
+
+              <tr className="bg-gray-50">
+                <td className="border border-gray-200 px-4 py-2">5</td>
+                <td className="border border-gray-200 px-4 py-2">
+                  Minimum Marking Fee (MMF)
+                </td>
+                <td className="border border-gray-200 px-4 py-2">
+                  As per IS (IS-wise)
+                </td>
+                <td className="border border-gray-200 px-4 py-2">
+                  Based on production &amp; IS; MSME/Startup concessions apply
                 </td>
               </tr>
             </tbody>
           </table>
         </div>
 
+        {/* MSME Concessions & Renewal Grid */}
+        <div className="grid grid-cols-1 md:grid-cols-2 gap-5 mb-5">
+          <div className="bg-white border border-gray-200 rounded-lg p-5">
+            <h3 className="font-semibold text-gray-900 mb-2">
+              MSME, Startup &amp; Women Entrepreneur Fee Concessions
+            </h3>
+            <p className="text-gray-500 text-[15px] leading-6">
+              Under BIS Scheme-I rules, registered Indian businesses receive
+              substantial concessions on the{" "}
+              <strong className="font-semibold text-gray-700">
+                Minimum Marking Fee (MMF)
+              </strong>
+              : Micro Enterprises &amp; DPIIT-recognized Startups receive an{" "}
+              <strong className="font-semibold text-gray-700">80%</strong>{" "}
+              concession, Small Enterprises receive a{" "}
+              <strong className="font-semibold text-gray-700">50%</strong>{" "}
+              concession, and Women Entrepreneurs qualify for an additional{" "}
+              <strong className="font-semibold text-gray-700">10%</strong>{" "}
+              concession (up to 90% total for eligible micro units).
+            </p>
+          </div>
+
+          <div className="bg-white border border-gray-200 rounded-lg p-5">
+            <h3 className="font-semibold text-gray-900 mb-2">
+              ISI License Validity &amp; Renewal (Up to 5 Years)
+            </h3>
+            <p className="text-gray-500 text-[15px] leading-6">
+              A newly granted BIS ISI Mark license is typically issued for{" "}
+              <strong className="font-semibold text-gray-700">
+                1 to 2 years
+              </strong>{" "}
+              initially and can be renewed for up to{" "}
+              <strong className="font-semibold text-gray-700">5 years</strong>{" "}
+              via the Manak Online portal by submitting CA-certified production
+              data, annual license fee, and advance Minimum Marking Fee.
+            </p>
+          </div>
+        </div>
+
         {/* Additional Info */}
         <div className="bg-white border border-gray-200 rounded-lg p-4 mb-5">
           <p className="text-gray-500 text-[15px] leading-6 text-justify">
             <strong>Note:</strong> In addition to the above government fees,
-            manufacturers are required to invest in setting up an in-house
-            testing laboratory as per the applicable Indian Standard. The cost
-            of testing equipment, calibration, and quality control personnel
-            varies depending on the product category.
+            manufacturers are required to invest in setting up an{" "}
+            <Link
+              href="/laboratory-equipment-and-setup-services"
+              className="text-[#0072b1] hover:underline font-medium"
+            >
+              in-house testing laboratory
+            </Link>{" "}
+            and periodic{" "}
+            <Link
+              href="/calibration-certificate"
+              className="text-[#0072b1] hover:underline font-medium"
+            >
+              instrument calibration
+            </Link>{" "}
+            as per the applicable Indian Standard. The cost of testing
+            equipment, calibration, and quality control personnel varies
+            depending on the product category.
           </p>
         </div>
 
@@ -952,9 +1212,11 @@ export default function ISIPage() {
           <p className="text-gray-500 text-[15px] leading-6">
             <strong>Estimated Overall Timeline:</strong> For most domestic
             manufacturers, the ISI Certification process typically takes around{" "}
-            <strong>45 to 60 days</strong>, provided the factory setup, in-house
-            testing facilities, and documentation are complete at the time of
-            application.
+            <strong>45 to 60 days</strong> under Option-1 (Normal Procedure) or
+            around <strong>30 days</strong> under Option-2 (Simplified
+            Procedure), provided the factory setup, in-house testing
+            facilities, and Manak Online documentation are complete at the time
+            of application.
           </p>
         </div>
 
@@ -1027,10 +1289,16 @@ export default function ISIPage() {
             </h3>
             <p className="text-gray-500 text-[15px] leading-6 text-justify">
               Foreign manufacturers supplying products to India must obtain ISI
-              Mark Certification through the Foreign Manufacturers Certification
-              Scheme (FMCS). These manufacturers are required to appoint an
-              Authorized Indian Representative (AIR) and comply with Indian
-              Standards to legally export and sell notified products in India.
+              Mark Certification through the{" "}
+              <Link
+                href="/foreign-manufacturers-certification-scheme-fmcs"
+                className="text-[#0072b1] hover:underline font-medium"
+              >
+                Foreign Manufacturers Certification Scheme (FMCS)
+              </Link>
+              . These manufacturers are required to appoint an Authorized Indian
+              Representative (AIR) and comply with Indian Standards to legally
+              export and sell notified products in India.
             </p>
           </div>
 
@@ -1088,11 +1356,12 @@ export default function ISIPage() {
         {/* Bottom Note */}
         <div className="mt-6 bg-white border border-gray-200 rounded-lg p-4">
           <p className="text-gray-500 text-[14px] leading-6">
-            <strong>Important:</strong> Selling, importing, or manufacturing
-            products without mandatory ISI Mark Certification is a punishable
-            offense under the BIS Act, 2016. Non-compliance may result in fines,
-            product seizure, cancellation of licenses, or legal action by
-            regulatory authorities.
+            <strong>Important (BIS Act, 2016 Compliance):</strong>{" "}
+            Manufacturing, importing, storing, or selling QCO-notified goods
+            without a valid BIS ISI Mark license violates Section 17 of the BIS
+            Act, 2016 and can result in seizure of goods, imprisonment up to 1
+            year, and penalties starting from ₹2,00,000 up to 10 times the value
+            of goods.
           </p>
         </div>
       </section>
@@ -1124,8 +1393,9 @@ export default function ISIPage() {
             </h3>
             <p className="text-gray-500 text-[15px] leading-6">
               Yes, ISI certification is mandatory for products notified under
-              BIS Quality Control Orders. Selling or importing such products
-              without ISI certification is a punishable offense.
+              BIS Quality Control Orders (QCOs). Under the BIS Act, 2016,
+              manufacturing, importing, or selling notified products without a
+              valid ISI Mark license is a punishable offense.
             </p>
           </div>
 
@@ -1134,9 +1404,9 @@ export default function ISIPage() {
               Who needs ISI Mark Certification?
             </h3>
             <p className="text-gray-500 text-[15px] leading-6">
-              Indian manufacturers, foreign manufacturers exporting to India,
-              importers, brand owners, and sellers of notified products are
-              required to obtain ISI Mark Certification.
+              Indian manufacturers, foreign manufacturers exporting to India
+              (via FMCS), importers, brand owners, and sellers of notified
+              products are required to obtain ISI Mark Certification.
             </p>
           </div>
 
@@ -1145,9 +1415,10 @@ export default function ISIPage() {
               How long does it take to get ISI Certification?
             </h3>
             <p className="text-gray-500 text-[15px] leading-6">
-              The ISI Certification process generally takes 30 to 60 days,
-              depending on product type, testing requirements, factory
-              readiness, and BIS inspection timeline.
+              The ISI Certification process typically takes 45 to 60 days under
+              Option-1 (Normal Procedure) and around 30 days under Option-2
+              (Simplified Procedure), depending on product type, testing
+              requirements, factory readiness, and BIS inspection scheduling.
             </p>
           </div>
 
@@ -1156,9 +1427,53 @@ export default function ISIPage() {
               What is the cost of ISI Certification in India?
             </h3>
             <p className="text-gray-500 text-[15px] leading-6">
-              The cost includes BIS application fee, inspection fee, testing
-              charges, marking fee, and license fee. The total cost varies based
-              on the product and applicable Indian Standard.
+              The government fee structure includes a Rs. 1,000 application fee,
+              Rs. 7,000 factory inspection fee, Rs. 1,000 annual license fee,
+              BIS-recognized lab testing charges, and product-specific Minimum
+              Marking Fee (with 50% to 90% concessions for eligible MSMEs,
+              startups, and women entrepreneurs).
+            </p>
+          </div>
+
+          <div>
+            <h3 className="font-semibold text-gray-800">
+              What is the difference between Option-1 (Normal Procedure) and
+              Option-2 (Simplified Procedure) for BIS ISI Certification?
+            </h3>
+            <p className="text-gray-500 text-[15px] leading-6">
+              Under Option-1 (Normal Procedure), BIS inspects the factory first
+              and draws sealed samples for independent lab testing. Under
+              Option-2 (Simplified Procedure), manufacturers submit a valid
+              pre-test report (not older than 90 days) from a BIS-recognized
+              laboratory along with Form-V on Manak Online to shorten overall
+              processing time.
+            </p>
+          </div>
+
+          <div>
+            <h3 className="font-semibold text-gray-800">
+              What is a CM/L number and how can buyers verify an ISI Mark
+              Certificate?
+            </h3>
+            <p className="text-gray-500 text-[15px] leading-6">
+              A CM/L (Certification Manufacturing Licence) number is a unique
+              10-digit license number printed beside or below the ISI Mark on
+              certified products. Manufacturers, importers, and consumers can
+              verify its live validity anytime through the BIS Care App or Manak
+              Online portal.
+            </p>
+          </div>
+
+          <div>
+            <h3 className="font-semibold text-gray-800">
+              What is the validity and renewal process for a BIS ISI Mark
+              License?
+            </h3>
+            <p className="text-gray-500 text-[15px] leading-6">
+              A BIS Scheme-I ISI Mark license is typically granted initially for
+              1 to 2 years and can be renewed for up to 5 years through the Manak
+              Online portal by submitting the annual license fee, Minimum
+              Marking Fee, and CA-certified production details.
             </p>
           </div>
 
@@ -1196,8 +1511,8 @@ export default function ISIPage() {
             </li>
 
             <li>
-              We will check whether a product complies with the BIS standards or
-              not. After reciprocity, the project will move forward accordingly.
+              We verify product conformity against applicable BIS Indian
+              Standards and guide the certification roadmap accordingly.
             </li>
 
             <li>
@@ -1220,8 +1535,15 @@ export default function ISIPage() {
             </li>
 
             <li>
-              If clients lack an in-house testing facility, we also assist them
-              in setting one up.
+              If clients lack an in-house testing facility, we assist them in{" "}
+              <Link
+                href="/laboratory-equipment-and-setup-services"
+                className="text-[#0072b1] hover:underline font-medium"
+              >
+                setting up an in-house testing laboratory
+              </Link>{" "}
+              and arranging calibrated equipment as per the relevant Indian
+              Standard.
             </li>
 
             <li>
@@ -1235,18 +1557,20 @@ export default function ISIPage() {
             </li>
 
             <li>
-              We ensure reliable and punctual service delivery and also visit
-              BIS offices on behalf of clients, if required.
+              We ensure timely, transparent compliance support and follow up
+              with BIS offices on behalf of clients for documentation and
+              inspection coordination.
             </li>
 
             <li>
-              We continuously invest efforts to meet the evolving requirements
-              of BIS.
+              We continuously track evolving BIS Quality Control Orders (QCOs),
+              Indian Standard amendments, and Manak Online guidelines.
             </li>
 
             <li>
-              In case of any concern, we assure you of providing the finest
-              solution.
+              In case of any non-conformity notice or compliance query, our
+              team helps you prepare accurate corrective responses in line with
+              BIS procedures.
             </li>
           </ul>
         </div>

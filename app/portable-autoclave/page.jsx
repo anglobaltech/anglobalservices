@@ -1,11 +1,10 @@
 import Image from "next/image";
 import Link from "next/link";
-import Script from "next/script";
 import { ArrowRight, CheckCircle2, ShieldCheck, Sparkles } from "lucide-react";
 import AutoclaveBreadcrumbs from "@/components/AutoclaveBreadcrumbs";
 
 export const metadata = {
-  title: "Portable Autoclaves | AN Global Services",
+  title: "Portable Autoclaves",
   description:
     "Compact and efficient portable autoclaves for medical, clinical, and laboratory sterilization. Features robust stainless steel build, easy top-loading, and advanced pressure safety.",
   keywords: [
@@ -24,14 +23,26 @@ export const metadata = {
     index: true,
     follow: true,
   },
+  openGraph: {
+    title: "Portable Autoclaves | AN Global Services",
+    description: "Compact and efficient portable autoclaves for medical, clinical, and laboratory sterilization. Features robust stainless steel build, easy top-loading, and advanced pressure safety.",
+    url: "https://www.anglobalservices.com/portable-autoclave",
+    siteName: "AN Global Services",
+    locale: "en_IN",
+    type: "website",
+  },
+  twitter: {
+    card: "summary_large_image",
+    title: "Portable Autoclaves",
+    description: "Compact and efficient portable autoclaves for medical, clinical, and laboratory sterilization. Features robust stainless steel build, easy top-loading, and advanced pressure safety.",
+  },
 };
 
 export default function PortableAutoclavePage() {
   return (
     <main className="w-full bg-gray-50 min-h-screen">
       {/* Schema Markup */}
-      <Script id="portable-autoclave-schema" type="application/ld+json" strategy="afterInteractive">
-        {`
+      <script id="portable-autoclave-schema" type="application/ld+json" dangerouslySetInnerHTML={{ __html: `
         {
           "@context": "https://schema.org",
           "@graph": [
@@ -76,8 +87,7 @@ export default function PortableAutoclavePage() {
             }
           ]
         }
-        `}
-      </Script>
+        ` }} />
 
       {/* Hero Banner Section */}
       <section className="relative w-full bg-gradient-to-r from-[#001c3d] via-[#002f63] to-[#004e8c] text-white py-14 md:py-20 overflow-hidden shadow-md">

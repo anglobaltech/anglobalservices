@@ -1,11 +1,10 @@
 import Image from "next/image";
 import Link from "next/link";
-import Script from "next/script";
 import { CheckCircle2, ShieldCheck, ArrowRight, Sparkles } from "lucide-react";
 import WaterTestingBreadcrumbs from "@/components/WaterTestingBreadcrumbs";
 
 export const metadata = {
-  title: "Conductivity Meter Table Model Manufacturer & Supplier | Benchtop Digital EC & TDS Water Tester | AN Global Services",
+  title: "Conductivity Meter Table Model Manufacturer & Supplier | Benchtop Digital EC & TDS Water Tester",
   description:
     "Leading manufacturer, supplier & exporter of high-precision Conductivity Meter Table Model (Benchtop Digital EC Meter) in India. Features auto-ranging (0.00 μS/cm to 200.0 mS/cm), automatic temperature compensation (ATC 0°C–100°C with Pt100 probe), selectable cell constants (K=0.1, 1.0, 10.0), TDS & salinity modes, backlit LCD, and RS-232 data logging. Perfect for water treatment plants, pharmaceutical, chemical, boiler water, and laboratory analysis. Certified by AN Global Services.",
   keywords: [
@@ -71,6 +70,11 @@ export const metadata = {
     ],
     locale: "en_US",
     type: "website",
+  },
+  twitter: {
+    card: "summary_large_image",
+    title: "Conductivity Meter Table Model Manufacturer & Supplier | Benchtop Digital EC & TDS Water Tester",
+    description: "Leading manufacturer, supplier & exporter of high-precision Conductivity Meter Table Model (Benchtop Digital EC Meter) in India. Features auto-ranging (0.00 \u03bcS/cm to 200.0 mS/cm), automatic temperature compensation (ATC 0\u00b0C\u2013100\u00b0C with Pt100 probe), selectable cell constants (K=0.1, 1.0, 10.0), TDS & salinity modes, backlit LCD, and RS-232 data logging. Perfect for water treatment plants, pharmaceutical, chemical, boiler water, and laboratory analysis. Certified by AN Global Services.",
   },
 };
 
@@ -228,10 +232,9 @@ export default function ConductivityMeterTableModelPage() {
   return (
     <main className="w-full bg-gray-50 min-h-screen">
       {/* Schema Markup for Top-Notch SEO Ranking */}
-      <Script
+      <script
         id="conductivity-meter-table-model-schema"
         type="application/ld+json"
-        strategy="afterInteractive"
         dangerouslySetInnerHTML={{ __html: JSON.stringify(schemaData) }}
       />
 

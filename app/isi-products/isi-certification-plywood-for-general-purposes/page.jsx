@@ -52,7 +52,7 @@ const faqSchema = {
 };
 
 export const metadata = {
-  title: "BIS ISI Certification for Plywood (IS 303:1989) | AN Global Services",
+  title: "BIS ISI Certification for Plywood (IS 303:1989)",
 
   description:
     "Get BIS ISI Certification for Plywood for General Purposes under IS 303:1989 with expert support for testing, documentation, factory inspection, and BIS license approval.",
@@ -99,6 +99,11 @@ export const metadata = {
     canonical:
       "https://www.anglobalservices.com/isi-products/isi-certification-plywood-for-general-purposes",
   },
+  twitter: {
+    card: "summary_large_image",
+    title: "BIS ISI Certification for Plywood (IS 303:1989)",
+    description: "Get BIS ISI Certification for Plywood for General Purposes under IS 303:1989 with expert support for testing, documentation, factory inspection, and BIS license approval.",
+  },
 };
 
 export default function PlywoodForGeneralPurposes() {
@@ -117,6 +122,7 @@ export default function PlywoodForGeneralPurposes() {
               alt="BIS ISI Certification for Plywood for General Purposes IS 303"
               width={420}
               height={320}
+              priority
               className="w-full h-auto object-cover"
               unoptimized
             />

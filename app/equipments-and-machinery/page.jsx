@@ -4,9 +4,25 @@ import { ArrowRight, Settings, CheckCircle2 } from "lucide-react";
 import EquipmentList from "./EquipmentList";
 
 export const metadata = {
-  title: "Premium Industrial Equipments & Machinery | AN Global Services",
+  title: "Premium Industrial Equipments & Machinery",
   description: "Explore our world-class industrial equipments, autoclaves, centrifuges, and lab machinery. High-precision, durable, and globally certified equipment for your manufacturing and testing needs.",
-  keywords: "industrial equipments, laboratory machinery, autoclaves, centrifuges, industrial balances, AN Global Services equipments"
+  keywords: "industrial equipments, laboratory machinery, autoclaves, centrifuges, industrial balances, AN Global Services equipments",
+  alternates: {
+    canonical: "https://www.anglobalservices.com/equipments-and-machinery",
+  },
+  openGraph: {
+    title: "Premium Industrial Equipments & Machinery | AN Global Services",
+    description: "Explore our world-class industrial equipments, autoclaves, centrifuges, and lab machinery. High-precision, durable, and globally certified equipment for your manufacturing and testing needs.",
+    url: "https://www.anglobalservices.com/equipments-and-machinery",
+    siteName: "AN Global Services",
+    locale: "en_IN",
+    type: "website",
+  },
+  twitter: {
+    card: "summary_large_image",
+    title: "Premium Industrial Equipments & Machinery",
+    description: "Explore our world-class industrial equipments, autoclaves, centrifuges, and lab machinery. High-precision, durable, and globally certified equipment for your manufacturing and testing needs.",
+  },
 };
 
 const equipments = [

@@ -5,7 +5,7 @@ export const revalidate = 86400;
 
 export const metadata = {
   title:
-    "BIS ISI Certification for Safety of Electric Toys (IS 15644:2006) | AN Global Services",
+    "BIS ISI Certification for Safety of Electric Toys (IS 15644:2006)",
 
   description:
     "Get BIS ISI Certification for Safety of Electric Toys as per IS 15644:2006. Complete assistance for BIS documentation, product testing, factory inspection, and ISI license approval for electric toy manufacturers in India.",
@@ -55,6 +55,11 @@ export const metadata = {
   alternates: {
     canonical:
       "https://www.anglobalservices.com/isi-products/isi-certificate-safety-of-electric-toys-15644",
+  },
+  twitter: {
+    card: "summary_large_image",
+    title: "BIS ISI Certification for Safety of Electric Toys (IS 15644:2006)",
+    description: "Get BIS ISI Certification for Safety of Electric Toys as per IS 15644:2006. Complete assistance for BIS documentation, product testing, factory inspection, and ISI license approval for electric toy manufacturers in India.",
   },
 };
 export default function SafetyOfElectricToys() {

@@ -5,7 +5,7 @@ export const revalidate = 86400
 
 export const metadata = {
   title:
-    "ISI Certification for Steel Tubes, Tulalers, Steel Fittings IS 1239 (Part 1) | AN Global Services",
+    "ISI Certification for Steel Tubes, Tulalers, Steel Fittings IS 1239 (Part 1)",
 
   description:
     "Get ISI Certification for Steel Tubes, Tubulars and Other Wrought Steel Fittings as per IS 1239 (Part 1):2014. Expert BIS support for documentation, product testing, factory inspection, and ISI license approval for Indian and foreign manufacturers.",
@@ -52,6 +52,11 @@ export const metadata = {
   alternates: {
     canonical:
       "https://www.anglobalservices.com/isi-products/isi-certification-for-steel-tubes-tubulars-part-1-1239",
+  },
+  twitter: {
+    card: "summary_large_image",
+    title: "ISI Certification for Steel Tubes, Tulalers, Steel Fittings IS 1239 (Part 1)",
+    description: "Get ISI Certification for Steel Tubes, Tubulars and Other Wrought Steel Fittings as per IS 1239 (Part 1):2014. Expert BIS support for documentation, product testing, factory inspection, and ISI license approval for Indian and foreign manufacturers.",
   },
 };
 

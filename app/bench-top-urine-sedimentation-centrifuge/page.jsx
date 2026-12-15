@@ -1,6 +1,5 @@
 import Image from "next/image";
 import Link from "next/link";
-import Script from "next/script";
 import { 
   CheckCircle2, 
   ShieldCheck, 
@@ -10,7 +9,7 @@ import {
 import CentrifugeBreadcrumbs from "@/components/CentrifugeBreadcrumbs";
 
 export const metadata = {
-  title: "Bench Top Urine Sedimentation Centrifuge | Urine Centrifuge Machine - AN Global Services",
+  title: "Bench Top Urine Sedimentation Centrifuge | Urine Centrifuge Machine",
   description:
     "High-precision bench top urine sedimentation centrifuge (urine centrifuge) engineered for clinical pathology, nephrology, and diagnostic urinalysis laboratories. Compact benchtop design with soft braking, conical tube rotors, and digital speed control. Request a quote today.",
   keywords: [
@@ -204,10 +203,9 @@ export default function BenchTopUrineSedimentationCentrifugePage() {
   return (
     <main className="w-full bg-gray-50 min-h-screen text-slate-800 antialiased selection:bg-[#0075B6] selection:text-white">
       {/* Schema Markup */}
-      <Script
+      <script
         id="bench-top-urine-sedimentation-centrifuge-schema"
         type="application/ld+json"
-        strategy="afterInteractive"
         dangerouslySetInnerHTML={{ __html: JSON.stringify(schemaData) }}
       />
 

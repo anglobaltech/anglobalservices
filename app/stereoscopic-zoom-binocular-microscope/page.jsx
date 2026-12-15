@@ -1,11 +1,10 @@
 import Image from "next/image";
 import Link from "next/link";
-import Script from "next/script";
 import { CheckCircle2, ShieldCheck, ArrowRight, Sparkles, Activity, Gauge, Settings, Zap } from "lucide-react";
 import MicroscopeBreadcrumbs from "@/components/MicroscopeBreadcrumbs";
 
 export const metadata = {
-  title: "Stereoscopic Zoom Binocular Microscope Manufacturer | Stereo Dissecting Microscope | AN Global Services",
+  title: "Stereoscopic Zoom Binocular Microscope Manufacturer | Stereo Dissecting Microscope",
   description: "Leading manufacturer of Stereoscopic Zoom Binocular Microscopes in India. Continuous zoom 7X–45X (expandable to 180X), dual incident & transmitted LED illumination, 100mm long working distance for dissection, inspection & electronics.",
   keywords: [
     "Stereoscopic Zoom Microscope",
@@ -39,14 +38,18 @@ export const metadata = {
     locale: "en_US",
     type: "website",
   },
+  twitter: {
+    card: "summary_large_image",
+    title: "Stereoscopic Zoom Binocular Microscope Manufacturer | Stereo Dissecting Microscope",
+    description: "Leading manufacturer of Stereoscopic Zoom Binocular Microscopes in India. Continuous zoom 7X\u201345X (expandable to 180X), dual incident & transmitted LED illumination, 100mm long working distance for dissection, inspection & electronics.",
+  },
 };
 
 export default function StereoscopicZoomBinocularMicroscopePage() {
   return (
     <main className="w-full bg-gray-50 min-h-screen">
       {/* Schema Markup for Top-Notch SEO Ranking */}
-      <Script id="stereoscopic-zoom-binocular-microscope-schema" type="application/ld+json" strategy="afterInteractive">
-        {`
+      <script id="stereoscopic-zoom-binocular-microscope-schema" type="application/ld+json" dangerouslySetInnerHTML={{ __html: `
         {
           "@context": "https://schema.org",
           "@graph": [
@@ -170,8 +173,7 @@ export default function StereoscopicZoomBinocularMicroscopePage() {
             }
           ]
         }
-        `}
-      </Script>
+        ` }} />
 
       {/* Hero Banner Section with Expanded Width */}
       <section className="relative w-full bg-gradient-to-r from-[#001c3d] via-[#002f63] to-[#004e8c] text-white py-14 md:py-20 overflow-hidden shadow-md">
