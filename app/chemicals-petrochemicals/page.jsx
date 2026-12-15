@@ -39,10 +39,14 @@ export default function ChemicalsPetrochemicalsPage() {
 
   return (
     <main className="w-full bg-white">
-      <section
-        className="relative w-full h-65 md:h-68 flex items-center justify-center"
-        style={{ backgroundImage: "url('/service/pages-of-services-dash-1.webp')", backgroundSize: "cover", backgroundPosition: "center" }}
-      >
+      <section className="relative w-full h-65 md:h-68 flex items-center justify-center overflow-hidden">
+        <Image
+          src="/service/pages-of-services-dash-1.webp"
+          alt="BIS Certification for Chemicals & Petrochemicals"
+          fill
+          priority
+          className="object-cover object-center"
+        />
         {/* Overlay */}
         <div className="absolute inset-0 bg-[#0a3d62]/40" />
 

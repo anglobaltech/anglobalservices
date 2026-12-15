@@ -55,12 +55,12 @@ export const servicesMenu = [
       },
       {
         name: "BEE REGISTRATION SERVICES",
-        slug: "bee_services",
+        slug: "bee-registration-services",
         root: true,
       },
       {
         name: "GEM REGISTRATION SERVICES",
-        slug: "gem_services",
+        slug: "gem-registration-services",
         root: true,
       },
       {

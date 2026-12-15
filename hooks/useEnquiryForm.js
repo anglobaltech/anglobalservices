@@ -1,8 +1,6 @@
 "use client";
 
 import { useState } from "react";
-import { doc, runTransaction, serverTimestamp } from "firebase/firestore";
-import { db } from "@/src/lib/firebase";
 
 export default function useEnquiryForm() {
   const initialState = {
@@ -31,6 +29,8 @@ export default function useEnquiryForm() {
     setIsSubmitting(true);
 
     try {
+      const { db } = await import("@/src/lib/firebase");
+      const { doc, runTransaction, serverTimestamp } = await import("firebase/firestore");
       const counterRef = doc(db, "counters", "enquiries");
       let newDocId = "";
 

@@ -71,7 +71,7 @@ const products = [
     id: 3,
     name: "Steel Wire Ropes for General Engineering Purposes",
     standard: "IS 2266",
-    link: "/isi-products/isi-certificate-steel-wire-ropes-for-general-engineering-purposes",
+    link: "/isi-products/bis-isi-certification-steel-wire-ropes-general-engineering-purposes-is-2266",
   },
   {
     id: 4,

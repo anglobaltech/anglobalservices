@@ -72,6 +72,16 @@ const nextConfig = {
         destination: "blogs/bis-isi-mark-product-certificate-guide",
         permanent: true, 
       },
+      {
+        source: "/blogs/nabl-accreditation-consultant-india-iso-17025-iso-15189-laboratory-services",
+        destination: "/blogs/nabl-accreditation-consultant-india",
+        permanent: true,
+      },
+      {
+        source: "/nabl-accreditation-consultant-india-iso-17025-iso-15189-laboratory-services",
+        destination: "/blogs/nabl-accreditation-consultant-india",
+        permanent: true,
+      },
        {
         source: "/steel-products",
         destination: "/bis-isi-certification-metal-products",
@@ -95,6 +105,11 @@ const nextConfig = {
       {
         source: "/isi-products/isi-certificate-aluminium-and-aluminium-alloy-bare-foil-for-food-packaging",
         destination: "/isi-products/bis-isi-certification-aluminium-alloy-bare-foil-food-packaging-is-15392",
+        permanent: true,
+      },
+      {
+        source: "/isi-products/isi-certificate-steel-wire-ropes-for-general-engineering-purposes",
+        destination: "/isi-products/bis-isi-certification-steel-wire-ropes-general-engineering-purposes-is-2266",
         permanent: true,
       },
        {
@@ -125,7 +140,9 @@ const nextConfig = {
       { source: "/food-ingredients/mullins-whey-lactose-200-mesh-mullins-whey-inc-usa", destination: "/food-ingredients/mullins-whey-lactose-200-mesh", permanent: true },
       { source: "/food-ingredients/l-carnitine-base-hubei-grand-life-science-technology-co-ltd-china", destination: "/food-ingredients/l-carnitine-base", permanent: true },
       { source: "/food-ingredients/l-glutamine-xinjiang-fufeng-biotechnologies-co-ltd-china", destination: "/food-ingredients/l-glutamine", permanent: true },
-      { source: "/lab_servces", destination: "/laboratory-equipment-and-setup-services", permanent: true }
+      { source: "/lab_servces", destination: "/laboratory-equipment-and-setup-services", permanent: true },
+      { source: "/bee_services", destination: "/bee-registration-services", permanent: true },
+      { source: "/gem_services", destination: "/gem-registration-services", permanent: true }
     ];
   },
   async headers() {

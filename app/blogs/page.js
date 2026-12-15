@@ -4,8 +4,8 @@ import { collection, getDocs, query, orderBy } from "firebase/firestore";
 import { blogs as staticBlogs } from "./blogData";
 import BlogList from "./BlogList";
 
-// Cache blog listing at the edge for 1 hour (ISR) instead of hitting Firestore on every request
-export const revalidate = 3600;
+// Cache with ISR (5 minutes) for fast TTFB while keeping DB updates fresh
+export const revalidate = 300;
 
 export const metadata = {
   title: "Blogs | AN Global Services",

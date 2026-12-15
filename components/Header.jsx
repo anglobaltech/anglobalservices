@@ -12,7 +12,6 @@ export default function Header() {
               alt="AN Global Services Logo"
               width={280}
               height={64}
-              priority
               className="h-10 md:h-12 lg:h-16 w-auto object-contain cursor-pointer transition-transform duration-300 hover:scale-105"
             />
           </div>
