@@ -7,6 +7,10 @@ export const metadata = {
   title: "BEE Registration & Star Labelling Services | AN Global Services",
   description:
     "Get complete BEE Registration and Star Labelling services in India. AN Global Services provides end-to-end support for Bureau of Energy Efficiency compliance, product testing, documentation, and approval.",
+
+  alternates: {
+    canonical: "https://www.anglobalservices.com/bee_services",
+  },
 };
 
 export default function BEERegistrationPage() {

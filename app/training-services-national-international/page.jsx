@@ -5,6 +5,10 @@ export const metadata = {
   title: "Training Services | AN Global Services",
   description:
     "Get complete Training and Certification services for Quality Management Systems. AN Global Services provides end-to-end training and certification support.",
+
+  alternates: {
+    canonical: "https://www.anglobalservices.com/training-services-national-international",
+  },
 };
 
 export default function TrainingPage() {

@@ -6,6 +6,10 @@ export const metadata = {
   title: "Latest Notifications & Updates | AN Global Services",
   description:
     "Stay updated with the latest notifications, regulatory updates, certification announcements, and compliance-related information from AN Global Services.",
+
+  alternates: {
+    canonical: "https://www.anglobalservices.com/latest-notifications",
+  },
 };
 
 const notifications = [

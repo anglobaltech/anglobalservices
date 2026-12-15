@@ -4,6 +4,10 @@ export const metadata = {
   title: "TOYS TESTING & INSPECTION EQUIPMENT | AN GLOBAL SERVICES",
   description:
     "Complete toys testing and inspection equipment for BIS certification as per IS 9873 and IS 15644. Mechanical, flammability, chemical, electrical and sound testing systems.",
+
+  alternates: {
+    canonical: "https://www.anglobalservices.com/equipmentfortoy",
+  },
 };
 
 const equipmentSections = [

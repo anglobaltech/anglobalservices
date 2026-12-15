@@ -6,6 +6,10 @@ export const metadata = {
   title: "Solar Panel Testing & Inspection Equipment | AN Global Services",
   description:
     "Advanced solar panel testing and inspection equipment for PV module verification including HIPOT testing, mechanical load testing, and hail impact testing.",
+
+  alternates: {
+    canonical: "https://www.anglobalservices.com/eqipmentforsolar",
+  },
 };
 
 export default function SolarTestingEquipmentPage() {

@@ -8,6 +8,10 @@ export const metadata = {
     "Exemption for Import of Goods under Quality Control Orders | AN Global Services",
   description:
     "DPIIT notification granting exemption for import of goods shipped before implementation of Quality Control Orders as per BIS Act, 2016.",
+
+  alternates: {
+    canonical: "https://www.anglobalservices.com/notifications/import-exemption-qco-dpiit-feb-2026",
+  },
 };
 
 export default function NotificationDetailPage() {

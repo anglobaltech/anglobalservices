@@ -29,7 +29,7 @@ export const metadata = {
   authors: [{ name: "AN Global Services" }],
 
   alternates: {
-    canonical: "https://www.anglobalservices.com/epr-registration",
+    canonical: "https://www.anglobalservices.com/epr-registration-services",
   },
 };
 

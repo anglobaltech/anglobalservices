@@ -4,6 +4,15 @@ import ExploreFoodDropdownButton from "@/components/ExploreFoodDropdownButton";
 
 import { foodIngredients as products } from "@/data/foodIngredients";
 
+export const metadata = {
+  title: "Bulk Food Ingredients Supplier in India | AN Global Services",
+  description:
+    "Source premium bulk food ingredients in India including Whey Protein, Lactose, Micellar Casein, Makhana, L-Carnitine, Pea Protein, and Creatine Monohydrate from AN Global Services.",
+  alternates: {
+    canonical: "https://www.anglobalservices.com/food-ingredients",
+  },
+};
+
 export default function FoodIngredientsPage() {
   return (
     <div className="min-h-screen bg-gray-50">

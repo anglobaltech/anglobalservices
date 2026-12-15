@@ -7,6 +7,10 @@ export const metadata = {
   title: "Premium Industrial Equipments & Machinery | AN Global Services",
   description: "Explore our world-class industrial equipments, autoclaves, centrifuges, and lab machinery. High-precision, durable, and globally certified equipment for your manufacturing and testing needs.",
   keywords: "industrial equipments, laboratory machinery, autoclaves, centrifuges, industrial balances, AN Global Services equipments"
+,
+  alternates: {
+    canonical: "https://www.anglobalservices.com/equipments-and-machinery",
+  },
 };
 
 const equipments = [

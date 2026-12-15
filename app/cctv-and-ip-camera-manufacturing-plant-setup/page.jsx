@@ -17,6 +17,10 @@ export const metadata = {
     index: true,
     follow: true,
   },
+
+  alternates: {
+    canonical: "https://www.anglobalservices.com/cctv-and-ip-camera-manufacturing-plant-setup",
+  },
 };
 
 export default function CameraManufacturingPlantSetup() {

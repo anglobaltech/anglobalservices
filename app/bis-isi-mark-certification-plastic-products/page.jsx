@@ -5,31 +5,30 @@ export const revalidate = 86400
 
 export const metadata = {
   title:
-    "BIS ISI Certification for Medical Products & Devices in India | AN Global Services",
+    "BIS ISI Certification for Plastic Products in India | AN Global Services",
 
   description:
-    "BIS ISI Certification for medical products and devices in India. Get expert support for documentation, BIS testing, factory inspection, ISI license approval, and compliance with BIS Quality Control Orders. Trusted consultants for fast and hassle-free certification.",
+    "BIS ISI Certification for plastic products in India including UPVC pipes, HDPE pipes, PVC fittings, helmets, and plastic valves. Complete support for documentation, BIS testing, factory audit, and ISI license approval.",
 
   keywords: [
-    "BIS ISI  Certification for Medical Products",
-    "BIS ISI Certification for Medical Devices",
-    "ISI Mark Certification Medical Products",
-    "BIS Certification for Medical Products India",
-    "ISI Mark for Medical Devices",
-    "BIS QCO Medical Products",
-    "BIS Scheme I Medical Products",
-    "BIS Factory Audit Medical Products",
-    "BIS Testing for Medical Devices",
-    "ISI License for Medical Products",
-    "BIS Certification Consultant for Medical Products",
+    "BIS ISI Certification for Plastic Products",
+    "ISI Mark Certification Plastic Products",
+    "BIS Certification for Plastic Pipes India",
+    "ISI Mark for UPVC and HDPE Pipes",
+    "BIS QCO Plastic Products",
+    "BIS Scheme I Plastic Products",
+    "BIS Factory Audit Plastic Products",
+    "BIS Testing for Plastic Products",
+    "ISI License for Plastic Products",
+    "BIS Certification Consultant for Plastic Products",
     "AN Global Services BIS ISI Certification",
   ],
 
   openGraph: {
-    title: "BIS ISI Mark Certification for Medical Products & Devices in India",
+    title: "BIS ISI Mark Certification for Plastic Products in India",
     description:
-      "Apply for BIS ISI Mark Certification for medical products and medical devices with expert assistance for BIS testing, documentation, factory audit, and ISI license approval under BIS Quality Control Orders.",
-    url: "https://www.anglobalservices.com/bis-isi-mark-certification-medical-products",
+      "Apply for BIS ISI Mark Certification for plastic products including UPVC/HDPE pipes, PVC fittings, and helmets with expert assistance for BIS testing, documentation, and factory audit.",
+    url: "https://www.anglobalservices.com/bis-isi-mark-certification-plastic-products",
     siteName: "AN Global Services",
     locale: "en_IN",
     type: "website",
@@ -49,7 +48,7 @@ export const metadata = {
 
   alternates: {
     canonical:
-      "https://www.anglobalservices.com/bis-isi-mark-certification-medical-products",
+      "https://www.anglobalservices.com/bis-isi-mark-certification-plastic-products",
   },
 };
 

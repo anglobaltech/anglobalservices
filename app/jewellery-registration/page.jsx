@@ -30,6 +30,10 @@ export const metadata = {
   },
 
   authors: [{ name: "AN Global Services" }],
+
+  alternates: {
+    canonical: "https://www.anglobalservices.com/jewellery-registration",
+  },
 };
 
 export default function JewelleryRegistrationPage() {

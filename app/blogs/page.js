@@ -11,6 +11,10 @@ export const metadata = {
   title: "Blogs | AN Global Services",
   description:
     "Expert Insights, Compliance Updates, and Industry Guidance on BIS Certification, ISI Mark, and more in India.",
+
+  alternates: {
+    canonical: "https://www.anglobalservices.com/blogs",
+  },
 };
 
 export default async function BlogsPage() {

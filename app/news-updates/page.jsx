@@ -7,6 +7,10 @@ export const metadata = {
   title: "Latest News & Industry Updates | AN Global Services",
   description:
     "Read the latest news, industry insights, regulatory developments, and certification-related updates from AN Global Services across testing, BIS, NABL, WPC, and compliance sectors.",
+
+  alternates: {
+    canonical: "https://www.anglobalservices.com/news-updates",
+  },
 };
 
 

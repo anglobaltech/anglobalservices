@@ -4,6 +4,10 @@ export const metadata = {
   title: "BIS Certified Toys Testing & Safety Compliance Services | AN Global Services",
   description:
     "Get expert assistance for BIS Certified Toys Testing. AN Global Services supports toy manufacturers and importers with safety, chemical, electrical, flammability, torque, and tension testing to meet regulatory requirements in India and global markets.",
+
+  alternates: {
+    canonical: "https://www.anglobalservices.com/toys-testing-services",
+  },
 };
 
 export default function TestingToysPage() {

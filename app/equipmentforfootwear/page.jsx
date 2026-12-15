@@ -4,6 +4,10 @@ export const metadata = {
   title: "Footwear Testing Equipment for BIS Compliance | AN Global Services",
   description:
     "Comprehensive footwear testing equipment for BIS compliance covering physical, mechanical, chemical, and performance testing as per IS standards.",
+
+  alternates: {
+    canonical: "https://www.anglobalservices.com/equipmentforfootwear",
+  },
 };
 
 export default function FootwearTestingEquipmentPage() {

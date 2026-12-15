@@ -9,6 +9,10 @@ export const metadata = {
   title: "genuine baby Diapers | Bulk Supplier India | Premium Quality",
   description: "Looking for premium baby diapers? We import ultra-absorbent, rash-free baby diapers from trusted manufacturers and supply in bulk all over India. Request wholesale pricing today.",
   keywords: "Baby diapers bulk supplier, genuine baby diapers India, Genuine premium baby diapers, wholesale baby hygiene, rash free diapers, ultra absorbent diapers wholesale",
+
+  alternates: {
+    canonical: "https://www.anglobalservices.com/baby-diaper",
+  },
 };
 
 export default function BabyDiapersPage() {

@@ -9,6 +9,10 @@ export const metadata = {
   title: "genuine sanitary Napkins | Bulk Supplier India | Premium Quality",
   description: "Looking for premium sanitary napkins? We import ultra-thin, rash-free, high-absorbency sanitary pads from trusted manufacturers and supply in bulk all over India. Request wholesale pricing today.",
   keywords: "Sanitary napkins bulk supplier, genuine sanitary pads India, Genuine premium sanitary napkins, wholesale feminine hygiene, rash free sanitary pads, ultra thin pads wholesale",
+
+  alternates: {
+    canonical: "https://www.anglobalservices.com/sanitary-napkins",
+  },
 };
 
 export default function SanitaryNapkinsPage() {

@@ -7,6 +7,10 @@ export const metadata = {
     "Import Exemption under Quality Control Orders (S.O. 776(E)) | AN Global Services",
   description:
     "DPIIT Order S.O. 776(E) dated 12 February 2026 granting exemption from Quality Control Orders where purchase orders were placed before implementation and import documents are filed within 180 days.",
+
+  alternates: {
+    canonical: "https://www.anglobalservices.com/notifications/import-exemption-qco-dpiit-feb-2026-so-776e",
+  },
 };
 
 export default function NotificationDetailPage() {

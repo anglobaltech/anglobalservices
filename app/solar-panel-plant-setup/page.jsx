@@ -23,6 +23,10 @@ export const metadata = {
     index: true,
     follow: true,
   },
+
+  alternates: {
+    canonical: "https://www.anglobalservices.com/solar-panel-plant-setup",
+  },
 };
 
 export default function SolarPage() {
