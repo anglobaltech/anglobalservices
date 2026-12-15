@@ -1,11 +1,10 @@
 import Image from "next/image";
 import Link from "next/link";
-import Script from "next/script";
 import { CheckCircle2, ShieldCheck, ArrowRight, Sparkles, Activity, Gauge, Settings, Zap } from "lucide-react";
 import MicroscopeBreadcrumbs from "@/components/MicroscopeBreadcrumbs";
 
 export const metadata = {
-  title: "Trinocular Microscope Manufacturer & Supplier | Laboratory Digital Trinocular Compound Microscope | AN Global Services",
+  title: "Trinocular Microscope Manufacturer & Supplier | Laboratory Digital Trinocular Compound Microscope",
   description: "Leading manufacturer & supplier of professional Trinocular Compound Microscopes in India. Features 30° inclined 360° rotatable trinocular head with dedicated vertical camera phototube, infinite plan achromatic objectives (4x, 10x, 40x, 100x Oil), coaxial coarse/fine focus, and high-intensity LED Koehler illumination.",
   keywords: [
     "Trinocular Microscope",
@@ -42,14 +41,18 @@ export const metadata = {
     locale: "en_US",
     type: "website",
   },
+  twitter: {
+    card: "summary_large_image",
+    title: "Trinocular Microscope Manufacturer & Supplier | Laboratory Digital Trinocular Compound Microscope",
+    description: "Leading manufacturer & supplier of professional Trinocular Compound Microscopes in India. Features 30\u00b0 inclined 360\u00b0 rotatable trinocular head with dedicated vertical camera phototube, infinite plan achromatic objectives (4x, 10x, 40x, 100x Oil), coaxial coarse/fine focus, and high-intensity LED Koehler illumination.",
+  },
 };
 
 export default function TrinocularMicroscopePage() {
   return (
     <main className="w-full bg-gray-50 min-h-screen">
       {/* Schema Markup for Top-Notch SEO Ranking */}
-      <Script id="trinocular-microscope-schema" type="application/ld+json" strategy="afterInteractive">
-        {`
+      <script id="trinocular-microscope-schema" type="application/ld+json" dangerouslySetInnerHTML={{ __html: `
         {
           "@context": "https://schema.org",
           "@graph": [
@@ -173,8 +176,7 @@ export default function TrinocularMicroscopePage() {
             }
           ]
         }
-        `}
-      </Script>
+        ` }} />
 
       {/* Hero Banner Section with Expanded Width */}
       <section className="relative w-full bg-gradient-to-r from-[#001c3d] via-[#002f63] to-[#004e8c] text-white py-14 md:py-20 overflow-hidden shadow-md">

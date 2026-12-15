@@ -1,5 +1,29 @@
 import Image from "next/image";
 
+export const metadata = {
+  title: "BIS Certification for Bolts, Nuts and Fasteners (QCO Order)",
+  description:
+    "Latest QCO notification and mandatory BIS ISI certification guidelines for bolts, nuts, and fasteners in India.",
+  alternates: {
+    canonical: "https://www.anglobalservices.com/notifi_bolts_nuts_order",
+  },
+  openGraph: {
+    title: "BIS Certification for Bolts, Nuts and Fasteners | AN Global Services",
+    description:
+      "Mandatory BIS ISI certification details for bolts, nuts, and fasteners under Government QCO.",
+    url: "https://www.anglobalservices.com/notifi_bolts_nuts_order",
+    siteName: "AN Global Services",
+    locale: "en_IN",
+    type: "website",
+  },
+  twitter: {
+    card: "summary_large_image",
+    title: "BIS Certification for Bolts, Nuts and Fasteners",
+    description:
+      "Mandatory BIS ISI certification guidelines for bolts, nuts, and fasteners in India.",
+  },
+};
+
 export default function BISBoltsNutsFastenersPage() {
   return (
     <div className="w-full bg-white">
@@ -13,7 +37,7 @@ export default function BISBoltsNutsFastenersPage() {
         />
         <div className="absolute inset-0 bg-[#83959d] flex items-center justify-center">
           <div className="max-w-7xl mx-auto">
-            <h1 className="text-white text-3xl md:text-4xl font-extrabold uppercase tracking-wide drop-shadow-[0_4px_4px_rgba(0,0,0,0.9)]">
+            <h1 className="text-white text-center text-3xl md:text-4xl font-extrabold uppercase tracking-wide drop-shadow-[0_4px_4px_rgba(0,0,0,0.9)]">
               BIS Certification of Bolts, Nuts and Fasteners
             </h1>
           </div>

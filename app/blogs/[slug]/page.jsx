@@ -51,8 +51,11 @@ export async function generateMetadata({ params }) {
   // Strips HTML tags from intro for fallback description
   const cleanIntro = blog.intro ? blog.intro.replace(/<[^>]+>/g, '').substring(0, 160) : "";
 
+  const rawTitle = blog.seo?.title || blog.title || "";
+  const cleanTitle = rawTitle.replace(/\s*[|\-–—]\s*AN Global Services\s*$/i, "").trim() || rawTitle;
+
   return {
-    title: blog.seo?.title || `${blog.title} | AN Global Services`,
+    title: cleanTitle,
     description: blog.seo?.description || cleanIntro,
     keywords: blog.seo?.keywords || [],
     alternates: {

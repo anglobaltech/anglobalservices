@@ -1,11 +1,10 @@
 import Image from "next/image";
 import Link from "next/link";
-import Script from "next/script";
 import { CheckCircle2, ShieldCheck, ArrowRight, Sparkles } from "lucide-react";
 import BalanceBreadcrumbs from "@/components/BalanceBreadcrumbs";
 
 export const metadata = {
-  title: "Precision Digital Physical Balance | Lab Weighing Scale | AN Global Services",
+  title: "Precision Digital Physical Balance | Lab Weighing Scale",
   description:
     "Buy high-accuracy Digital Physical Balances for reliable laboratory and industrial weighing. Features large LCD, tare function, and robust build. Get a quote from AN Global Services.",
   keywords: [
@@ -25,14 +24,26 @@ export const metadata = {
     index: true,
     follow: true,
   },
+  openGraph: {
+    title: "Precision Digital Physical Balance | Lab Weighing Scale | AN Global Services",
+    description: "Buy high-accuracy Digital Physical Balances for reliable laboratory and industrial weighing. Features large LCD, tare function, and robust build. Get a quote from AN Global Services.",
+    url: "https://www.anglobalservices.com/physical-balance",
+    siteName: "AN Global Services",
+    locale: "en_IN",
+    type: "website",
+  },
+  twitter: {
+    card: "summary_large_image",
+    title: "Precision Digital Physical Balance | Lab Weighing Scale",
+    description: "Buy high-accuracy Digital Physical Balances for reliable laboratory and industrial weighing. Features large LCD, tare function, and robust build. Get a quote from AN Global Services.",
+  },
 };
 
 export default function PhysicalBalancePage() {
   return (
     <main className="w-full bg-gray-50 min-h-screen">
       {/* Schema Markup */}
-      <Script id="physical-balance-schema" type="application/ld+json" strategy="afterInteractive">
-        {`
+      <script id="physical-balance-schema" type="application/ld+json" dangerouslySetInnerHTML={{ __html: `
         {
           "@context": "https://schema.org",
           "@graph": [
@@ -84,8 +95,7 @@ export default function PhysicalBalancePage() {
             }
           ]
         }
-        `}
-      </Script>
+        ` }} />
 
       {/* Hero Banner Section */}
       <section className="relative w-full bg-gradient-to-r from-[#001c3d] via-[#002f63] to-[#004e8c] text-white py-14 md:py-20 overflow-hidden shadow-md">

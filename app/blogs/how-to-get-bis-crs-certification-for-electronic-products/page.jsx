@@ -5,7 +5,7 @@ export const revalidate = 86400
 
 export const metadata = {
   title:
-    "BIS ISI Mark Certificate in India – Process, Cost, Timeline & Documents| AN Global Services",
+    "BIS ISI Mark Certificate in India \u2013 Process, Cost, Timeline & Documents",
   description:
     "Complete guide on BIS ISI Certification in India including eligibility, required documents, application process, cost, timeline, factory inspection and benefits for manufacturers.",
   keywords: [
@@ -15,6 +15,22 @@ export const metadata = {
     "ISI Certification Cost",
     "Mandatory BIS Certification",
   ],
+  alternates: {
+    canonical: "https://www.anglobalservices.com/blogs/how-to-get-bis-crs-certification-for-electronic-products",
+  },
+  openGraph: {
+    title: "BIS ISI Mark Certificate in India \u2013 Process, Cost, Timeline & Documents | AN Global Services",
+    description: "Complete guide on BIS ISI Certification in India including eligibility, required documents, application process, cost, timeline, factory inspection and benefits for manufacturers.",
+    url: "https://www.anglobalservices.com/blogs/how-to-get-bis-crs-certification-for-electronic-products",
+    siteName: "AN Global Services",
+    locale: "en_IN",
+    type: "website",
+  },
+  twitter: {
+    card: "summary_large_image",
+    title: "BIS ISI Mark Certificate in India \u2013 Process, Cost, Timeline & Documents",
+    description: "Complete guide on BIS ISI Certification in India including eligibility, required documents, application process, cost, timeline, factory inspection and benefits for manufacturers.",
+  },
 };
 
 export default function BISISIPage() {
@@ -59,6 +75,7 @@ export default function BISISIPage() {
             src="/blogs/bis-crs-registration-blog.png"
             alt="BIS CRS Registration for Electronic Products in India"
             fill
+            priority
             className="object-cover"
           />
         </div>

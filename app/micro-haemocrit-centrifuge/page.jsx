@@ -1,6 +1,5 @@
 import Image from "next/image";
 import Link from "next/link";
-import Script from "next/script";
 import { 
   CheckCircle2, 
   ShieldCheck, 
@@ -10,7 +9,7 @@ import {
 import CentrifugeBreadcrumbs from "@/components/CentrifugeBreadcrumbs";
 
 export const metadata = {
-  title: "Micro-Haematocrit Centrifuge | Hematocrit & PCV Centrifuge - AN Global Services",
+  title: "Micro-Haematocrit Centrifuge | Hematocrit & PCV Centrifuge",
   description:
     "High-speed Micro-Haematocrit Centrifuge (Micro Hematocrit Centrifuge / PCV Centrifuge) engineered for capillary blood centrifugation, Packed Cell Volume (PCV) measurement, anemia screening, and micro-plasma separation. Request a quote today.",
   keywords: [
@@ -205,10 +204,9 @@ export default function MicroHaemocritCentrifugePage() {
   return (
     <main className="w-full bg-gray-50 min-h-screen text-slate-800 antialiased selection:bg-[#0075B6] selection:text-white">
       {/* Schema Markup */}
-      <Script
+      <script
         id="micro-haemocrit-centrifuge-schema"
         type="application/ld+json"
-        strategy="afterInteractive"
         dangerouslySetInnerHTML={{ __html: JSON.stringify(schemaData) }}
       />
 

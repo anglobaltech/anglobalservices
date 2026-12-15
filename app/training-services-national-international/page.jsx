@@ -2,9 +2,25 @@ import Image from "next/image";
 import Link from "next/link";
 
 export const metadata = {
-  title: "Training Services | AN Global Services",
+  title: "Training Services",
   description:
     "Get complete Training and Certification services for Quality Management Systems. AN Global Services provides end-to-end training and certification support.",
+  alternates: {
+    canonical: "https://www.anglobalservices.com/training-services-national-international",
+  },
+  openGraph: {
+    title: "Training Services | AN Global Services",
+    description: "Get complete Training and Certification services for Quality Management Systems. AN Global Services provides end-to-end training and certification support.",
+    url: "https://www.anglobalservices.com/training-services-national-international",
+    siteName: "AN Global Services",
+    locale: "en_IN",
+    type: "website",
+  },
+  twitter: {
+    card: "summary_large_image",
+    title: "Training Services",
+    description: "Get complete Training and Certification services for Quality Management Systems. AN Global Services provides end-to-end training and certification support.",
+  },
 };
 
 export default function TrainingPage() {
@@ -20,7 +36,7 @@ export default function TrainingPage() {
         />
         <div className="absolute inset-0 bg-[#0a3d62]/40 flex items-center justify-center">
           <div className="max-w-6xl mx-auto px-4">
-            <h1 className="text-white text-3xl md:text-4xl font-extrabold tracking-wide drop-shadow-[0_4px_4px_rgba(0,0,0,0.9)]">
+            <h1 className="text-white text-center text-3xl md:text-4xl font-extrabold tracking-wide drop-shadow-[0_4px_4px_rgba(0,0,0,0.9)]">
               QUALITY MANAGEMENT AND TRAINING PROGRAM
             </h1>
           </div>

@@ -1,11 +1,10 @@
 import Image from "next/image";
 import Link from "next/link";
-import Script from "next/script";
 import { CheckCircle2, ShieldCheck, ArrowRight, Sparkles } from "lucide-react";
 import WaterTestingBreadcrumbs from "@/components/WaterTestingBreadcrumbs";
 
 export const metadata = {
-  title: "Water and Soil Analysis Kit Manufacturer & Supplier | Portable Multi-Parameter Field Kit | AN Global Services",
+  title: "Water and Soil Analysis Kit Manufacturer & Supplier | Portable Multi-Parameter Field Kit",
   description:
     "Leading manufacturer, supplier & exporter of high-accuracy Water and Soil Analysis Kits (Model ACM-WSA-800) in India. Portable briefcase design testing 7 critical parameters: pH (0–14), Conductivity / EC (0–200 mS/cm), Total Dissolved Solids (TDS), Dissolved Oxygen (DO 0–20 ppm), Salinity, ORP / mV (±1999 mV), and Temperature with Automatic Temperature Compensation (ATC). Battery-cum-mains operation with multi-sensor quick-connect ports. Complete with sensors, calibration standards, and rugged carrying case. Certified by AN Global Services.",
   keywords: [
@@ -70,6 +69,11 @@ export const metadata = {
     ],
     locale: "en_US",
     type: "website",
+  },
+  twitter: {
+    card: "summary_large_image",
+    title: "Water and Soil Analysis Kit Manufacturer & Supplier | Portable Multi-Parameter Field Kit",
+    description: "Leading manufacturer, supplier & exporter of high-accuracy Water and Soil Analysis Kits (Model ACM-WSA-800) in India. Portable briefcase design testing 7 critical parameters: pH (0\u201314), Conductivity / EC (0\u2013200 mS/cm), Total Dissolved Solids (TDS), Dissolved Oxygen (DO 0\u201320 ppm), Salinity, ORP / mV (\u00b11999 mV), and Temperature with Automatic Temperature Compensation (ATC). Battery-cum-mains operation with multi-sensor quick-connect ports. Complete with sensors, calibration standards, and rugged carrying case. Certified by AN Global Services.",
   },
 };
 
@@ -218,10 +222,9 @@ export default function WaterSoilAnalysisKitPage() {
   return (
     <main className="w-full bg-gray-50 min-h-screen">
       {/* Schema Markup for Top-Notch SEO Ranking */}
-      <Script
+      <script
         id="water-soil-analysis-kit-schema"
         type="application/ld+json"
-        strategy="afterInteractive"
         dangerouslySetInnerHTML={{ __html: JSON.stringify(schemaData) }}
       />
 

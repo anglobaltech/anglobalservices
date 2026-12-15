@@ -5,7 +5,7 @@ export const revalidate = 86400;
 
 export const metadata = {
   title:
-    "ISI Certification for Non-Pressure UPVC Pipes for Drainage & Sewerage IS 15328 | AN Global Services",
+    "ISI Certification for Non-Pressure UPVC Pipes for Drainage & Sewerage IS 15328",
 
   description:
     "Get ISI Certification for Non-Pressure UPVC Pipes for Drainage and Sewerage Systems as per IS 15328:2003. Expert BIS support for documentation, product testing, factory inspection, and ISI license approval for Indian and foreign manufacturers.",
@@ -53,6 +53,11 @@ export const metadata = {
   alternates: {
     canonical:
       "https://www.anglobalservices.com/isi-products/isi-certification-for-non-pressure-upvc-pipes-15328",
+  },
+  twitter: {
+    card: "summary_large_image",
+    title: "ISI Certification for Non-Pressure UPVC Pipes for Drainage & Sewerage IS 15328",
+    description: "Get ISI Certification for Non-Pressure UPVC Pipes for Drainage and Sewerage Systems as per IS 15328:2003. Expert BIS support for documentation, product testing, factory inspection, and ISI license approval for Indian and foreign manufacturers.",
   },
 };
 

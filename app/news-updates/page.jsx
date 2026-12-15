@@ -4,9 +4,25 @@ import Link from "next/link";
 export const revalidate = 86400
 
 export const metadata = {
-  title: "Latest News & Industry Updates | AN Global Services",
+  title: "Latest News & Industry Updates",
   description:
     "Read the latest news, industry insights, regulatory developments, and certification-related updates from AN Global Services across testing, BIS, NABL, WPC, and compliance sectors.",
+  alternates: {
+    canonical: "https://www.anglobalservices.com/news-updates",
+  },
+  openGraph: {
+    title: "Latest News & Industry Updates | AN Global Services",
+    description: "Read the latest news, industry insights, regulatory developments, and certification-related updates from AN Global Services across testing, BIS, NABL, WPC, and compliance sectors.",
+    url: "https://www.anglobalservices.com/news-updates",
+    siteName: "AN Global Services",
+    locale: "en_IN",
+    type: "website",
+  },
+  twitter: {
+    card: "summary_large_image",
+    title: "Latest News & Industry Updates",
+    description: "Read the latest news, industry insights, regulatory developments, and certification-related updates from AN Global Services across testing, BIS, NABL, WPC, and compliance sectors.",
+  },
 };
 
 
@@ -77,11 +93,12 @@ export default function NewsUpdatesPage() {
                src="/service/pages-of-services-dash-1.webp"
                alt="Latest Notifications"
                fill
+               priority
                className="object-cover"
              />
              <div className="absolute inset-0 bg-[#0a3d62]/40 flex items-center justify-center">
-               <div className="max-w-7xl mx-auto">
-                 <h1 className="text-white text-4xl font-extrabold tracking-wide drop-shadow-[0_4px_4px_rgba(0,0,0,0.9)]">
+               <div className="max-w-7xl mx-auto px-4">
+                 <h1 className="text-white text-center text-4xl font-extrabold tracking-wide drop-shadow-[0_4px_4px_rgba(0,0,0,0.9)]">
                     NEWS & REGULATORY UPDATE
                  </h1>
                </div>

@@ -9,6 +9,22 @@ export const metadata = {
   title: "genuine adult Diapers | Bulk Supplier India | Premium Quality",
   description: "Looking for premium adult diapers? We import ultra-absorbent, leak-proof adult diapers from trusted manufacturers and supply in bulk all over India. Request wholesale pricing today.",
   keywords: "Adult diapers bulk supplier, genuine adult diapers India, Genuine premium adult diapers, wholesale incontinence products, leak proof adult diapers, adult diapers wholesale",
+  alternates: {
+    canonical: "https://www.anglobalservices.com/adult-diaper",
+  },
+  openGraph: {
+    title: "genuine adult Diapers | Bulk Supplier India | Premium Quality | AN Global Services",
+    description: "Looking for premium adult diapers? We import ultra-absorbent, leak-proof adult diapers from trusted manufacturers and supply in bulk all over India. Request wholesale pricing today.",
+    url: "https://www.anglobalservices.com/adult-diaper",
+    siteName: "AN Global Services",
+    locale: "en_IN",
+    type: "website",
+  },
+  twitter: {
+    card: "summary_large_image",
+    title: "genuine adult Diapers | Bulk Supplier India | Premium Quality",
+    description: "Looking for premium adult diapers? We import ultra-absorbent, leak-proof adult diapers from trusted manufacturers and supply in bulk all over India. Request wholesale pricing today.",
+  },
 };
 
 export default function AdultDiapersPage() {
@@ -91,6 +107,9 @@ export default function AdultDiapersPage() {
             <img 
               src="/service/trading-products/dash-image-for-trading-products-adult-diapers.png"
               alt="Premium Adult Diapers"
+              fetchPriority="high"
+              loading="eager"
+              decoding="sync"
               className="w-full h-full object-cover object-left sm:object-right-bottom block"
             />
             <div className="absolute inset-0 bg-gradient-to-r from-[#051c35]/95 via-[#051c35]/60 to-transparent lg:via-[#051c35]/30"></div>
@@ -100,7 +119,7 @@ export default function AdultDiapersPage() {
           <div className="col-start-1 row-start-1 relative z-10 w-full h-full flex items-center">
             <div className="w-full max-w-[90rem] mx-auto px-4 sm:px-6 lg:px-8 py-10 sm:py-6 lg:py-10 xl:py-12 2xl:py-16">
               <div className="w-full sm:w-[45%] md:w-[45%] lg:w-[42%] xl:w-[48%] 2xl:w-[45%]">
-                <LazySection className="flex flex-col items-start w-full">
+                <div className="flex flex-col items-start w-full">
                   
                   <div className="inline-flex items-center gap-1 sm:gap-1.5 md:gap-2 px-3 py-1 md:px-3 md:py-1.5 lg:px-4 lg:py-1.5 xl:px-6 xl:py-2.5 2xl:py-3 rounded-full bg-white/10 backdrop-blur-md border border-white/20 text-blue-300 text-[10px] sm:text-[8px] md:text-[9px] lg:text-[10px] xl:text-xs 2xl:text-sm font-bold tracking-widest uppercase mb-4 sm:mb-2 md:mb-3 lg:mb-3 xl:mb-6 shadow-2xl">
                     ★ Sourced from Trusted ISI Manufacturers
@@ -137,7 +156,7 @@ export default function AdultDiapersPage() {
                     <RequestPricingButton productName="Adult Diapers (Imported)" category="Imported Products" theme="blue" />
                   </div>
                   
-                </LazySection>
+                </div>
               </div>
             </div>
           </div>

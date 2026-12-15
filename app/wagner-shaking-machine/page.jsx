@@ -1,11 +1,10 @@
 import Image from "next/image";
 import Link from "next/link";
-import Script from "next/script";
 import { CheckCircle2, ShieldCheck, ArrowRight, Sparkles, Activity, Gauge, Settings, Zap } from "lucide-react";
 import ShakerBreadcrumbs from "@/components/ShakerBreadcrumbs";
 
 export const metadata = {
-  title: "Wagner Shaking Machine (End-Over-End Shaker) Manufacturer | Rotary Agitator | AN Global Services",
+  title: "Wagner Shaking Machine (End-Over-End Shaker) Manufacturer | Rotary Agitator",
   description: "Manufacturer & supplier of heavy-duty Wagner Shaking Machines (End-Over-End Rotary Shakers) in India. 360° circular rotary tumbling (30–60 RPM) for soil leaching, mineral extraction, and chemical dissolution per IS 2720.",
   keywords: [
     "Wagner Shaking Machine",
@@ -41,14 +40,18 @@ export const metadata = {
     locale: "en_US",
     type: "website",
   },
+  twitter: {
+    card: "summary_large_image",
+    title: "Wagner Shaking Machine (End-Over-End Shaker) Manufacturer | Rotary Agitator",
+    description: "Manufacturer & supplier of heavy-duty Wagner Shaking Machines (End-Over-End Rotary Shakers) in India. 360\u00b0 circular rotary tumbling (30\u201360 RPM) for soil leaching, mineral extraction, and chemical dissolution per IS 2720.",
+  },
 };
 
 export default function WagnerShakingMachinePage() {
   return (
     <main className="w-full bg-gray-50 min-h-screen">
       {/* Schema Markup for Top-Notch SEO Ranking */}
-      <Script id="wagner-shaking-machine-schema" type="application/ld+json" strategy="afterInteractive">
-        {`
+      <script id="wagner-shaking-machine-schema" type="application/ld+json" dangerouslySetInnerHTML={{ __html: `
         {
           "@context": "https://schema.org",
           "@graph": [
@@ -172,8 +175,7 @@ export default function WagnerShakingMachinePage() {
             }
           ]
         }
-        `}
-      </Script>
+        ` }} />
 
       {/* Hero Banner Section with Expanded Width */}
       <section className="relative w-full bg-gradient-to-r from-[#001c3d] via-[#002f63] to-[#004e8c] text-white py-14 md:py-20 overflow-hidden shadow-md">

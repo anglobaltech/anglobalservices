@@ -18,13 +18,29 @@ export async function generateMetadata({ params }) {
     };
   }
 
+  const rawTitle = product.seoTitle || `${product.name} | Premium Bulk Food Ingredients`;
+  const cleanTitle = rawTitle.replace(/\s*[|\-–—]\s*AN Global Services\s*$/i, "").trim() || rawTitle;
+
   return {
-    title: product.seoTitle || `${product.name} | Premium Bulk Food Ingredients`,
+    title: cleanTitle,
     description: product.seoDescription || product.intro,
+    alternates: {
+      canonical: `https://www.anglobalservices.com/food-ingredients/${product.slug}`,
+    },
     openGraph: {
       title: product.seoTitle || product.name,
       description: product.seoDescription || product.intro,
+      url: `https://www.anglobalservices.com/food-ingredients/${product.slug}`,
+      siteName: "AN Global Services",
+      locale: "en_IN",
+      type: "website",
       images: [{ url: product.image }],
+    },
+    twitter: {
+      card: "summary_large_image",
+      title: cleanTitle,
+      description: product.seoDescription || product.intro,
+      images: [product.image],
     },
   };
 }
@@ -92,7 +108,7 @@ export default async function ProductPage({ params }) {
               <span className="text-white font-semibold">{product.name}</span>
             </nav>
 
-            <LazySection className="flex flex-col md:flex-row items-center gap-12 lg:gap-20">
+            <div className="flex flex-col md:flex-row items-center gap-12 lg:gap-20">
               <div className={`w-full ${product.image ? 'md:w-1/2' : 'md:max-w-4xl'}`}>
                 <div className="inline-flex items-center gap-2 px-4 py-1.5 rounded-full bg-white/10 backdrop-blur-sm border border-white/20 text-[#60B5F0] text-xs font-bold tracking-widest uppercase mb-6 shadow-xl">
                   ★ {product.badge || product.category}
@@ -133,13 +149,15 @@ export default async function ProductPage({ params }) {
                         alt={product.name}
                         width={400}
                         height={400}
+                        priority
+                        fetchPriority="high"
                         className="object-contain drop-shadow-2xl group-hover:scale-105 transition-transform duration-500 ease-out"
                       />
                     </div>
                   </div>
                 </div>
               )}
-            </LazySection>
+            </div>
           </div>
         </section>
 

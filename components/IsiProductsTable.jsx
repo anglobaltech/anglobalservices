@@ -15,13 +15,17 @@ const generateSlug = (text) => {
     .replace(/(^-|-$)+/g, "");
 };
 
-export default function IsiProductsTable() {
+export default function IsiProductsTable({ initialProducts = null }) {
   const [searchQuery, setSearchQuery] = useState("");
-  // Start with static products so the table isn't empty while loading
-  const [allProducts, setAllProducts] = useState(staticProducts); 
-  const [loading, setLoading] = useState(true);
+  const hasInitialProducts = Array.isArray(initialProducts) && initialProducts.length > 0;
+  // Use SSR products when provided so Googlebot sees all products in initial HTML
+  const [allProducts, setAllProducts] = useState(
+    hasInitialProducts ? initialProducts : staticProducts
+  );
+  const [loading, setLoading] = useState(!hasInitialProducts);
 
   useEffect(() => {
+    if (hasInitialProducts) return;
     const fetchLiveProducts = async () => {
       try {
         const querySnapshot = await getDocs(collection(db, "isi_products"));
@@ -72,7 +76,7 @@ export default function IsiProductsTable() {
     };
 
     fetchLiveProducts();
-  }, []);
+  }, [hasInitialProducts]);
 
   const filteredProducts = allProducts.filter((product) => {
     const query = searchQuery.toLowerCase();

@@ -1,11 +1,10 @@
 import Image from "next/image";
 import Link from "next/link";
-import Script from "next/script";
 import { CheckCircle2, ShieldCheck, ArrowRight, Sparkles, Orbit, Gauge, Settings, Zap } from "lucide-react";
 import ShakerBreadcrumbs from "@/components/ShakerBreadcrumbs";
 
 export const metadata = {
-  title: "Rotary Flask Shaker Manufacturer & Supplier | Laboratory Orbital Flask Shaker | AN Global Services",
+  title: "Rotary Flask Shaker Manufacturer & Supplier | Laboratory Orbital Flask Shaker",
   description:
     "Leading manufacturer & supplier of heavy-duty Rotary Flask Shakers (Orbital Flask Shakers) in India. Features 50–350 RPM digital PID speed control, universal stainless steel flask clamps (50ml–1000ml), brushless DC motor, and vibration-free counterbalanced platform. Complete lab setup & calibration by AN Global Services.",
   keywords: [
@@ -54,14 +53,18 @@ export const metadata = {
     locale: "en_US",
     type: "website",
   },
+  twitter: {
+    card: "summary_large_image",
+    title: "Rotary Flask Shaker Manufacturer & Supplier | Laboratory Orbital Flask Shaker",
+    description: "Leading manufacturer & supplier of heavy-duty Rotary Flask Shakers (Orbital Flask Shakers) in India. Features 50\u2013350 RPM digital PID speed control, universal stainless steel flask clamps (50ml\u20131000ml), brushless DC motor, and vibration-free counterbalanced platform. Complete lab setup & calibration by AN Global Services.",
+  },
 };
 
 export default function RotaryFlaskShakerPage() {
   return (
     <main className="w-full bg-gray-50 min-h-screen">
       {/* Schema Markup for Top-Notch SEO Ranking */}
-      <Script id="rotary-flask-shaker-schema" type="application/ld+json" strategy="afterInteractive">
-        {`
+      <script id="rotary-flask-shaker-schema" type="application/ld+json" dangerouslySetInnerHTML={{ __html: `
         {
           "@context": "https://schema.org",
           "@graph": [
@@ -195,8 +198,7 @@ export default function RotaryFlaskShakerPage() {
             }
           ]
         }
-        `}
-      </Script>
+        ` }} />
 
       {/* Hero Banner Section */}
       <section className="relative w-full bg-gradient-to-r from-[#001c3d] via-[#002f63] to-[#004e8c] text-white py-14 md:py-20 overflow-hidden shadow-md">

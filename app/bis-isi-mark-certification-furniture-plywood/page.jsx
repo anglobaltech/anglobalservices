@@ -5,7 +5,7 @@ import Link from "next/link";
 export const revalidate = 86400
 
 export const metadata = {
-  title: "BIS ISI Certification for Furniture & Plywood | AN Global Services",
+  title: "BIS ISI Certification for Furniture & Plywood",
 
   description:
     "Get BIS ISI Certification for furniture and plywood in India as per Furniture QCO 2025 & IS 303. AN Global Services provides complete support for BIS licensing, factory audit, testing, documentation, and approval for manufacturers and importers.",
@@ -34,6 +34,19 @@ export const metadata = {
   robots: {
     index: true,
     follow: true,
+  },
+  openGraph: {
+    title: "BIS ISI Certification for Furniture & Plywood | AN Global Services",
+    description: "Get BIS ISI Certification for furniture and plywood in India as per Furniture QCO 2025 & IS 303. AN Global Services provides complete support for BIS licensing, factory audit, testing, documentation, and approval for manufacturers and importers.",
+    url: "https://www.anglobalservices.com/bis-isi-mark-certification-furniture-plywood",
+    siteName: "AN Global Services",
+    locale: "en_IN",
+    type: "website",
+  },
+  twitter: {
+    card: "summary_large_image",
+    title: "BIS ISI Certification for Furniture & Plywood",
+    description: "Get BIS ISI Certification for furniture and plywood in India as per Furniture QCO 2025 & IS 303. AN Global Services provides complete support for BIS licensing, factory audit, testing, documentation, and approval for manufacturers and importers.",
   },
 };
 

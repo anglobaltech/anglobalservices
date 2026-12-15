@@ -4,7 +4,7 @@ import Link from "next/link";
 export const revalidate = 86400;
 
 export const metadata = {
-  title: "BIS ISI Certification for Metal Products | AN Global Services",
+  title: "BIS ISI Certification for Metal Products",
 
   description:
     "Get BIS ISI Certification for steel products in India. Expert assistance for documentation, product testing, factory inspection, ISI license approval, and compliance with BIS Quality Control Orders for steel materials. Trusted, fast, and hassle-free BIS certification services.",
@@ -51,6 +51,11 @@ export const metadata = {
   alternates: {
     canonical:
       "https://www.anglobalservices.com/bis-isi-certification-metal-products",
+  },
+  twitter: {
+    card: "summary_large_image",
+    title: "BIS ISI Certification for Metal Products",
+    description: "Get BIS ISI Certification for steel products in India. Expert assistance for documentation, product testing, factory inspection, ISI license approval, and compliance with BIS Quality Control Orders for steel materials. Trusted, fast, and hassle-free BIS certification services.",
   },
 };
 
@@ -164,7 +169,7 @@ export default function ISIMetalProductsPage() {
         />
         <div className="absolute inset-0 bg-[#0a3d62]/40 flex items-center justify-center">
           <div className="max-w-6xl mx-auto px-4">
-            <h1 className="text-white text-3xl md:text-4xl uppercase font-extrabold tracking-wide drop-shadow-[0_4px_4px_rgba(0,0,0,0.9)]">
+            <h1 className="text-white text-center text-3xl md:text-4xl uppercase font-extrabold tracking-wide drop-shadow-[0_4px_4px_rgba(0,0,0,0.9)]">
               BIS ISI Certification For Metal Products
             </h1>
           </div>
@@ -316,9 +321,9 @@ export default function ISIMetalProductsPage() {
 
         <div className="max-w-7xl mx-auto px-4 pb-10">
           <div className="mb-6">
-            <h1 className="text-xl font-semibold text-gray-900 uppercase">
+            <h2 className="text-xl font-semibold text-gray-900 uppercase">
               Documents Required for BIS (ISI) Certification for Steel Products
-            </h1>
+            </h2>
             <div className=" h-0.5 w-full bg-gray-200 relative">
               <span className="absolute left-0 top-0 h-0.5 md:w-190 w-30 bg-[#1f6ed5]"></span>
             </div>

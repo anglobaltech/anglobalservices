@@ -3,7 +3,7 @@ import Link from "next/link";
 export const revalidate = 86400;
 export const metadata = {
   title:
-    "ISI Certification for Furniture Beds IS 17635:2022 | AN Global Services",
+    "ISI Certification for Furniture Beds IS 17635:2022",
 
   description:
     "Get BIS ISI Certification for Furniture – Beds as per IS 17635:2022. Complete support for documentation, product testing, factory inspection, and ISI license approval under BIS Product Certification Scheme-I.",
@@ -46,6 +46,11 @@ export const metadata = {
   alternates: {
     canonical:
       "https://www.anglobalservices.com/isi-products/isi-certificate-furniture-beds",
+  },
+  twitter: {
+    card: "summary_large_image",
+    title: "ISI Certification for Furniture Beds IS 17635:2022",
+    description: "Get BIS ISI Certification for Furniture \u2013 Beds as per IS 17635:2022. Complete support for documentation, product testing, factory inspection, and ISI license approval under BIS Product Certification Scheme-I.",
   },
 };
 

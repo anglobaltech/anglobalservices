@@ -3,7 +3,7 @@ export const revalidate = 86400
 
 export const metadata = {
   title:
-    "BIS ISI Certification for LPG Domestic Gas Stoves (IS 4246:2002) | AN Global Services",
+    "BIS ISI Certification for LPG Domestic Gas Stoves (IS 4246:2002)",
 
   description:
     "Get BIS ISI Certification for LPG Domestic Gas Stoves as per IS 4246:2002. Complete assistance for BIS documentation, product testing, factory inspection, and ISI license approval for LPG gas stove manufacturers in India.",
@@ -54,6 +54,11 @@ export const metadata = {
   alternates: {
     canonical:
       "https://www.anglobalservices.com/isi-products/isi-certificate-domestic-gas-stove",
+  },
+  twitter: {
+    card: "summary_large_image",
+    title: "BIS ISI Certification for LPG Domestic Gas Stoves (IS 4246:2002)",
+    description: "Get BIS ISI Certification for LPG Domestic Gas Stoves as per IS 4246:2002. Complete assistance for BIS documentation, product testing, factory inspection, and ISI license approval for LPG gas stove manufacturers in India.",
   },
 };
 export default function DomesticGasStove() {

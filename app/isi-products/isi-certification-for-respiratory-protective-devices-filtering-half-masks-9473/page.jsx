@@ -4,7 +4,7 @@ export const revalidate = 86400;
 
 export const metadata = {
   title:
-    "ISI Certification for Respiratory Protective Devices IS 9473 | AN Global Services",
+    "ISI Certification for Respiratory Protective Devices IS 9473",
 
   description:
     "Get ISI Certification for Respiratory Protective Devices such as Filtering Half Masks as per IS 9473. Expert BIS support for documentation, product testing, factory inspection, and ISI license approval for Indian and foreign manufacturers.",
@@ -51,6 +51,11 @@ export const metadata = {
   alternates: {
     canonical:
       "https://www.anglobalservices.com/isi-products/isi-certification-for-respiratory-protective-devices-filtering-half-masks-9473",
+  },
+  twitter: {
+    card: "summary_large_image",
+    title: "ISI Certification for Respiratory Protective Devices IS 9473",
+    description: "Get ISI Certification for Respiratory Protective Devices such as Filtering Half Masks as per IS 9473. Expert BIS support for documentation, product testing, factory inspection, and ISI license approval for Indian and foreign manufacturers.",
   },
 };
 

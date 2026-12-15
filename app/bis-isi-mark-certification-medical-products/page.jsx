@@ -5,7 +5,7 @@ export const revalidate = 86400
 
 export const metadata = {
   title:
-    "BIS ISI Certification for Medical Products & Devices | AN Global Services",
+    "BIS ISI Certification for Medical Products & Devices",
 
   description:
     "Get BIS ISI Certification for medical products and medical devices in India. Expert assistance for documentation, testing, factory audit, ISI license approval, and compliance under BIS Quality Control Orders. Trusted, fast, and hassle-free certification services.",
@@ -53,6 +53,11 @@ export const metadata = {
   alternates: {
     canonical:
       "https://www.anglobalservices.com/bis-isi-mark-certification-medical-products",
+  },
+  twitter: {
+    card: "summary_large_image",
+    title: "BIS ISI Certification for Medical Products & Devices",
+    description: "Get BIS ISI Certification for medical products and medical devices in India. Expert assistance for documentation, testing, factory audit, ISI license approval, and compliance under BIS Quality Control Orders. Trusted, fast, and hassle-free certification services.",
   },
 };
 

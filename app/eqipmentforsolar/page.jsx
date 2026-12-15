@@ -3,9 +3,25 @@ import Image from "next/image";
 export const revalidate = 86400
 
 export const metadata = {
-  title: "Solar Panel Testing & Inspection Equipment | AN Global Services",
+  title: "Solar Panel Testing & Inspection Equipment",
   description:
     "Advanced solar panel testing and inspection equipment for PV module verification including HIPOT testing, mechanical load testing, and hail impact testing.",
+  alternates: {
+    canonical: "https://www.anglobalservices.com/eqipmentforsolar",
+  },
+  openGraph: {
+    title: "Solar Panel Testing & Inspection Equipment | AN Global Services",
+    description: "Advanced solar panel testing and inspection equipment for PV module verification including HIPOT testing, mechanical load testing, and hail impact testing.",
+    url: "https://www.anglobalservices.com/eqipmentforsolar",
+    siteName: "AN Global Services",
+    locale: "en_IN",
+    type: "website",
+  },
+  twitter: {
+    card: "summary_large_image",
+    title: "Solar Panel Testing & Inspection Equipment",
+    description: "Advanced solar panel testing and inspection equipment for PV module verification including HIPOT testing, mechanical load testing, and hail impact testing.",
+  },
 };
 
 export default function SolarTestingEquipmentPage() {
@@ -21,7 +37,7 @@ export default function SolarTestingEquipmentPage() {
         />
         <div className="absolute inset-0 bg-[#0a3d62]/40 flex items-center justify-center">
           <div className="max-w-6xl mx-auto px-4">
-            <h1 className="text-white text-3xl md:text-4xl font-extrabold tracking-wide drop-shadow-[0_4px_4px_rgba(0,0,0,0.9)]">
+            <h1 className="text-white text-center text-3xl md:text-4xl font-extrabold tracking-wide drop-shadow-[0_4px_4px_rgba(0,0,0,0.9)]">
               SOLAR PANEL TESTING & INSPECTION EQUIPMENT
             </h1>
           </div>

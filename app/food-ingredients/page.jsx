@@ -4,6 +4,43 @@ import ExploreFoodDropdownButton from "@/components/ExploreFoodDropdownButton";
 
 import { foodIngredients as products } from "@/data/foodIngredients";
 
+export const metadata = {
+  title: "Bulk Food Ingredients, Dairy Proteins & Nutritional Solutions",
+  description:
+    "Direct bulk supply of imported whey protein (WPC 80, WPI 90), micellar casein, lactose, L-carnitine, L-glutamine, and Phool Makhana across India.",
+  keywords: [
+    "bulk food ingredients India",
+    "whey protein concentrate 80 supplier",
+    "dairy proteins import India",
+    "nutritional ingredients supplier AN Global Services",
+  ],
+  alternates: {
+    canonical: "https://www.anglobalservices.com/food-ingredients",
+  },
+  openGraph: {
+    title: "Bulk Food Ingredients & Nutritional Solutions | AN Global Services",
+    description:
+      "Reliable bulk supply of dairy proteins, amino acids, lactose, and natural food ingredients across India.",
+    url: "https://www.anglobalservices.com/food-ingredients",
+    siteName: "AN Global Services",
+    locale: "en_IN",
+    type: "website",
+    images: [
+      {
+        url: "https://www.anglobalservices.com/food-items/dash-image-food-ingredients-1.webp",
+        alt: "Bulk Food Ingredients & Nutritional Solutions",
+      },
+    ],
+  },
+  twitter: {
+    card: "summary_large_image",
+    title: "Bulk Food Ingredients & Nutritional Solutions",
+    description:
+      "Bulk dairy proteins, food ingredients, and nutritional raw materials in India.",
+    images: ["https://www.anglobalservices.com/food-items/dash-image-food-ingredients-1.webp"],
+  },
+};
+
 export default function FoodIngredientsPage() {
   return (
     <div className="min-h-screen bg-gray-50">
@@ -18,6 +55,9 @@ export default function FoodIngredientsPage() {
                 <img
                   src="/food-items/dash-image-food-ingredients-1.webp"
                   alt="Food Ingredients & Bulk Supply"
+                  fetchPriority="high"
+                  loading="eager"
+                  decoding="sync"
                   className="w-full h-full object-cover object-left sm:h-auto sm:object-contain block min-h-[450px] sm:min-h-0"
                 />
                 <div className="absolute inset-0 bg-black/10"></div>

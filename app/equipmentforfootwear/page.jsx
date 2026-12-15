@@ -1,9 +1,25 @@
 import Image from "next/image";
 
 export const metadata = {
-  title: "Footwear Testing Equipment for BIS Compliance | AN Global Services",
+  title: "Footwear Testing Equipment for BIS Compliance",
   description:
     "Comprehensive footwear testing equipment for BIS compliance covering physical, mechanical, chemical, and performance testing as per IS standards.",
+  alternates: {
+    canonical: "https://www.anglobalservices.com/equipmentforfootwear",
+  },
+  openGraph: {
+    title: "Footwear Testing Equipment for BIS Compliance | AN Global Services",
+    description: "Comprehensive footwear testing equipment for BIS compliance covering physical, mechanical, chemical, and performance testing as per IS standards.",
+    url: "https://www.anglobalservices.com/equipmentforfootwear",
+    siteName: "AN Global Services",
+    locale: "en_IN",
+    type: "website",
+  },
+  twitter: {
+    card: "summary_large_image",
+    title: "Footwear Testing Equipment for BIS Compliance",
+    description: "Comprehensive footwear testing equipment for BIS compliance covering physical, mechanical, chemical, and performance testing as per IS standards.",
+  },
 };
 
 export default function FootwearTestingEquipmentPage() {
@@ -19,7 +35,7 @@ export default function FootwearTestingEquipmentPage() {
         />
         <div className="absolute inset-0 bg-[#0a3d62]/40 flex items-center justify-center">
           <div className="max-w-6xl mx-auto px-4">
-            <h1 className="text-white text-3xl md:text-4xl font-extrabold tracking-wide drop-shadow-[0_4px_4px_rgba(0,0,0,0.9)]">
+            <h1 className="text-white text-center text-3xl md:text-4xl font-extrabold tracking-wide drop-shadow-[0_4px_4px_rgba(0,0,0,0.9)]">
               FOOTWEAR TESTING EQUIPMENT (BIS COMPLIANCE)
             </h1>
           </div>

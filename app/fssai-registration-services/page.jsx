@@ -3,7 +3,7 @@ import Link from "next/link";
 export const revalidate = 86400
 
 export const metadata = {
-  title: "FSSAI Registration & License Services in India | AN Global Services",
+  title: "FSSAI Registration & License Services in India",
 
   description:
     "AN Global Services provides professional FSSAI Registration and License services in India. Get expert assistance for Basic FSSAI Registration, State FSSAI License, and Central FSSAI License to legally start and operate food businesses, ensure compliance with food safety standards, and avoid penalties under the Food Safety and Standards Act.",
@@ -38,6 +38,11 @@ export const metadata = {
     index: true,
     follow: true,
   },
+  twitter: {
+    card: "summary_large_image",
+    title: "FSSAI Registration & License Services in India",
+    description: "AN Global Services provides professional FSSAI Registration and License services in India. Get expert assistance for Basic FSSAI Registration, State FSSAI License, and Central FSSAI License to legally start and operate food businesses, ensure compliance with food safety standards, and avoid penalties under the Food Safety and Standards Act.",
+  },
 };
 
 export default function FSSAIPage() {
@@ -53,7 +58,7 @@ export default function FSSAIPage() {
         />
         <div className="absolute inset-0 bg-[#0a3d62]/40 flex items-center justify-center">
           <div className="max-w-6xl mx-auto px-4">
-            <h1 className="text-white text-3xl md:text-4xl font-extrabold tracking-wide drop-shadow-[0_4px_4px_rgba(0,0,0,0.9)]">
+            <h1 className="text-white text-center text-3xl md:text-4xl font-extrabold tracking-wide drop-shadow-[0_4px_4px_rgba(0,0,0,0.9)]">
               FSSAI REGISTRATION SERVICES
             </h1>
           </div>

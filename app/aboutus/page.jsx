@@ -7,6 +7,22 @@ export const metadata = {
     "About AN Global Services | Trusted Certification & Compliance Consultancy",
   description:
     "Learn about AN Global Services, a trusted certification and compliance consultancy helping businesses with BIS, WPC, NABL, CRS, FMCS, ISI Mark, Hallmarking, EPR Authorization, MSME, NSIC, and regulatory approvals in India.",
+  alternates: {
+    canonical: "https://www.anglobalservices.com/aboutus",
+  },
+  openGraph: {
+    title: "About AN Global Services | Trusted Certification & Compliance Consultancy",
+    description: "Learn about AN Global Services, a trusted certification and compliance consultancy helping businesses with BIS, WPC, NABL, CRS, FMCS, ISI Mark, Hallmarking, EPR Authorization, MSME, NSIC, and regulatory approvals in India.",
+    url: "https://www.anglobalservices.com/aboutus",
+    siteName: "AN Global Services",
+    locale: "en_IN",
+    type: "website",
+  },
+  twitter: {
+    card: "summary_large_image",
+    title: "About AN Global Services | Trusted Certification & Compliance Consultancy",
+    description: "Learn about AN Global Services, a trusted certification and compliance consultancy helping businesses with BIS, WPC, NABL, CRS, FMCS, ISI Mark, Hallmarking, EPR Authorization, MSME, NSIC, and regulatory approvals in India.",
+  },
 };
 
 import {
@@ -101,7 +117,7 @@ export default function AboutPage() {
           alt="About AN Global Services - BIS Certification, ISI Mark, FMCS & NABL Compliance Consultancy"
           fill
           priority
-          className="object-fill pointer-events-none brightness-[1.18] contrast-105"
+          className="object-cover object-center md:object-fill pointer-events-none brightness-[1.18] contrast-105"
         />
         <div className="absolute inset-0 bg-[radial-gradient(circle_at_center,rgba(2,6,23,0.28)_0%,rgba(2,6,23,0.02)_75%)]"></div>
         
@@ -341,12 +357,9 @@ export default function AboutPage() {
       </div>
 
       <div 
-        className="py-24 relative overflow-hidden"
+        className="py-24 relative overflow-hidden bg-cover bg-center bg-no-repeat md:bg-[length:100%_100%]"
         style={{
           backgroundImage: "url('/about-us-3.webp')",
-          backgroundSize: "100% 100%",
-          backgroundPosition: "center",
-          backgroundRepeat: "no-repeat"
         }}
       >
         <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 relative z-10">

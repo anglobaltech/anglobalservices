@@ -1,11 +1,10 @@
 import Image from "next/image";
 import Link from "next/link";
-import Script from "next/script";
 import { CheckCircle2, ShieldCheck, ArrowRight, Sparkles, Activity, Gauge, Settings, Zap } from "lucide-react";
 import ShakerBreadcrumbs from "@/components/ShakerBreadcrumbs";
 
 export const metadata = {
-  title: "Kahn Reciprocating Shaking Machine Manufacturer & Supplier | Laboratory Kahn Shaker | AN Global Services",
+  title: "Kahn Reciprocating Shaking Machine Manufacturer & Supplier | Laboratory Kahn Shaker",
   description:
     "Leading manufacturer & supplier of heavy-duty Kahn Reciprocating Shaking Machines (Linear Reciprocating Shakers) in India. Features variable speed linear back-and-forth reciprocating stroke (140–300 strokes/min), adjustable rubber-cushioned retaining racks for Kahn test tube racks & bottles, heavy-gauge vibration-free cast base with suction feet, continuous duty fractional HP motor, and 0–60 min timer. Complete lab setup, calibration & certification by AN Global Services.",
   keywords: [
@@ -55,14 +54,18 @@ export const metadata = {
     locale: "en_US",
     type: "website",
   },
+  twitter: {
+    card: "summary_large_image",
+    title: "Kahn Reciprocating Shaking Machine Manufacturer & Supplier | Laboratory Kahn Shaker",
+    description: "Leading manufacturer & supplier of heavy-duty Kahn Reciprocating Shaking Machines (Linear Reciprocating Shakers) in India. Features variable speed linear back-and-forth reciprocating stroke (140\u2013300 strokes/min), adjustable rubber-cushioned retaining racks for Kahn test tube racks & bottles, heavy-gauge vibration-free cast base with suction feet, continuous duty fractional HP motor, and 0\u201360 min timer. Complete lab setup, calibration & certification by AN Global Services.",
+  },
 };
 
 export default function KahnReciprocatingShakingMachinePage() {
   return (
     <main className="w-full bg-gray-50 min-h-screen">
       {/* Schema Markup for Top-Notch SEO Ranking */}
-      <Script id="kahn-reciprocating-shaker-schema" type="application/ld+json" strategy="afterInteractive">
-        {`
+      <script id="kahn-reciprocating-shaker-schema" type="application/ld+json" dangerouslySetInnerHTML={{ __html: `
         {
           "@context": "https://schema.org",
           "@graph": [
@@ -202,8 +205,7 @@ export default function KahnReciprocatingShakingMachinePage() {
             }
           ]
         }
-        `}
-      </Script>
+        ` }} />
 
       {/* Hero Banner Section */}
       <section className="relative w-full bg-gradient-to-r from-[#001c3d] via-[#002f63] to-[#004e8c] text-white py-14 md:py-20 overflow-hidden shadow-md">

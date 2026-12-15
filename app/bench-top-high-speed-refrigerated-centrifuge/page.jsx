@@ -1,6 +1,5 @@
 import Image from "next/image";
 import Link from "next/link";
-import Script from "next/script";
 import { 
   CheckCircle2, 
   ShieldCheck, 
@@ -10,7 +9,7 @@ import {
 import CentrifugeBreadcrumbs from "@/components/CentrifugeBreadcrumbs";
 
 export const metadata = {
-  title: "Bench Top High Speed Refrigerated Centrifuge | Cold Centrifuge - AN Global Services",
+  title: "Bench Top High Speed Refrigerated Centrifuge | Cold Centrifuge",
   description:
     "High-performance Bench Top High Speed Refrigerated Centrifuge (Cold Centrifuge / Cooling Centrifuge) engineered for temperature-sensitive sample separation down to -20°C up to 16,500 RPM. Designed for DNA, RNA, protein isolation, and clinical biochemistry. Request a quote today.",
   keywords: [
@@ -201,10 +200,9 @@ export default function BenchTopHighScoreRefrigeratedCentrifugePage() {
   return (
     <main className="w-full bg-gray-50 min-h-screen text-slate-800 antialiased selection:bg-[#0075B6] selection:text-white">
       {/* Schema Markup */}
-      <Script
+      <script
         id="bench-top-high-speed-refrigerated-centrifuge-schema"
         type="application/ld+json"
-        strategy="afterInteractive"
         dangerouslySetInnerHTML={{ __html: JSON.stringify(schemaData) }}
       />
 

@@ -29,7 +29,20 @@ export const metadata = {
   authors: [{ name: "AN Global Services" }],
 
   alternates: {
-    canonical: "https://www.anglobalservices.com/epr-registration",
+    canonical: "https://www.anglobalservices.com/epr-registration-services",
+  },
+  openGraph: {
+    title: "EPR Registration in India | CPCB EPR Authorization Services | AN Global Services",
+    description: "Apply for EPR Registration in India for plastic waste, e-waste, batteries and packaging. CPCB EPR authorization with complete documentation, compliance planning and approval support by AN Global Services.",
+    url: "https://www.anglobalservices.com/epr-registration-services",
+    siteName: "AN Global Services",
+    locale: "en_IN",
+    type: "website",
+  },
+  twitter: {
+    card: "summary_large_image",
+    title: "EPR Registration in India | CPCB EPR Authorization Services",
+    description: "Apply for EPR Registration in India for plastic waste, e-waste, batteries and packaging. CPCB EPR authorization with complete documentation, compliance planning and approval support by AN Global Services.",
   },
 };
 
@@ -47,7 +60,7 @@ export default function EPRPage() {
         />
         <div className="absolute inset-0 bg-[#0a3d62]/40 flex items-center justify-center">
           <div className="max-w-6xl mx-auto px-4">
-            <h1 className="text-white text-3xl md:text-4xl font-extrabold tracking-wide drop-shadow-[0_4px_4px_rgba(0,0,0,0.9)]">
+            <h1 className="text-white text-center text-3xl md:text-4xl font-extrabold tracking-wide drop-shadow-[0_4px_4px_rgba(0,0,0,0.9)]">
               EPR REGISTRATION SERVICES
             </h1>
           </div>

@@ -4,7 +4,7 @@ export const revalidate = 86400
 
 export const metadata = {
   title:
-    "ISI Certificate for Furniture Storage Units IS 17634:2022 | AN Global Services",
+    "ISI Certificate for Furniture Storage Units IS 17634:2022",
 
   description:
     "Get ISI Certification for Furniture Storage Units as per IS 17634:2022. Expert BIS consultancy support for documentation, product testing, factory inspection, and ISI license approval under Scheme-I.",
@@ -49,6 +49,11 @@ export const metadata = {
   alternates: {
     canonical:
       "https://www.anglobalservices.com/isi-products/isi-certificate-furniture-storage-units",
+  },
+  twitter: {
+    card: "summary_large_image",
+    title: "ISI Certificate for Furniture Storage Units IS 17634:2022",
+    description: "Get ISI Certification for Furniture Storage Units as per IS 17634:2022. Expert BIS consultancy support for documentation, product testing, factory inspection, and ISI license approval under Scheme-I.",
   },
 };
 export default function StorageUnits() {

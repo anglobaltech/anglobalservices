@@ -5,7 +5,7 @@ export const revalidate = 86400;
 
 export const metadata = {
   title:
-    "ISI Certification for HDPE Pipes for Potable Water Supplies IS 4984 | AN Global Services",
+    "ISI Certification for HDPE Pipes for Potable Water Supplies IS 4984",
 
   description:
     "Get ISI Certification for High Density Polyethylene (HDPE) Pipes for Potable Water Supplies as per IS 4984:1995. Expert BIS support for documentation, product testing, factory inspection, and ISI license approval for Indian and foreign manufacturers.",
@@ -53,6 +53,11 @@ export const metadata = {
   alternates: {
     canonical:
       "https://www.anglobalservices.com/isi-products/isi-certification-high-density-polyethylene-pipes-4984",
+  },
+  twitter: {
+    card: "summary_large_image",
+    title: "ISI Certification for HDPE Pipes for Potable Water Supplies IS 4984",
+    description: "Get ISI Certification for High Density Polyethylene (HDPE) Pipes for Potable Water Supplies as per IS 4984:1995. Expert BIS support for documentation, product testing, factory inspection, and ISI license approval for Indian and foreign manufacturers.",
   },
 };
 

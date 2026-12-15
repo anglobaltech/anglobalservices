@@ -5,7 +5,7 @@ export const revalidate = 86400
 
 export const metadata = {
   title:
-    "ISI Certification for Evaporative Air Coolers IS 3315 | AN Global Services",
+    "ISI Certification for Evaporative Air Coolers IS 3315",
 
   description:
     "Get ISI Certification for Evaporative Air Coolers (Desert Coolers) as per IS 3315:2019. Expert BIS support for documentation, product testing, factory inspection, and ISI license approval in India.",
@@ -53,6 +53,11 @@ export const metadata = {
   alternates: {
     canonical:
       "https://www.anglobalservices.com/isi-products/isi-certification-for-evaporative-air-coolers-desert-coolers-3315",
+  },
+  twitter: {
+    card: "summary_large_image",
+    title: "ISI Certification for Evaporative Air Coolers IS 3315",
+    description: "Get ISI Certification for Evaporative Air Coolers (Desert Coolers) as per IS 3315:2019. Expert BIS support for documentation, product testing, factory inspection, and ISI license approval in India.",
   },
 };
 

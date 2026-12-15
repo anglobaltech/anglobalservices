@@ -5,7 +5,7 @@ export const revalidate = 86400;
 
 export const metadata = {
   title:
-    "ISI Certification for Injection Moulded PVC Socket Fittings IS 7834 | AN Global Services",
+    "ISI Certification for Injection Moulded PVC Socket Fittings IS 7834",
 
   description:
     "Get ISI Certification for Injection Moulded PVC Socket Fittings as per IS 7834 (Parts 1 to 8):1987. Expert BIS support for documentation, product testing, factory inspection, and ISI license approval for Indian and foreign manufacturers.",
@@ -52,6 +52,11 @@ export const metadata = {
   alternates: {
     canonical:
       "https://www.anglobalservices.com/isi-products/isi-certification-for-injection-moulded-pvc-socket-fittings-7834",
+  },
+  twitter: {
+    card: "summary_large_image",
+    title: "ISI Certification for Injection Moulded PVC Socket Fittings IS 7834",
+    description: "Get ISI Certification for Injection Moulded PVC Socket Fittings as per IS 7834 (Parts 1 to 8):1987. Expert BIS support for documentation, product testing, factory inspection, and ISI license approval for Indian and foreign manufacturers.",
   },
 };
 

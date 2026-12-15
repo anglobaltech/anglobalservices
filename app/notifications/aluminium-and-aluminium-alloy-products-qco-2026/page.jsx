@@ -5,9 +5,25 @@ export const revalidate = 86400;
 
 export const metadata = {
   title:
-    "BIS Certification for Aluminium Products under QCO 2026 | AN Global Services",
+    "BIS Certification for Aluminium Products under QCO 2026",
   description:
     "Aluminium and Aluminium Alloy Products (Quality Control) Order, 2026 mandates BIS certification for aluminium products in India.",
+  alternates: {
+    canonical: "https://www.anglobalservices.com/notifications/aluminium-and-aluminium-alloy-products-qco-2026",
+  },
+  openGraph: {
+    title: "BIS Certification for Aluminium Products under QCO 2026 | AN Global Services",
+    description: "Aluminium and Aluminium Alloy Products (Quality Control) Order, 2026 mandates BIS certification for aluminium products in India.",
+    url: "https://www.anglobalservices.com/notifications/aluminium-and-aluminium-alloy-products-qco-2026",
+    siteName: "AN Global Services",
+    locale: "en_IN",
+    type: "website",
+  },
+  twitter: {
+    card: "summary_large_image",
+    title: "BIS Certification for Aluminium Products under QCO 2026",
+    description: "Aluminium and Aluminium Alloy Products (Quality Control) Order, 2026 mandates BIS certification for aluminium products in India.",
+  },
 };
 
 export default function AluminiumQCONotificationPage() {

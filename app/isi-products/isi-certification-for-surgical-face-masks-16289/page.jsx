@@ -5,7 +5,7 @@ export const revalidate = 86400;
 
 export const metadata = {
   title:
-    "ISI Certification for Surgical Face Masks IS 16289 | AN Global Services",
+    "ISI Certification for Surgical Face Masks IS 16289",
 
   description:
     "Get ISI Certification for Surgical Face Masks as per IS 16289:2014. Expert BIS support for documentation, product testing, factory inspection, and ISI license approval for Indian and foreign manufacturers.",
@@ -51,6 +51,11 @@ export const metadata = {
   alternates: {
     canonical:
       "https://www.anglobalservices.com/isi-products/isi-certification-for-surgical-face-masks-16289",
+  },
+  twitter: {
+    card: "summary_large_image",
+    title: "ISI Certification for Surgical Face Masks IS 16289",
+    description: "Get ISI Certification for Surgical Face Masks as per IS 16289:2014. Expert BIS support for documentation, product testing, factory inspection, and ISI license approval for Indian and foreign manufacturers.",
   },
 };
 

@@ -1,6 +1,5 @@
 import Image from "next/image";
 import Link from "next/link";
-import Script from "next/script";
 import { 
   CheckCircle2, 
   ShieldCheck, 
@@ -10,7 +9,7 @@ import {
 import CentrifugeBreadcrumbs from "@/components/CentrifugeBreadcrumbs";
 
 export const metadata = {
-  title: "Bench Top Large Capacity Refrigerated Centrifuge | Low Temperature Centrifuge - AN Global Services",
+  title: "Bench Top Large Capacity Refrigerated Centrifuge | Low Temperature Centrifuge",
   description:
     "Buy high-performance Bench Top Large Capacity Refrigerated Centrifuge (Low Temperature Centrifuge / Low Temp Centrifuge) engineered for high-throughput batch separation down to -20°C up to 25,000 RPM. Designed for biopharma, blood banking, and genomics. Request a quote today.",
   keywords: [
@@ -203,10 +202,9 @@ export default function BenchTopLargeCapacityRefrigeratedCentrifugePage() {
   return (
     <main className="w-full bg-gray-50 min-h-screen text-slate-800 antialiased selection:bg-[#0075B6] selection:text-white">
       {/* Schema Markup */}
-      <Script
+      <script
         id="bench-top-large-capacity-refrigerated-centrifuge-schema"
         type="application/ld+json"
-        strategy="afterInteractive"
         dangerouslySetInnerHTML={{ __html: JSON.stringify(schemaData) }}
       />
 

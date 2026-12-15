@@ -5,7 +5,7 @@ export const revalidate = 86400;
 
 export const metadata = {
   title:
-    "BIS ISI Certification for Electronics Products in India | AN Global Services",
+    "BIS ISI Certification for Electronics Products in India",
 
   description:
     "Get BIS ISI Certification for electronics products in India. Expert support for BIS testing, factory inspection, ISI license approval, and compliance with BIS Quality Control Orders for electrical and electronic items.",
@@ -35,6 +35,11 @@ export const metadata = {
   alternates: {
     canonical:
       "https://www.anglobalservices.com/bis-isi-mark-certification-electrical-electronics-products",
+  },
+  twitter: {
+    card: "summary_large_image",
+    title: "BIS ISI Certification for Electronics Products in India",
+    description: "Get BIS ISI Certification for electronics products in India. Expert support for BIS testing, factory inspection, ISI license approval, and compliance with BIS Quality Control Orders for electrical and electronic items.",
   },
 };
 

@@ -5,6 +5,7 @@ import { db } from '@/src/lib/firebase';
 import { collection, getDocs } from 'firebase/firestore';
 import fs from 'fs';
 import path from 'path';
+import { checkRateLimit, getClientIp } from '@/utils/rateLimit';
 
 // In-memory cache for live Firestore ISI products (Stale-While-Revalidate pattern for ZERO latency)
 let cachedProducts = null;
@@ -209,9 +210,42 @@ let lastWorkingModel = null;
 
 export async function POST(req) {
   try {
+    const ip = getClientIp(req);
+    const rate = checkRateLimit(`chat:ip:${ip}`, {
+      windowMs: 60 * 1000,
+      maxRequests: 20,
+    });
+    if (!rate.allowed) {
+      return NextResponse.json(
+        { error: "Too many messages sent. Please wait a minute and try again." },
+        { status: 429 }
+      );
+    }
+
     const body = await req.json();
-    const { history, message } = body;
-    const trimmedMsg = (message || "").trim();
+    const rawHistory = Array.isArray(body?.history) ? body.history : [];
+    const message = typeof body?.message === "string" ? body.message : "";
+    const trimmedMsg = message.trim();
+
+    if (!trimmedMsg) {
+      return NextResponse.json({ error: "Message is required." }, { status: 400 });
+    }
+    if (trimmedMsg.length > 1500) {
+      return NextResponse.json(
+        { error: "Message is too long. Please keep it under 1500 characters." },
+        { status: 400 }
+      );
+    }
+
+    // Cap history turns & individual message length to prevent token-quota abuse
+    const history = rawHistory
+      .slice(-20)
+      .filter((m) => (m?.role === "user" || m?.role === "model") && typeof m?.parts?.[0]?.text === "string")
+      .map((m) => ({
+        role: m.role,
+        parts: [{ text: m.parts[0].text.slice(0, 3000) }],
+      }));
+
     const lowerMsg = trimmedMsg.toLowerCase();
 
     // =========================================================================

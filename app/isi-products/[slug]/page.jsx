@@ -47,8 +47,11 @@ export async function generateMetadata({ params }) {
 
   const baseUrl = "https://www.anglobalservices.com";
 
+  const rawTitle = product.seo?.title || product.title || "";
+  const cleanTitle = rawTitle.replace(/\s*[|\-–—]\s*AN Global Services\s*$/i, "").trim() || rawTitle;
+
   return {
-    title: product.seo?.title || `${product.title} | AN Global Services`,
+    title: cleanTitle,
     description: product.seo?.description || `Get fast and reliable BIS ISI Certification for ${product.title}. Expert consulting and hassle-free compliance.`,
     alternates: {
       canonical: `${baseUrl}/isi-products/${currentSlug}`,

@@ -1,11 +1,10 @@
 import Image from "next/image";
 import Link from "next/link";
-import Script from "next/script";
 import { CheckCircle2, ShieldCheck, ArrowRight, Sparkles } from "lucide-react";
 import WaterTestingBreadcrumbs from "@/components/WaterTestingBreadcrumbs";
 
 export const metadata = {
-  title: "Dissolved Oxygen Meter Manufacturer & Supplier | Digital DO Water Tester | AN Global Services",
+  title: "Dissolved Oxygen Meter Manufacturer & Supplier | Digital DO Water Tester",
   description:
     "Leading manufacturer, supplier & exporter of high-accuracy Dissolved Oxygen Meters (DO Meters) in India. Features dual concentration (0.00 to 20.00 mg/L / ppm) and saturation (0.0% to 200.0%) modes, automatic temperature (ATC 0°C–50°C), automatic barometric pressure (450–850 mmHg), and salinity compensation (0–35 g/L). Polarographic Clark-type DO probe with USB/data logging. Perfect for wastewater aeration, STP/ETP, aquaculture, fish farming, limnology, and BOD testing. Certified by AN Global Services.",
   keywords: [
@@ -65,6 +64,11 @@ export const metadata = {
     ],
     locale: "en_US",
     type: "website",
+  },
+  twitter: {
+    card: "summary_large_image",
+    title: "Dissolved Oxygen Meter Manufacturer & Supplier | Digital DO Water Tester",
+    description: "Leading manufacturer, supplier & exporter of high-accuracy Dissolved Oxygen Meters (DO Meters) in India. Features dual concentration (0.00 to 20.00 mg/L / ppm) and saturation (0.0% to 200.0%) modes, automatic temperature (ATC 0\u00b0C\u201350\u00b0C), automatic barometric pressure (450\u2013850 mmHg), and salinity compensation (0\u201335 g/L). Polarographic Clark-type DO probe with USB/data logging. Perfect for wastewater aeration, STP/ETP, aquaculture, fish farming, limnology, and BOD testing. Certified by AN Global Services.",
   },
 };
 
@@ -216,10 +220,9 @@ export default function DissolvedOxygenMeterPage() {
   return (
     <main className="w-full bg-gray-50 min-h-screen">
       {/* Schema Markup for Top-Notch SEO Ranking */}
-      <Script
+      <script
         id="dissolved-oxygen-meter-schema"
         type="application/ld+json"
-        strategy="afterInteractive"
         dangerouslySetInnerHTML={{ __html: JSON.stringify(schemaData) }}
       />
 

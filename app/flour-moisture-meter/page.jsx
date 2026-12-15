@@ -1,11 +1,10 @@
 import Image from "next/image";
 import Link from "next/link";
-import Script from "next/script";
 import { CheckCircle2, ShieldCheck, ArrowRight, Sparkles } from "lucide-react";
 import MoistureMeterBreadcrumbs from "@/components/MoistureMeterBreadcrumbs";
 
 export const metadata = {
-  title: "Flour Moisture Meter Manufacturer & Supplier | Digital Atta Moisture Analyzer | AN Global Services",
+  title: "Flour Moisture Meter Manufacturer & Supplier | Digital Atta Moisture Analyzer",
   description:
     "Leading manufacturer, supplier & exporter of high-precision Digital Flour Moisture Meters (Model GMM-200) in India. Features instant non-destructive dielectric capacitance sensing, automatic temperature compensation (ATC), 8.0%–20.0% moisture range, ±0.5% accuracy, 0.1% readability, integrated sample test well, and multi-test digital averaging for wheat flour, atta, maida, rice flour & food powders. Complete NABL calibration, ISO 712 compliance & turnkey lab setup by AN Global Services.",
   keywords: [
@@ -63,14 +62,18 @@ export const metadata = {
     locale: "en_US",
     type: "website",
   },
+  twitter: {
+    card: "summary_large_image",
+    title: "Flour Moisture Meter Manufacturer & Supplier | Digital Atta Moisture Analyzer",
+    description: "Leading manufacturer, supplier & exporter of high-precision Digital Flour Moisture Meters (Model GMM-200) in India. Features instant non-destructive dielectric capacitance sensing, automatic temperature compensation (ATC), 8.0%\u201320.0% moisture range, \u00b10.5% accuracy, 0.1% readability, integrated sample test well, and multi-test digital averaging for wheat flour, atta, maida, rice flour & food powders. Complete NABL calibration, ISO 712 compliance & turnkey lab setup by AN Global Services.",
+  },
 };
 
 export default function FlourMoistureMeterPage() {
   return (
     <main className="w-full bg-gray-50 min-h-screen">
       {/* Schema Markup for Top-Notch SEO Ranking */}
-      <Script id="flour-moisture-meter-schema" type="application/ld+json" strategy="afterInteractive">
-        {`
+      <script id="flour-moisture-meter-schema" type="application/ld+json" dangerouslySetInnerHTML={{ __html: `
         {
           "@context": "https://schema.org",
           "@graph": [
@@ -206,8 +209,7 @@ export default function FlourMoistureMeterPage() {
             }
           ]
         }
-        `}
-      </Script>
+        ` }} />
 
       {/* Hero Banner Section */}
       <section className="relative w-full bg-gradient-to-r from-[#001c3d] via-[#002f63] to-[#004e8c] text-white py-14 md:py-20 overflow-hidden shadow-md">

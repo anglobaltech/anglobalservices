@@ -1,6 +1,5 @@
 import Image from "next/image";
 import Link from "next/link";
-import Script from "next/script";
 import { 
   CheckCircle2, 
   ShieldCheck, 
@@ -10,7 +9,7 @@ import {
 import CentrifugeBreadcrumbs from "@/components/CentrifugeBreadcrumbs";
 
 export const metadata = {
-  title: "Cell Smear Centrifuge | Cytocentrifuge & Cytology Centrifuge - AN Global Services",
+  title: "Cell Smear Centrifuge | Cytocentrifuge & Cytology Centrifuge",
   description:
     "High-precision Cell Smear Centrifuge (Cytocentrifuge / Cytology Centrifuge) engineered for monolayer cell smear preparation directly onto glass slides. Designed for pathology, cytopathology, CSF, pleural fluid, and hematology analysis. Request a quote today.",
   keywords: [
@@ -205,10 +204,9 @@ export default function CellSmearCentrifugePage() {
   return (
     <main className="w-full bg-gray-50 min-h-screen text-slate-800 antialiased selection:bg-[#0075B6] selection:text-white">
       {/* Schema Markup */}
-      <Script
+      <script
         id="cell-smear-centrifuge-schema"
         type="application/ld+json"
-        strategy="afterInteractive"
         dangerouslySetInnerHTML={{ __html: JSON.stringify(schemaData) }}
       />
 

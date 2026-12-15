@@ -5,7 +5,7 @@ export const revalidate = 86400;
 
 export const metadata = {
   title:
-    "BIS ISI Certification for EC Grade Aluminium Rod Produced by Continuous Casting and Rolling (IS 5484:2023) | AN Global Services",
+    "BIS ISI Certification for EC Grade Aluminium Rod Produced by Continuous Casting and Rolling (IS 5484:2023)",
 
   description:
     "Get BIS ISI Certification for EC Grade Aluminium Rod produced by Continuous Casting and Rolling as per IS 5484:2023. Complete assistance for BIS documentation, product testing, factory inspection, and ISI license approval in India.",
@@ -50,6 +50,11 @@ export const metadata = {
   alternates: {
     canonical:
       "https://www.anglobalservices.com/isi-products/isi-certificate-ec-grade-aluminium-rod-produced-by-continuous-casting-and-rolling",
+  },
+  twitter: {
+    card: "summary_large_image",
+    title: "BIS ISI Certification for EC Grade Aluminium Rod Produced by Continuous Casting and Rolling (IS 5484:2023)",
+    description: "Get BIS ISI Certification for EC Grade Aluminium Rod produced by Continuous Casting and Rolling as per IS 5484:2023. Complete assistance for BIS documentation, product testing, factory inspection, and ISI license approval in India.",
   },
 };
 export default function ECGradeAluminiumRod() {

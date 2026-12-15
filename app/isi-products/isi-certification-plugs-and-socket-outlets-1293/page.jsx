@@ -4,7 +4,7 @@ export const revalidate = 86400
 
 export const metadata = {
   title:
-    "ISI Certification for Plugs and Socket-Outlets IS 1293 | AN Global Services",
+    "ISI Certification for Plugs and Socket-Outlets IS 1293",
 
   description:
     "Get BIS ISI Certification for Plugs and Socket-Outlets as per IS 1293:2005. Complete support for BIS documentation, product testing, factory inspection, and ISI license approval for electrical accessories in India.",
@@ -51,6 +51,11 @@ export const metadata = {
   alternates: {
     canonical:
       "https://www.anglobalservices.com/isi-products/isi-certification-plugs-and-socket-outlets-1293",
+  },
+  twitter: {
+    card: "summary_large_image",
+    title: "ISI Certification for Plugs and Socket-Outlets IS 1293",
+    description: "Get BIS ISI Certification for Plugs and Socket-Outlets as per IS 1293:2005. Complete support for BIS documentation, product testing, factory inspection, and ISI license approval for electrical accessories in India.",
   },
 };
 export default function PlugsSocketsOutlets() {

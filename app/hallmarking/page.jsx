@@ -5,7 +5,7 @@ export const revalidate = 86400
 
 export const metadata = {
   title:
-    "BIS Hallmarking HUID Setup Services | Gold & Silver | AN Global Services",
+    "BIS Hallmarking HUID Setup Services | Gold & Silver",
 
   description:
     "AN Global Services provides BIS Hallmarking HUID setup for Gold & Silver in India. Complete support for Assaying & Hallmarking Centre (AHC) setup, Jeweller Registration, documentation, inspections & BIS compliance. Serving Noida, Delhi NCR & PAN India.",
@@ -31,6 +31,22 @@ export const metadata = {
   },
 
   authors: [{ name: "AN Global Services" }],
+  alternates: {
+    canonical: "https://www.anglobalservices.com/hallmarking",
+  },
+  openGraph: {
+    title: "BIS Hallmarking HUID Setup Services | Gold & Silver | AN Global Services",
+    description: "AN Global Services provides BIS Hallmarking HUID setup for Gold & Silver in India. Complete support for Assaying & Hallmarking Centre (AHC) setup, Jeweller Registration, documentation, inspections & BIS compliance. Serving Noida, Delhi NCR & PAN India.",
+    url: "https://www.anglobalservices.com/hallmarking",
+    siteName: "AN Global Services",
+    locale: "en_IN",
+    type: "website",
+  },
+  twitter: {
+    card: "summary_large_image",
+    title: "BIS Hallmarking HUID Setup Services | Gold & Silver",
+    description: "AN Global Services provides BIS Hallmarking HUID setup for Gold & Silver in India. Complete support for Assaying & Hallmarking Centre (AHC) setup, Jeweller Registration, documentation, inspections & BIS compliance. Serving Noida, Delhi NCR & PAN India.",
+  },
 };
 
 export default function GoldHallmarkingPage() {
