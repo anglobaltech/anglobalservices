@@ -1,6 +1,6 @@
 export const metadata = {
   title:
-    "Mechanical Testing Training | Free Course | Tensile, Hardness, Impact Test – AN Global Services",
+    "Mechanical Testing Training | Free Course | Tensile, Hardness, Impact Test",
 
   description:
     "Enroll in our free Mechanical Testing training program. Learn tensile testing, compression testing, hardness testing (Brinell, Rockwell, Vickers), impact testing (Charpy, Izod), bending test, fatigue test, and material testing as per IS, ASTM & ISO standards. Hands-on laboratory training with certification by AN Global Services.",

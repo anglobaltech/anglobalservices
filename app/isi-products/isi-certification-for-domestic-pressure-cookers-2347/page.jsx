@@ -5,7 +5,7 @@ export const revalidate = 86400;
 
 export const metadata = {
   title:
-    "ISI Certification for Domestic Pressure Cookers IS 2347 | AN Global Services",
+    "ISI Certification for Domestic Pressure Cookers IS 2347",
 
   description:
     "Get ISI Certification for Domestic Pressure Cookers as per IS 2347:2017. Expert BIS support for documentation, product testing, factory inspection, and ISI license approval for Indian and foreign manufacturers.",
@@ -53,6 +53,11 @@ export const metadata = {
   alternates: {
     canonical:
       "https://www.anglobalservices.com/isi-products/isi-certification-for-domestic-pressure-cookers-2347",
+  },
+  twitter: {
+    card: "summary_large_image",
+    title: "ISI Certification for Domestic Pressure Cookers IS 2347",
+    description: "Get ISI Certification for Domestic Pressure Cookers as per IS 2347:2017. Expert BIS support for documentation, product testing, factory inspection, and ISI license approval for Indian and foreign manufacturers.",
   },
 };
 

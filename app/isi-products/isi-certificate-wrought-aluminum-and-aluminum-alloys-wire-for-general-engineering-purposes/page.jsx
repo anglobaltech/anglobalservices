@@ -5,7 +5,7 @@ export const revalidate = 86400;
 
 export const metadata = {
   title:
-    "ISI Certification for Wrought Aluminium and Aluminium Alloy Wire for General Engineering Purposes IS 739:1992 | AN Global Services",
+    "ISI Certification for Wrought Aluminium and Aluminium Alloy Wire for General Engineering Purposes IS 739:1992",
 
   description:
     "Get BIS ISI Certification for Wrought Aluminium and Aluminium Alloy Wire for General Engineering Purposes as per IS 739:1992. Complete assistance for BIS documentation, product testing, factory inspection, and ISI license approval for aluminium wire manufacturers in India.",
@@ -56,6 +56,11 @@ export const metadata = {
   alternates: {
     canonical:
       "https://www.anglobalservices.com/isi-products/isi-certificate-wrought-aluminum-and-aluminum-alloys-wire-for-general-engineering-purposes",
+  },
+  twitter: {
+    card: "summary_large_image",
+    title: "ISI Certification for Wrought Aluminium and Aluminium Alloy Wire for General Engineering Purposes IS 739:1992",
+    description: "Get BIS ISI Certification for Wrought Aluminium and Aluminium Alloy Wire for General Engineering Purposes as per IS 739:1992. Complete assistance for BIS documentation, product testing, factory inspection, and ISI license approval for aluminium wire manufacturers in India.",
   },
 };
 export default function AluminiumWire() {

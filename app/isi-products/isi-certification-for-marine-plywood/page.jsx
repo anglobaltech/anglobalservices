@@ -52,7 +52,7 @@ const faqSchema = {
 };
 export const metadata = {
   title:
-    "BIS ISI Certification for Marine Plywood (IS 710:2010) | AN Global Services",
+    "BIS ISI Certification for Marine Plywood (IS 710:2010)",
 
   description:
     "Get BIS ISI Certification for Marine Plywood under IS 710:2010 with expert support for product testing, documentation, factory inspection, and BIS license approval.",
@@ -98,6 +98,11 @@ export const metadata = {
     canonical:
       "https://www.anglobalservices.com/isi-products/isi-certification-for-marine-plywood",
   },
+  twitter: {
+    card: "summary_large_image",
+    title: "BIS ISI Certification for Marine Plywood (IS 710:2010)",
+    description: "Get BIS ISI Certification for Marine Plywood under IS 710:2010 with expert support for product testing, documentation, factory inspection, and BIS license approval.",
+  },
 };
 export default function MarinePlywood() {
   return (
@@ -115,6 +120,7 @@ export default function MarinePlywood() {
               alt="BIS ISI Certification for Marine Plywood IS 710"
               width={420}
               height={320}
+              priority
               className="w-full h-auto object-cover"
               unoptimized
             />

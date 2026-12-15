@@ -4,7 +4,7 @@ export const revalidate = 86400;
 
 export const metadata = {
   title:
-    "ISI Certification for Steel Pipes for Water & Sewage IS 3589 | AN Global Services",
+    "ISI Certification for Steel Pipes for Water & Sewage IS 3589",
 
   description:
     "Get ISI Certification for Steel Pipes for Water and Sewage as per IS 3589. Expert BIS support for documentation, product testing, factory inspection, and ISI license approval for Indian and foreign manufacturers.",
@@ -51,6 +51,11 @@ export const metadata = {
   alternates: {
     canonical:
       "https://www.anglobalservices.com/isi-products/isi-certification-for-steel-pipes-for-water-sewage-3589",
+  },
+  twitter: {
+    card: "summary_large_image",
+    title: "ISI Certification for Steel Pipes for Water & Sewage IS 3589",
+    description: "Get ISI Certification for Steel Pipes for Water and Sewage as per IS 3589. Expert BIS support for documentation, product testing, factory inspection, and ISI license approval for Indian and foreign manufacturers.",
   },
 };
 

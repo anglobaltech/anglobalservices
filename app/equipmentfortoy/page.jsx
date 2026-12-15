@@ -1,12 +1,24 @@
 import Image from "next/image";
 
 export const metadata = {
-  title: "TOYS TESTING & INSPECTION EQUIPMENT | AN GLOBAL SERVICES",
+  title: "TOYS TESTING & INSPECTION EQUIPMENT",
   description:
     "Complete toys testing and inspection equipment for BIS certification as per IS 9873 and IS 15644. Mechanical, flammability, chemical, electrical and sound testing systems.",
-
   alternates: {
     canonical: "https://www.anglobalservices.com/equipmentfortoy",
+  },
+  openGraph: {
+    title: "TOYS TESTING & INSPECTION EQUIPMENT | AN Global Services",
+    description: "Complete toys testing and inspection equipment for BIS certification as per IS 9873 and IS 15644. Mechanical, flammability, chemical, electrical and sound testing systems.",
+    url: "https://www.anglobalservices.com/equipmentfortoy",
+    siteName: "AN Global Services",
+    locale: "en_IN",
+    type: "website",
+  },
+  twitter: {
+    card: "summary_large_image",
+    title: "TOYS TESTING & INSPECTION EQUIPMENT",
+    description: "Complete toys testing and inspection equipment for BIS certification as per IS 9873 and IS 15644. Mechanical, flammability, chemical, electrical and sound testing systems.",
   },
 };
 
@@ -105,11 +117,12 @@ export default function ToysTestingEquipment() {
             src="/service/pages-of-services-dash-1.webp"
             alt="Latest Notifications"
             fill
+            priority
             className="object-cover"
           />
           <div className="absolute inset-0 bg-[#0a3d62]/40 flex items-center justify-center">
-            <div className="max-w-7xl mx-auto">
-              <h1 className="text-white text-4xl font-extrabold tracking-wide drop-shadow-[0_4px_4px_rgba(0,0,0,0.9)]">
+            <div className="max-w-7xl mx-auto px-4">
+              <h1 className="text-white text-center text-4xl font-extrabold tracking-wide drop-shadow-[0_4px_4px_rgba(0,0,0,0.9)]">
                 TOYS TESTING & INSPECTION EQUIPMENT
               </h1>
             </div>

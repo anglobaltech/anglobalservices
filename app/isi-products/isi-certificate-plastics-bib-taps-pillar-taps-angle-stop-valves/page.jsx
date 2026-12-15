@@ -4,7 +4,7 @@ export const revalidate = 86400;
 
 export const metadata = {
   title:
-    "BIS ISI Certification for Plastic Bib Taps, Pillar Taps, Angle & Stop Valves (IS 9763) | AN Global Services",
+    "BIS ISI Certification for Plastic Bib Taps, Pillar Taps, Angle & Stop Valves (IS 9763)",
 
   description:
     "Get BIS ISI Certification for Plastic Bib Taps, Pillar Taps, Angle Valves and Stop Valves as per IS 9763. Complete assistance for BIS documentation, product testing, factory inspection, and ISI license approval for plastic plumbing fittings manufacturers in India.",
@@ -55,6 +55,11 @@ export const metadata = {
   alternates: {
     canonical:
       "https://www.anglobalservices.com/isi-products/isi-certificate-plastics-bib-taps-pillar-taps-angle-stop-valves",
+  },
+  twitter: {
+    card: "summary_large_image",
+    title: "BIS ISI Certification for Plastic Bib Taps, Pillar Taps, Angle & Stop Valves (IS 9763)",
+    description: "Get BIS ISI Certification for Plastic Bib Taps, Pillar Taps, Angle Valves and Stop Valves as per IS 9763. Complete assistance for BIS documentation, product testing, factory inspection, and ISI license approval for plastic plumbing fittings manufacturers in India.",
   },
 };
 export default function PlasticBibTapsISI() {

@@ -1,11 +1,10 @@
 import Image from "next/image";
 import Link from "next/link";
-import Script from "next/script";
 import { CheckCircle2, ShieldCheck, ArrowRight, Sparkles, Activity, Gauge, Settings, Zap } from "lucide-react";
 import MicroscopeBreadcrumbs from "@/components/MicroscopeBreadcrumbs";
 
 export const metadata = {
-  title: "Projection Microscope Manufacturer & Supplier | Group Teaching Microscope | AN Global Services",
+  title: "Projection Microscope Manufacturer & Supplier | Group Teaching Microscope",
   description: "Manufacturer of high-precision Projection Microscopes in India. 150mm/200mm circular optical projection screen, halogen/LED high-intensity illumination, achromatic objectives, designed for group classroom demonstration and industrial inspection.",
   keywords: [
     "Projection Microscope",
@@ -39,14 +38,18 @@ export const metadata = {
     locale: "en_US",
     type: "website",
   },
+  twitter: {
+    card: "summary_large_image",
+    title: "Projection Microscope Manufacturer & Supplier | Group Teaching Microscope",
+    description: "Manufacturer of high-precision Projection Microscopes in India. 150mm/200mm circular optical projection screen, halogen/LED high-intensity illumination, achromatic objectives, designed for group classroom demonstration and industrial inspection.",
+  },
 };
 
 export default function ProjectionMicroscopePage() {
   return (
     <main className="w-full bg-gray-50 min-h-screen">
       {/* Schema Markup for Top-Notch SEO Ranking */}
-      <Script id="projection-microscope-schema" type="application/ld+json" strategy="afterInteractive">
-        {`
+      <script id="projection-microscope-schema" type="application/ld+json" dangerouslySetInnerHTML={{ __html: `
         {
           "@context": "https://schema.org",
           "@graph": [
@@ -170,8 +173,7 @@ export default function ProjectionMicroscopePage() {
             }
           ]
         }
-        `}
-      </Script>
+        ` }} />
 
       {/* Hero Banner Section with Expanded Width */}
       <section className="relative w-full bg-gradient-to-r from-[#001c3d] via-[#002f63] to-[#004e8c] text-white py-14 md:py-20 overflow-hidden shadow-md">

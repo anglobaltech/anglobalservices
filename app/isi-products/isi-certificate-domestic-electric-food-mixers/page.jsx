@@ -4,7 +4,7 @@ export const revalidate = 86400
 
 export const metadata = {
   title:
-    "BIS ISI Certification for Domestic Electric Food Mixers (IS 4250:1980) | AN Global Services",
+    "BIS ISI Certification for Domestic Electric Food Mixers (IS 4250:1980)",
 
   description:
     "Get BIS ISI Certification for Domestic Electric Food Mixers as per IS 4250:1980. Complete assistance for BIS documentation, product testing, factory inspection, and ISI license approval for mixer grinder and liquidizer manufacturers in India.",
@@ -55,6 +55,11 @@ export const metadata = {
   alternates: {
     canonical:
       "https://www.anglobalservices.com/isi-products/isi-certificate-domestic-electric-food-mixers",
+  },
+  twitter: {
+    card: "summary_large_image",
+    title: "BIS ISI Certification for Domestic Electric Food Mixers (IS 4250:1980)",
+    description: "Get BIS ISI Certification for Domestic Electric Food Mixers as per IS 4250:1980. Complete assistance for BIS documentation, product testing, factory inspection, and ISI license approval for mixer grinder and liquidizer manufacturers in India.",
   },
 };
 export default function DomesticElectricFoodMixer() {

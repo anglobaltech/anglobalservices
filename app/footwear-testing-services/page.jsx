@@ -2,12 +2,24 @@ import Image from "next/image";
 export const revalidate = 86400
 
 export const metadata = {
-  title: "Footwear Testing Services under BIS Certification | AN Global Services",
+  title: "Footwear Testing Services under BIS Certification",
   description:
     "AN Global Services provides professional Footwear Testing services under BIS Certification. We assist with safety, quality, and compliance testing for footwear products, including PPE footwear, as per applicable Indian and ISO standards for domestic and international markets.",
-
   alternates: {
     canonical: "https://www.anglobalservices.com/footwear-testing-services",
+  },
+  openGraph: {
+    title: "Footwear Testing Services under BIS Certification | AN Global Services",
+    description: "AN Global Services provides professional Footwear Testing services under BIS Certification. We assist with safety, quality, and compliance testing for footwear products, including PPE footwear, as per applicable Indian and ISO standards for domestic and international markets.",
+    url: "https://www.anglobalservices.com/footwear-testing-services",
+    siteName: "AN Global Services",
+    locale: "en_IN",
+    type: "website",
+  },
+  twitter: {
+    card: "summary_large_image",
+    title: "Footwear Testing Services under BIS Certification",
+    description: "AN Global Services provides professional Footwear Testing services under BIS Certification. We assist with safety, quality, and compliance testing for footwear products, including PPE footwear, as per applicable Indian and ISO standards for domestic and international markets.",
   },
 };
 

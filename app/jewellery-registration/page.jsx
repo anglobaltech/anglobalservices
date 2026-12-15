@@ -5,7 +5,7 @@ export const revalidate = 86400
 
 export const metadata = {
   title:
-    "BIS Jewellery Registration for Gold & Silver Jewellery in India | AN Global Services",
+    "BIS Jewellery Registration for Gold & Silver Jewellery in India",
 
   description:
     "AN Global Services provides BIS Jewellery Registration for gold & silver jewellery in India. Complete support for HUID compliance, online application, documentation & BIS approval. Serving jewellers in Noida, Delhi NCR & PAN India.",
@@ -30,9 +30,21 @@ export const metadata = {
   },
 
   authors: [{ name: "AN Global Services" }],
-
   alternates: {
     canonical: "https://www.anglobalservices.com/jewellery-registration",
+  },
+  openGraph: {
+    title: "BIS Jewellery Registration for Gold & Silver Jewellery in India | AN Global Services",
+    description: "AN Global Services provides BIS Jewellery Registration for gold & silver jewellery in India. Complete support for HUID compliance, online application, documentation & BIS approval. Serving jewellers in Noida, Delhi NCR & PAN India.",
+    url: "https://www.anglobalservices.com/jewellery-registration",
+    siteName: "AN Global Services",
+    locale: "en_IN",
+    type: "website",
+  },
+  twitter: {
+    card: "summary_large_image",
+    title: "BIS Jewellery Registration for Gold & Silver Jewellery in India",
+    description: "AN Global Services provides BIS Jewellery Registration for gold & silver jewellery in India. Complete support for HUID compliance, online application, documentation & BIS approval. Serving jewellers in Noida, Delhi NCR & PAN India.",
   },
 };
 
@@ -49,7 +61,7 @@ export default function JewelleryRegistrationPage() {
         />
         <div className="absolute inset-0 bg-[#0a3d62]/40 flex items-center justify-center">
           <div className="max-w-6xl mx-auto px-4">
-            <h1 className="text-white text-3xl md:text-4xl font-extrabold tracking-wide drop-shadow-[0_4px_4px_rgba(0,0,0,0.9)]">
+            <h1 className="text-white text-center text-3xl md:text-4xl font-extrabold tracking-wide drop-shadow-[0_4px_4px_rgba(0,0,0,0.9)]">
               BIS JEWELLERY REGISTRATION SERVICES
             </h1>
           </div>

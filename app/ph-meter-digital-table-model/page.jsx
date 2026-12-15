@@ -1,11 +1,10 @@
 import Image from "next/image";
 import Link from "next/link";
-import Script from "next/script";
 import { CheckCircle2, ShieldCheck, ArrowRight, Sparkles } from "lucide-react";
 import WaterTestingBreadcrumbs from "@/components/WaterTestingBreadcrumbs";
 
 export const metadata = {
-  title: "pH Meter Digital Table Model Manufacturer & Supplier | Benchtop pH Tester | AN Global Services",
+  title: "pH Meter Digital Table Model Manufacturer & Supplier | Benchtop pH Tester",
   description:
     "Leading manufacturer, supplier & exporter of high-accuracy pH Meter Digital Table Model (Benchtop Digital pH Meter) in India. Features 0.00 to 14.00 pH and ±1999.9 mV dual measurement modes, 0.01/0.001 pH resolution, Automatic Temperature Compensation (ATC 0.0°C–100.0°C), and 2 or 3-point push-button auto-buffer calibration (pH 4.01, 7.00, 10.01). Complete with combination glass electrode, articulated electrode stand, and buffer solutions. Certified by AN Global Services.",
   keywords: [
@@ -69,6 +68,11 @@ export const metadata = {
     ],
     locale: "en_US",
     type: "website",
+  },
+  twitter: {
+    card: "summary_large_image",
+    title: "pH Meter Digital Table Model Manufacturer & Supplier | Benchtop pH Tester",
+    description: "Leading manufacturer, supplier & exporter of high-accuracy pH Meter Digital Table Model (Benchtop Digital pH Meter) in India. Features 0.00 to 14.00 pH and \u00b11999.9 mV dual measurement modes, 0.01/0.001 pH resolution, Automatic Temperature Compensation (ATC 0.0\u00b0C\u2013100.0\u00b0C), and 2 or 3-point push-button auto-buffer calibration (pH 4.01, 7.00, 10.01). Complete with combination glass electrode, articulated electrode stand, and buffer solutions. Certified by AN Global Services.",
   },
 };
 
@@ -220,10 +224,9 @@ export default function PhMeterDigitalTableModelPage() {
   return (
     <main className="w-full bg-gray-50 min-h-screen">
       {/* Schema Markup for Top-Notch SEO Ranking */}
-      <Script
+      <script
         id="ph-meter-digital-table-model-schema"
         type="application/ld+json"
-        strategy="afterInteractive"
         dangerouslySetInnerHTML={{ __html: JSON.stringify(schemaData) }}
       />
 

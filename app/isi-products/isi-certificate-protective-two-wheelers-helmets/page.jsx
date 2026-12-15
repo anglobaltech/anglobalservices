@@ -4,7 +4,7 @@ export const revalidate = 86400
 
 export const metadata = {
   title:
-    "BIS ISI Certification for Two-Wheeler Helmets (IS 4151:2015) | AN Global Services",
+    "BIS ISI Certification for Two-Wheeler Helmets (IS 4151:2015)",
 
   description:
     "Get BIS ISI Certification for Helmet for Riders of Two-Wheeler Motor Vehicles as per IS 4151:2015. Complete assistance for BIS documentation, product testing, factory inspection, and ISI license approval for helmet manufacturers in India.",
@@ -56,6 +56,11 @@ export const metadata = {
   alternates: {
     canonical:
       "https://www.anglobalservices.com/isi-products/isi-certificate-protective-two-wheelers-helmets",
+  },
+  twitter: {
+    card: "summary_large_image",
+    title: "BIS ISI Certification for Two-Wheeler Helmets (IS 4151:2015)",
+    description: "Get BIS ISI Certification for Helmet for Riders of Two-Wheeler Motor Vehicles as per IS 4151:2015. Complete assistance for BIS documentation, product testing, factory inspection, and ISI license approval for helmet manufacturers in India.",
   },
 };
 export default function ProtectiveHelmets() {

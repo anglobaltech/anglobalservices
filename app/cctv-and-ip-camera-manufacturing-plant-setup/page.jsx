@@ -2,7 +2,7 @@ import Image from "next/image";
 import Link from "next/link";
 
 export const metadata = {
-  title: "CCTV & IP Camera Manufacturing Plant Setup in India | AN Global Services",
+  title: "CCTV & IP Camera Manufacturing Plant Setup in India",
   description: "End-to-end turnkey solutions for CCTV and IP Camera Manufacturing Plant Setup. SMT Line, Active Alignment, Cleanrooms, and BIS Compliance support in India.",
   keywords: [
     "CCTV camera manufacturing plant setup",
@@ -17,9 +17,21 @@ export const metadata = {
     index: true,
     follow: true,
   },
-
   alternates: {
     canonical: "https://www.anglobalservices.com/cctv-and-ip-camera-manufacturing-plant-setup",
+  },
+  openGraph: {
+    title: "CCTV & IP Camera Manufacturing Plant Setup in India | AN Global Services",
+    description: "End-to-end turnkey solutions for CCTV and IP Camera Manufacturing Plant Setup. SMT Line, Active Alignment, Cleanrooms, and BIS Compliance support in India.",
+    url: "https://www.anglobalservices.com/cctv-and-ip-camera-manufacturing-plant-setup",
+    siteName: "AN Global Services",
+    locale: "en_IN",
+    type: "website",
+  },
+  twitter: {
+    card: "summary_large_image",
+    title: "CCTV & IP Camera Manufacturing Plant Setup in India",
+    description: "End-to-end turnkey solutions for CCTV and IP Camera Manufacturing Plant Setup. SMT Line, Active Alignment, Cleanrooms, and BIS Compliance support in India.",
   },
 };
 

@@ -1,6 +1,5 @@
 import Image from "next/image";
 import Link from "next/link";
-import Script from "next/script";
 import { 
   CheckCircle2, 
   ShieldCheck, 
@@ -10,7 +9,7 @@ import {
 import CentrifugeBreadcrumbs from "@/components/CentrifugeBreadcrumbs";
 
 export const metadata = {
-  title: "Immunity Blood Centrifuge | Blood Bank & Serological Centrifuge - AN Global Services",
+  title: "Immunity Blood Centrifuge | Blood Bank & Serological Centrifuge",
   description:
     "High-precision Immunity Blood Centrifuge (Immunohematology / Blood Bank Centrifuge) engineered for erythrocyte washing, lymphocyte separation, cross-matching, Coombs testing, and blood typing. Request a quote today.",
   keywords: [
@@ -204,10 +203,9 @@ export default function ImmunityBloodCentrifugePage() {
   return (
     <main className="w-full bg-gray-50 min-h-screen text-slate-800 antialiased selection:bg-[#0075B6] selection:text-white">
       {/* Schema Markup */}
-      <Script
+      <script
         id="immunity-blood-centrifuge-schema"
         type="application/ld+json"
-        strategy="afterInteractive"
         dangerouslySetInnerHTML={{ __html: JSON.stringify(schemaData) }}
       />
 

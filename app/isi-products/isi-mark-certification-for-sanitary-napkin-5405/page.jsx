@@ -5,7 +5,7 @@ export const revalidate = 86400
 
 export const metadata = {
   title:
-    "ISI Certification for Sanitary Napkins (IS 5405) | AN Global Services",
+    "ISI Certification for Sanitary Napkins (IS 5405)",
 
   description:
     "Mandatory ISI Certification for Sanitary Napkins under IS 5405. Get BIS license approval with expert support for product testing, factory inspection, in-house lab setup, documentation, and fast-track ISI certification for manufacturers in India.",
@@ -52,6 +52,11 @@ export const metadata = {
   alternates: {
     canonical:
       "https://www.anglobalservices.com/isi-products/isi-mark-certification-for-sanitary-napkin-5405",
+  },
+  twitter: {
+    card: "summary_large_image",
+    title: "ISI Certification for Sanitary Napkins (IS 5405)",
+    description: "Mandatory ISI Certification for Sanitary Napkins under IS 5405. Get BIS license approval with expert support for product testing, factory inspection, in-house lab setup, documentation, and fast-track ISI certification for manufacturers in India.",
   },
 };
 

@@ -5,7 +5,7 @@ export const revalidate = 86400;
 
 export const metadata = {
   title:
-    "ISI Certification for UPVC Pipes for Water Supplies IS 4985 | AN Global Services",
+    "ISI Certification for UPVC Pipes for Water Supplies IS 4985",
 
   description:
     "Get ISI  Certification for UPVC Pipes for Water Supplies as per IS 4985:2021. Expert BIS support for documentation, product testing, factory inspection, and ISI license approval for Indian and foreign manufacturers.",
@@ -53,6 +53,11 @@ export const metadata = {
   alternates: {
     canonical:
       "https://www.anglobalservices.com/isi-products/isi-certification-for-upvc-pipes-for-water-supplies-4985",
+  },
+  twitter: {
+    card: "summary_large_image",
+    title: "ISI Certification for UPVC Pipes for Water Supplies IS 4985",
+    description: "Get ISI Certification for UPVC Pipes for Water Supplies as per IS 4985:2021. Expert BIS support for documentation, product testing, factory inspection, and ISI license approval for Indian and foreign manufacturers.",
   },
 };
 

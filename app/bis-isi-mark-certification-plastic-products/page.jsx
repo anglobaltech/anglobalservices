@@ -5,33 +5,40 @@ export const revalidate = 86400
 
 export const metadata = {
   title:
-    "BIS ISI Certification for Plastic Products in India | AN Global Services",
+    "BIS ISI Mark Certification for Plastic Products in India",
 
   description:
-    "BIS ISI Certification for plastic products in India including UPVC pipes, HDPE pipes, PVC fittings, helmets, and plastic valves. Complete support for documentation, BIS testing, factory audit, and ISI license approval.",
+    "Get BIS ISI Mark Certification for plastic products, UPVC, HDPE & CPVC pipes in India. Expert support for BIS testing, factory audit & fast ISI license.",
 
   keywords: [
     "BIS ISI Certification for Plastic Products",
     "ISI Mark Certification Plastic Products",
-    "BIS Certification for Plastic Pipes India",
-    "ISI Mark for UPVC and HDPE Pipes",
+    "BIS Certification for UPVC Pipes",
+    "ISI Mark for HDPE Pipes",
     "BIS QCO Plastic Products",
     "BIS Scheme I Plastic Products",
     "BIS Factory Audit Plastic Products",
-    "BIS Testing for Plastic Products",
+    "BIS Testing for CPVC Pipes",
     "ISI License for Plastic Products",
     "BIS Certification Consultant for Plastic Products",
     "AN Global Services BIS ISI Certification",
   ],
 
   openGraph: {
-    title: "BIS ISI Mark Certification for Plastic Products in India",
+    title: "BIS ISI Mark Certification for Plastic Products in India | AN Global Services",
     description:
-      "Apply for BIS ISI Mark Certification for plastic products including UPVC/HDPE pipes, PVC fittings, and helmets with expert assistance for BIS testing, documentation, and factory audit.",
+      "Apply for BIS ISI Mark Certification for plastic pipes, fittings, and molded plastic products with expert BIS testing, factory audit, and ISI license approval support.",
     url: "https://www.anglobalservices.com/bis-isi-mark-certification-plastic-products",
     siteName: "AN Global Services",
     locale: "en_IN",
     type: "website",
+  },
+
+  twitter: {
+    card: "summary_large_image",
+    title: "BIS ISI Mark Certification for Plastic Products in India",
+    description:
+      "Get BIS ISI Mark Certification for plastic products, UPVC, HDPE & CPVC pipes in India with complete testing and approval support.",
   },
 
   robots: {

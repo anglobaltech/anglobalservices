@@ -1,11 +1,10 @@
 import Image from "next/image";
 import Link from "next/link";
-import Script from "next/script";
 import { CheckCircle2, ShieldCheck, ArrowRight, Sparkles } from "lucide-react";
 import CentrifugeBreadcrumbs from "@/components/CentrifugeBreadcrumbs";
 
 export const metadata = {
-  title: "Programmable Large Capacity Refrigerated Centrifuge | Blood Bank & Lab Centrifuge - AN Global Services",
+  title: "Programmable Large Capacity Refrigerated Centrifuge | Blood Bank & Lab Centrifuge",
   description:
     "Buy premium programmable large capacity refrigerated centrifuge machines. Ideal for blood banks, high-volume lab separations, and clinical diagnostics. Commonly sought as Large Capacity Refrigerated Centrifuge or Cooling Centrifuge. Request a quote.",
   keywords: [
@@ -35,6 +34,11 @@ export const metadata = {
   robots: {
     index: true,
     follow: true,
+  },
+  twitter: {
+    card: "summary_large_image",
+    title: "Programmable Large Capacity Refrigerated Centrifuge | Blood Bank & Lab Centrifuge",
+    description: "Buy premium programmable large capacity refrigerated centrifuge machines. Ideal for blood banks, high-volume lab separations, and clinical diagnostics. Commonly sought as Large Capacity Refrigerated Centrifuge or Cooling Centrifuge. Request a quote.",
   },
 };
 
@@ -141,10 +145,9 @@ export default function LargeCapacityRefrigeratedCentrifugePage() {
   return (
     <main className="w-full bg-gray-50 min-h-screen">
       {/* Schema Markup */}
-      <Script
+      <script
         id="large-capacity-refrigerated-centrifuge-schema"
         type="application/ld+json"
-        strategy="afterInteractive"
         dangerouslySetInnerHTML={{ __html: JSON.stringify(schemaData) }}
       />
 

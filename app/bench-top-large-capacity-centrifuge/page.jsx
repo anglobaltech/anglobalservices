@@ -1,11 +1,10 @@
 import Image from "next/image";
 import Link from "next/link";
-import Script from "next/script";
 import { CheckCircle2, ShieldCheck, ArrowRight, Sparkles } from "lucide-react";
 import CentrifugeBreadcrumbs from "@/components/CentrifugeBreadcrumbs";
 
 export const metadata = {
-  title: "Bench Top Large Capacity Centrifuge | High Volume Lab Centrifuge - AN Global Services",
+  title: "Bench Top Large Capacity Centrifuge | High Volume Lab Centrifuge",
   description:
     "Buy heavy-duty bench top large capacity centrifuge machines. Ideal for blood banks, hospitals, and high-volume clinical labs. Commonly sought as Large Capacity Centrifuge or High Volume Centrifuge. Request a quote.",
   keywords: [
@@ -36,6 +35,11 @@ export const metadata = {
   robots: {
     index: true,
     follow: true,
+  },
+  twitter: {
+    card: "summary_large_image",
+    title: "Bench Top Large Capacity Centrifuge | High Volume Lab Centrifuge",
+    description: "Buy heavy-duty bench top large capacity centrifuge machines. Ideal for blood banks, hospitals, and high-volume clinical labs. Commonly sought as Large Capacity Centrifuge or High Volume Centrifuge. Request a quote.",
   },
 };
 
@@ -145,10 +149,9 @@ export default function BenchTopLargeCapacityCentrifugePage() {
   return (
     <main className="w-full bg-gray-50 min-h-screen">
       {/* Schema Markup */}
-      <Script
+      <script
         id="large-capacity-centrifuge-schema"
         type="application/ld+json"
-        strategy="afterInteractive"
         dangerouslySetInnerHTML={{ __html: JSON.stringify(schemaData) }}
       />
 

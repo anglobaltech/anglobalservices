@@ -1,12 +1,24 @@
 import Image from "next/image";
 
 export const metadata = {
-  title: "Gold Testing Equipment for BIS Hallmarking | AN Global Services",
+  title: "Gold Testing Equipment for BIS Hallmarking",
   description:
     "Complete range of gold testing equipment for BIS hallmarking centres, jewellery testing laboratories and refineries including XRF, fire assay, chemical and sample preparation systems.",
-
   alternates: {
     canonical: "https://www.anglobalservices.com/equipmentforgold",
+  },
+  openGraph: {
+    title: "Gold Testing Equipment for BIS Hallmarking | AN Global Services",
+    description: "Complete range of gold testing equipment for BIS hallmarking centres, jewellery testing laboratories and refineries including XRF, fire assay, chemical and sample preparation systems.",
+    url: "https://www.anglobalservices.com/equipmentforgold",
+    siteName: "AN Global Services",
+    locale: "en_IN",
+    type: "website",
+  },
+  twitter: {
+    card: "summary_large_image",
+    title: "Gold Testing Equipment for BIS Hallmarking",
+    description: "Complete range of gold testing equipment for BIS hallmarking centres, jewellery testing laboratories and refineries including XRF, fire assay, chemical and sample preparation systems.",
   },
 };
 
@@ -23,7 +35,7 @@ export default function GoldTestingEquipmentPage() {
         />
         <div className="absolute inset-0 bg-[#0a3d62]/40 flex items-center justify-center">
           <div className="max-w-7xl mx-auto">
-            <h1 className="text-white text-3xl md:text-4xl font-extrabold leading-tight tracking-wide drop-shadow-[0_4px_4px_rgba(0,0,0,0.9)]">
+            <h1 className="text-white text-center text-3xl md:text-4xl font-extrabold leading-tight tracking-wide drop-shadow-[0_4px_4px_rgba(0,0,0,0.9)]">
               GOLD TESTING EQUIPMENT FOR BIS HALLMARKING LAB
             </h1>
           </div>

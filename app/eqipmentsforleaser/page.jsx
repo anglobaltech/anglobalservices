@@ -3,12 +3,24 @@ import Image from "next/image";
 export const revalidate = 86400
 
 export const metadata = {
-  title: "Laser Soldering Machine for Jewellery, Electronics & Medical Devices | AN Global Services",
+  title: "Laser Soldering Machine for Jewellery, Electronics & Medical Devices",
   description:
     "AN Global Services offers advanced Laser Soldering Machines for high-precision applications in jewellery, electronics, medical devices, and watchmaking. Achieve clean, accurate, and heat-controlled soldering with minimal thermal impact and superior joint quality.",
-
   alternates: {
     canonical: "https://www.anglobalservices.com/eqipmentsforleaser",
+  },
+  openGraph: {
+    title: "Laser Soldering Machine for Jewellery, Electronics & Medical Devices | AN Global Services",
+    description: "AN Global Services offers advanced Laser Soldering Machines for high-precision applications in jewellery, electronics, medical devices, and watchmaking. Achieve clean, accurate, and heat-controlled soldering with minimal thermal impact and superior joint quality.",
+    url: "https://www.anglobalservices.com/eqipmentsforleaser",
+    siteName: "AN Global Services",
+    locale: "en_IN",
+    type: "website",
+  },
+  twitter: {
+    card: "summary_large_image",
+    title: "Laser Soldering Machine for Jewellery, Electronics & Medical Devices",
+    description: "AN Global Services offers advanced Laser Soldering Machines for high-precision applications in jewellery, electronics, medical devices, and watchmaking. Achieve clean, accurate, and heat-controlled soldering with minimal thermal impact and superior joint quality.",
   },
 };
 
@@ -85,11 +97,12 @@ export default function LaserSolderingMachine() {
             src="/service/pages-of-services-dash-1.webp"
             alt="Latest Notifications"
             fill
+            priority
             className="object-cover"
           />
           <div className="absolute inset-0 bg-[#0a3d62]/40 flex items-center justify-center">
-            <div className="max-w-7xl mx-auto">
-              <h1 className="text-white text-4xl font-extrabold tracking-wide drop-shadow-[0_4px_4px_rgba(0,0,0,0.9)]">
+            <div className="max-w-7xl mx-auto px-4">
+              <h1 className="text-white text-center text-4xl font-extrabold tracking-wide drop-shadow-[0_4px_4px_rgba(0,0,0,0.9)]">
                 LASER SOLDERING MACHINE
               </h1>
             </div>

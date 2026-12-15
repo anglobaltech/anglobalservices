@@ -5,7 +5,7 @@ export const revalidate = 86400;
 
 export const metadata = {
   title:
-    "ISI Certification for HDPE Pipes for Sewerage IS 14333 | AN Global Services",
+    "ISI Certification for HDPE Pipes for Sewerage IS 14333",
 
   description:
     "Get ISI Certification for High Density Polyethylene (HDPE) Pipes for Sewerage as per IS 14333:2022. Expert BIS support for documentation, product testing, factory inspection, and ISI license approval for Indian and foreign manufacturers.",
@@ -51,6 +51,11 @@ export const metadata = {
   alternates: {
     canonical:
       "https://www.anglobalservices.com/isi-products/isi-certification-for-high-density-polyethylene-pipes-for-sewerage-14333",
+  },
+  twitter: {
+    card: "summary_large_image",
+    title: "ISI Certification for HDPE Pipes for Sewerage IS 14333",
+    description: "Get ISI Certification for High Density Polyethylene (HDPE) Pipes for Sewerage as per IS 14333:2022. Expert BIS support for documentation, product testing, factory inspection, and ISI license approval for Indian and foreign manufacturers.",
   },
 };
 

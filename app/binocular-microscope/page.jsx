@@ -1,11 +1,10 @@
 import Image from "next/image";
 import Link from "next/link";
-import Script from "next/script";
 import { CheckCircle2, ShieldCheck, ArrowRight, Sparkles, Activity, Gauge, Settings, Zap } from "lucide-react";
 import MicroscopeBreadcrumbs from "@/components/MicroscopeBreadcrumbs";
 
 export const metadata = {
-  title: "Binocular Microscope Manufacturer & Supplier | Laboratory Compound Binocular Microscope | AN Global Services",
+  title: "Binocular Microscope Manufacturer & Supplier | Laboratory Compound Binocular Microscope",
   description: "Leading manufacturer & supplier of high-resolution Binocular Compound Microscopes in India. Ergonomic dual-eyepiece viewing, DIN achromatic objectives (4x, 10x, 40x, 100x Oil), coaxial mechanical stage, and bright LED illumination for clinical laboratories.",
   keywords: [
     "Binocular Microscope",
@@ -40,14 +39,18 @@ export const metadata = {
     locale: "en_US",
     type: "website",
   },
+  twitter: {
+    card: "summary_large_image",
+    title: "Binocular Microscope Manufacturer & Supplier | Laboratory Compound Binocular Microscope",
+    description: "Leading manufacturer & supplier of high-resolution Binocular Compound Microscopes in India. Ergonomic dual-eyepiece viewing, DIN achromatic objectives (4x, 10x, 40x, 100x Oil), coaxial mechanical stage, and bright LED illumination for clinical laboratories.",
+  },
 };
 
 export default function BinocularMicroscopePage() {
   return (
     <main className="w-full bg-gray-50 min-h-screen">
       {/* Schema Markup for Top-Notch SEO Ranking */}
-      <Script id="binocular-microscope-schema" type="application/ld+json" strategy="afterInteractive">
-        {`
+      <script id="binocular-microscope-schema" type="application/ld+json" dangerouslySetInnerHTML={{ __html: `
         {
           "@context": "https://schema.org",
           "@graph": [
@@ -171,8 +174,7 @@ export default function BinocularMicroscopePage() {
             }
           ]
         }
-        `}
-      </Script>
+        ` }} />
 
       {/* Hero Banner Section with Expanded Width */}
       <section className="relative w-full bg-gradient-to-r from-[#001c3d] via-[#002f63] to-[#004e8c] text-white py-14 md:py-20 overflow-hidden shadow-md">

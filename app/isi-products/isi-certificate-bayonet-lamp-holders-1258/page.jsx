@@ -4,7 +4,7 @@ import Link from "next/link";
 export const revalidate = 86400
 export const metadata = {
   title:
-    "ISI Certification for Bayonet Lamp Holders IS 1258 | AN Global Services",
+    "ISI Certification for Bayonet Lamp Holders IS 1258",
 
   description:
     "Get BIS ISI Certification for Bayonet Lamp Holders as per IS 1258:2005. Complete support for BIS documentation, product testing, factory inspection, and ISI license approval for lighting accessories in India.",
@@ -51,6 +51,11 @@ export const metadata = {
   alternates: {
     canonical:
       "https://www.anglobalservices.com/isi-products/isi-certificate-bayonet-lamp-holders-1258",
+  },
+  twitter: {
+    card: "summary_large_image",
+    title: "ISI Certification for Bayonet Lamp Holders IS 1258",
+    description: "Get BIS ISI Certification for Bayonet Lamp Holders as per IS 1258:2005. Complete support for BIS documentation, product testing, factory inspection, and ISI license approval for lighting accessories in India.",
   },
 };
 export default function BayonetLampHolders() {

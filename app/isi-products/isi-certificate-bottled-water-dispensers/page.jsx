@@ -5,7 +5,7 @@ export const revalidate = 86400;
 
 export const metadata = {
   title:
-    "BIS ISI Certification for Bottled Water Dispensers (IS 17681:2022) | AN Global Services",
+    "BIS ISI Certification for Bottled Water Dispensers (IS 17681:2022)",
 
   description:
     "Get BIS ISI Certification for Bottled Water Dispensers as per IS 17681:2022. Complete assistance for BIS documentation, product testing, factory inspection, and ISI license approval for water dispenser manufacturers in India.",
@@ -55,6 +55,11 @@ export const metadata = {
   alternates: {
     canonical:
       "https://www.anglobalservices.com/isi-products/isi-certificate-bottled-water-dispensers",
+  },
+  twitter: {
+    card: "summary_large_image",
+    title: "BIS ISI Certification for Bottled Water Dispensers (IS 17681:2022)",
+    description: "Get BIS ISI Certification for Bottled Water Dispensers as per IS 17681:2022. Complete assistance for BIS documentation, product testing, factory inspection, and ISI license approval for water dispenser manufacturers in India.",
   },
 };
 export default function BottledWaterDispenserISI() {
