@@ -500,9 +500,9 @@ export default function BISCRSRegistrationElectronicProducts() {
           </div>
 
           {/* TIMELINE */}
-          <h1 className="font-semibold text-xl uppercase text-gray-900">
+          <h2 className="font-semibold text-xl uppercase text-gray-900">
             Timeline for BIS CRS Registration
-          </h1>
+          </h2>
           <div className="w-full h-0.5 bg-gray-200 relative mb-4">
             <span className="absolute left-0 top-0 h-0.5 w-95 bg-[#0072b1]"></span>
           </div>

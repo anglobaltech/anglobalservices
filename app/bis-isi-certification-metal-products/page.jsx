@@ -321,9 +321,9 @@ export default function ISIMetalProductsPage() {
 
         <div className="max-w-7xl mx-auto px-4 pb-10">
           <div className="mb-6">
-            <h1 className="text-xl font-semibold text-gray-900 uppercase">
+            <h2 className="text-xl font-semibold text-gray-900 uppercase">
               Documents Required for BIS (ISI) Certification for Steel Products
-            </h1>
+            </h2>
             <div className=" h-0.5 w-full bg-gray-200 relative">
               <span className="absolute left-0 top-0 h-0.5 md:w-190 w-30 bg-[#1f6ed5]"></span>
             </div>
