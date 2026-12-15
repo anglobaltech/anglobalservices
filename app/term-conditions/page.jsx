@@ -4,6 +4,10 @@ export const metadata = {
   title: "Terms & Conditions | AN Global Services",
   description:
     "Read the Terms and Conditions governing the use of AN Global Services website and consultancy services, including compliance, certification, payments, liability, and legal policies.",
+
+  alternates: {
+    canonical: "https://www.anglobalservices.com/term-conditions",
+  },
 };
 
 export default function TermsAndConditions() {

@@ -1,5 +1,14 @@
 import Image from "next/image";
 
+export const metadata = {
+  title: "BIS Certification of Bolts, Nuts and Fasteners (QCO) | AN Global Services",
+  description:
+    "Latest BIS Quality Control Order (QCO) notification and mandatory ISI Mark certification details for Bolts, Nuts, and Fasteners in India by AN Global Services.",
+  alternates: {
+    canonical: "https://www.anglobalservices.com/notifi_bolts_nuts_order",
+  },
+};
+
 export default function BISBoltsNutsFastenersPage() {
   return (
     <div className="w-full bg-white">

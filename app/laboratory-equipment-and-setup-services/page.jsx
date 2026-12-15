@@ -6,6 +6,10 @@ export const metadata = {
     "Laboratory Equipment & Setup – ISI Mark Certification | AN Global Services",
   description:
     "AN Global Services provides professional support for Laboratory Equipment & Setup under ISI Mark Certification. We assist with BIS laboratory recognition, compliance with BIS Act provisions, and quality testing requirements for well-equipped laboratories.",
+
+  alternates: {
+    canonical: "https://www.anglobalservices.com/laboratory-equipment-and-setup-services",
+  },
 };
 
 export default function LaboratoryServices() {

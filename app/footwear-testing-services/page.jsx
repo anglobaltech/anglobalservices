@@ -5,6 +5,10 @@ export const metadata = {
   title: "Footwear Testing Services under BIS Certification | AN Global Services",
   description:
     "AN Global Services provides professional Footwear Testing services under BIS Certification. We assist with safety, quality, and compliance testing for footwear products, including PPE footwear, as per applicable Indian and ISO standards for domestic and international markets.",
+
+  alternates: {
+    canonical: "https://www.anglobalservices.com/footwear-testing-services",
+  },
 };
 
 export default function TestingFootwearPage() {

@@ -6,6 +6,10 @@ export const metadata = {
     "About AN Global Services | Trusted Certification & Compliance Consultancy",
   description:
     "Learn about AN Global Services, a trusted certification and compliance consultancy helping businesses with BIS, WPC, NABL, CRS, FMCS, ISI Mark, Hallmarking, EPR Authorization, MSME, NSIC, and regulatory approvals in India.",
+
+  alternates: {
+    canonical: "https://www.anglobalservices.com/aboutus",
+  },
 };
 
 import {

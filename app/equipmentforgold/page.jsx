@@ -4,6 +4,10 @@ export const metadata = {
   title: "Gold Testing Equipment for BIS Hallmarking | AN Global Services",
   description:
     "Complete range of gold testing equipment for BIS hallmarking centres, jewellery testing laboratories and refineries including XRF, fire assay, chemical and sample preparation systems.",
+
+  alternates: {
+    canonical: "https://www.anglobalservices.com/equipmentforgold",
+  },
 };
 
 export default function GoldTestingEquipmentPage() {

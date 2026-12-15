@@ -21,6 +21,9 @@ export async function generateMetadata({ params }) {
   return {
     title: product.seoTitle || `${product.name} | Premium Bulk Food Ingredients`,
     description: product.seoDescription || product.intro,
+    alternates: {
+      canonical: `https://www.anglobalservices.com/food-ingredients/${slug}`,
+    },
     openGraph: {
       title: product.seoTitle || product.name,
       description: product.seoDescription || product.intro,

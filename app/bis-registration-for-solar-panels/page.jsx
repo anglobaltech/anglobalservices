@@ -23,6 +23,10 @@ export const metadata = {
     "Solar PV BIS Certification",
     "Solar Panel Approval India"
   ],
+
+  alternates: {
+    canonical: "https://www.anglobalservices.com/bis-registration-for-solar-panels",
+  },
 };
 
 

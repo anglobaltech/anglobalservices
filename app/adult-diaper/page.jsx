@@ -9,6 +9,10 @@ export const metadata = {
   title: "genuine adult Diapers | Bulk Supplier India | Premium Quality",
   description: "Looking for premium adult diapers? We import ultra-absorbent, leak-proof adult diapers from trusted manufacturers and supply in bulk all over India. Request wholesale pricing today.",
   keywords: "Adult diapers bulk supplier, genuine adult diapers India, Genuine premium adult diapers, wholesale incontinence products, leak proof adult diapers, adult diapers wholesale",
+
+  alternates: {
+    canonical: "https://www.anglobalservices.com/adult-diaper",
+  },
 };
 
 export default function AdultDiapersPage() {

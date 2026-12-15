@@ -39,7 +39,7 @@ export const metadata = {
   ],
 
   alternates: {
-    canonical: "https://www.anglobalservices.com//bis-certification",
+    canonical: "https://www.anglobalservices.com/bis-certification",
   },
 
   robots: {

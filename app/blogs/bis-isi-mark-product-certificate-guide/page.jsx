@@ -15,6 +15,10 @@ export const metadata = {
     "ISI Certification Cost",
     "Mandatory BIS Certification",
   ],
+
+  alternates: {
+    canonical: "https://www.anglobalservices.com/blogs/bis-isi-mark-product-certificate-guide",
+  },
 };
 
 export default function BISISIPage() {

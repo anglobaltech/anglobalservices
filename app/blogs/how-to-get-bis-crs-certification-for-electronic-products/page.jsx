@@ -15,6 +15,10 @@ export const metadata = {
     "ISI Certification Cost",
     "Mandatory BIS Certification",
   ],
+
+  alternates: {
+    canonical: "https://www.anglobalservices.com/blogs/how-to-get-bis-crs-certification-for-electronic-products",
+  },
 };
 
 export default function BISISIPage() {

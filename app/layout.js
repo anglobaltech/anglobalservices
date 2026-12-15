@@ -8,20 +8,13 @@ export const revalidate = 86400;
 export const metadata = {
   metadataBase: new URL("https://www.anglobalservices.com"),
 
-  title: {
-    default:
-      "BIS Certification Consultants | ISI Mark, FMCS, CRS & Calibration",
-    template: "%s | AN Global Services",
-  },
+  title:
+    "BIS Certification Consultants | ISI Mark, FMCS, CRS & Calibration | AN Global Services",
 
   description:
     "AN Global Services offers BIS (ISI Mark) certification, CRS registration for electronics, FMCS certification, NABL certification, WPC approval, EPR registration, GEM registration, and calibration services with complete compliance support across India.",
 
   applicationName: "AN Global Services",
-
-  alternates: {
-    canonical: "https://www.anglobalservices.com",
-  },
 
   openGraph: {
     title: "BIS Certification Consultants | ISI Mark, FMCS, CRS & Calibration",

@@ -7,6 +7,10 @@ export const metadata = {
   title: "GEM REGISTRATION Services | AN Global Services",
   description:
     "Get complete GEM Registration Services for domestic and industrial products. AN Global Services provides end-to-end GEM registration support.",
+
+  alternates: {
+    canonical: "https://www.anglobalservices.com/gem_services",
+  },
 };
 
 export default function GemServices() {

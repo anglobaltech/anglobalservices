@@ -25,6 +25,10 @@ export const metadata = {
     index: true,
     follow: true,
   },
+
+  alternates: {
+    canonical: "https://www.anglobalservices.com/wpc-certification-services",
+  },
 };
 
 export default function WPCCertificationServicesPage() {
