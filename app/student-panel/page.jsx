@@ -100,6 +100,7 @@ export default function StudentPanelPage() {
           alt="AN Global Services Student Panel - NABL & BIS Standards Laboratory Material Testing and Free Student Training Program"
           fill
           priority
+          fetchPriority="high"
           className="object-cover object-center brightness-110 contrast-105"
         />
         {/* Left-focused gradient overlay so text stays crisp while lab imagery shines clearly */}

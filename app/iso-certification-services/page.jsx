@@ -59,6 +59,7 @@ export default function ISOPage() {
           alt="ISO Certification Services"
           fill
           priority
+          fetchPriority="high"
           className="object-cover"
         />
         <div className="absolute inset-0 bg-[#0a3d62]/40 flex items-center justify-center">
@@ -80,7 +81,6 @@ export default function ISOPage() {
                 width={800}
                 height={800}
                 className="w-full h-auto object-contain"
-                priority
               />
             </div>
           </div>

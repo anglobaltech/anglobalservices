@@ -146,6 +146,7 @@ export default async function DynamicBlogPage({ params }) {
             fill
             className="object-contain"
             priority
+          fetchPriority="high"
             unoptimized
           />
         </div>

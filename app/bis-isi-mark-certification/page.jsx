@@ -5,7 +5,7 @@ import { db } from "@/src/lib/firebase";
 import { isiProductsList as staticProducts } from "../../datatable/isiProducts";
 import IsiProductsTable from "../../components/IsiProductsTable";
 
-export const revalidate = 3600;
+export const revalidate = 300;
 
 export const metadata = {
   title: "BIS ISI Mark Certification: Process, Documents, Cost",
@@ -146,7 +146,9 @@ async function getCombinedIsiProducts() {
     return combined;
   } catch (err) {
     console.error("SSR ISI products fetch warning:", err?.message || err);
-    return staticProducts;
+    return [...staticProducts].sort((a, b) =>
+      (a.name || "").trim().localeCompare((b.name || "").trim())
+    );
   }
 }
 
@@ -287,6 +289,7 @@ export default async function ISIPage() {
           alt="BIS ISI Mark Certification Consultancy Services in India"
           fill
           priority
+          fetchPriority="high"
           className="object-cover"
         />
         <div className="absolute inset-0 bg-[#0a3d62]/40 flex items-center justify-center">

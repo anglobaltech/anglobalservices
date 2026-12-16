@@ -125,6 +125,7 @@ export default function MedicalProductsISIPage() {
           alt="BIS ISI Certification Service"
           fill
           priority
+          fetchPriority="high"
           className="object-cover object-center"
         />
         <div className="absolute inset-0 bg-[#0a3d62]/40" />

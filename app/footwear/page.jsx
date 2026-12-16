@@ -142,6 +142,7 @@ export default function ISIPage() {
           alt="BIS ISI Certification Services"
           fill
           priority
+          fetchPriority="high"
           className="object-cover"
         />
         <div className="absolute inset-0 bg-[#0a3d62]/40 flex items-center justify-center">

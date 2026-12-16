@@ -70,6 +70,7 @@ export default function ECGradeAluminiumRod() {
               height={300}
               className="w-full h-auto object-cover"
               priority
+          fetchPriority="high"
             />
           </div>
 

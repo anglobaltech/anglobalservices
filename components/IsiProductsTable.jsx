@@ -25,7 +25,7 @@ export default function IsiProductsTable({ initialProducts = null }) {
   const [loading, setLoading] = useState(!hasInitialProducts);
 
   useEffect(() => {
-    if (hasInitialProducts) return;
+    let isMounted = true;
     const fetchLiveProducts = async () => {
       try {
         const querySnapshot = await getDocs(collection(db, "isi_products"));
@@ -65,25 +65,33 @@ export default function IsiProductsTable({ initialProducts = null }) {
         let combined = [...liveProducts, ...filteredStatic];
 
         // Sort alphabetically (A to Z) by Product Name
-        combined.sort((a, b) => a.name.trim().localeCompare(b.name.trim()));
+        combined.sort((a, b) => (a.name || "").trim().localeCompare((b.name || "").trim()));
 
-        setAllProducts(combined);
+        if (isMounted) {
+          setAllProducts(combined);
+        }
       } catch (err) {
         console.error("Failed to fetch live products for table:", err);
       } finally {
-        setLoading(false);
+        if (isMounted) {
+          setLoading(false);
+        }
       }
     };
 
     fetchLiveProducts();
-  }, [hasInitialProducts]);
+    return () => {
+      isMounted = false;
+    };
+  }, []);
 
+  const query = searchQuery.trim().toLowerCase();
   const filteredProducts = allProducts.filter((product) => {
-    const query = searchQuery.toLowerCase();
-    return (
-      product.isNo.toLowerCase().includes(query) ||
-      product.name.toLowerCase().includes(query)
-    );
+    if (!query) return true;
+    const isNo = (product.isNo || "").toLowerCase();
+    const name = (product.name || "").toLowerCase();
+    const slug = (product.slug || "").toLowerCase();
+    return isNo.includes(query) || name.includes(query) || slug.includes(query);
   });
 
   return (
@@ -145,7 +153,7 @@ export default function IsiProductsTable({ initialProducts = null }) {
                     
                     return (
                       <tr 
-                        key={index} 
+                        key={`${finalSlug}-${index}`} 
                         className="hover:bg-blue-50 transition-colors duration-200"
                       >
                         <td className="p-4 text-sm font-bold text-gray-900">

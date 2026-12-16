@@ -45,6 +45,7 @@ export default function ChemicalsPetrochemicalsPage() {
           alt="BIS Certification for Chemicals & Petrochemicals"
           fill
           priority
+          fetchPriority="high"
           className="object-cover object-center"
         />
         {/* Overlay */}
@@ -66,7 +67,6 @@ export default function ChemicalsPetrochemicalsPage() {
                 width={420}
                 height={520}
                 className="w-full h-auto object-cover"
-                priority
               />
             </div>
           </div>

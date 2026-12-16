@@ -7,6 +7,8 @@ import RequestPricingButton from "../components/RequestPricingButton";
 import BusinessHours from "../components/BusinessHours";
 import { CheckCircle2, ShieldCheck, Activity, Zap, Factory, HelpCircle, Phone, Mail, MapPin, ChevronRight, MessageCircle } from "lucide-react";
 
+export const revalidate = 86400;
+
 // 1. Generate Metadata for SEO
 export async function generateMetadata({ params }) {
   const { slug } = await params;
