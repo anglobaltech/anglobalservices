@@ -31,6 +31,7 @@ export default function FootwearTestingEquipmentPage() {
           alt="Footwear Testing Laboratory"
           fill
           priority
+          fetchPriority="high"
           className="object-cover"
         />
         <div className="absolute inset-0 bg-[#0a3d62]/40 flex items-center justify-center">
@@ -108,7 +109,6 @@ export default function FootwearTestingEquipmentPage() {
               width={420}
               height={520}
               className="object-cover"
-              priority
             />
           </div>
         </div>

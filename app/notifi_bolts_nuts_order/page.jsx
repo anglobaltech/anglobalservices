@@ -34,6 +34,7 @@ export default function BISBoltsNutsFastenersPage() {
           fill
           className="object-cover"
           priority
+          fetchPriority="high"
         />
         <div className="absolute inset-0 bg-[#83959d] flex items-center justify-center">
           <div className="max-w-7xl mx-auto">

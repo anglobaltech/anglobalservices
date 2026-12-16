@@ -146,7 +146,8 @@ export default function ContactPage() {
           src="/contact-us-1.webp" 
           alt="Contact AN Global Services - Top Certification & Compliance Consultants in India" 
           fill 
-          priority 
+          priority
+          fetchPriority="high" 
           className="object-cover object-bottom" 
         />
         <div className="absolute inset-0 bg-[#004e7a]/40"></div>

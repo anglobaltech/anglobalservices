@@ -33,6 +33,7 @@ export default function SolarTestingEquipmentPage() {
           alt="Solar Panel Testing Laboratory"
           fill
           priority
+          fetchPriority="high"
           className="object-cover"
         />
         <div className="absolute inset-0 bg-[#0a3d62]/40 flex items-center justify-center">
@@ -111,7 +112,6 @@ export default function SolarTestingEquipmentPage() {
               width={420}
               height={520}
               className="object-cover"
-              priority
             />
           </div>
         </div>

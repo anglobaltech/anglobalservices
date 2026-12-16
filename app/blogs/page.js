@@ -98,6 +98,7 @@ export default async function BlogsPage() {
           alt="Our Blogs Background"
           fill
           priority
+          fetchPriority="high"
           className="object-cover"
         />
         <div className="absolute inset-0 bg-[#0a3d62]/30"></div>

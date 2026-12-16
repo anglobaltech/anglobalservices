@@ -123,6 +123,7 @@ export default function PlywoodForGeneralPurposes() {
               width={420}
               height={320}
               priority
+          fetchPriority="high"
               className="w-full h-auto object-cover"
               unoptimized
             />

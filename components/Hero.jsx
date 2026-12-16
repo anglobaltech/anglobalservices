@@ -94,6 +94,7 @@ const extendedHeroSlides = [...heroSlidesData, heroSlidesData[0]];
 // intervals) creates a new function identity, causing React to unmount+remount
 // this component and reset the animation.
 function InfiniteProductsV2() {
+  const containerRef = useRef(null);
   const trackRef = useRef(null);
   const itemRef = useRef(null);
   const isPausedRef = useRef(false);
@@ -127,13 +128,15 @@ function InfiniteProductsV2() {
   const items = [...products, ...products];
 
   useEffect(() => {
+    const el = containerRef.current;
     const track = trackRef.current;
     if (!track) return;
 
     let x = 0;
     let raf;
     let cancelled = false;
-    const speed = 0.8
+    let started = false;
+    const speed = 0.8;
 
     const animate = () => {
       if (cancelled || !track || !itemRef.current) return;
@@ -152,34 +155,55 @@ function InfiniteProductsV2() {
       raf = requestAnimationFrame(animate);
     };
 
-    // Preload every image into browser memory before starting animation
-    const preloadPromises = products.map((src) => {
-      return new Promise((resolve) => {
-        const img = new window.Image();
-        img.src = src;
-        if (img.complete) {
-          resolve();
-        } else {
-          img.onload = resolve;
-          img.onerror = resolve; // Don't block on broken images
+    const startCarousel = () => {
+      if (started || cancelled) return;
+      started = true;
+      // Preload product images only once carousel approaches viewport
+      const preloadPromises = products.map((src) => {
+        return new Promise((resolve) => {
+          const img = new window.Image();
+          img.src = src;
+          if (img.complete) {
+            resolve();
+          } else {
+            img.onload = resolve;
+            img.onerror = resolve; // Don't block on broken images
+          }
+        });
+      });
+
+      Promise.all(preloadPromises).then(() => {
+        if (!cancelled) {
+          raf = requestAnimationFrame(animate);
         }
       });
-    });
+    };
 
-    Promise.all(preloadPromises).then(() => {
-      if (!cancelled) {
-        raf = requestAnimationFrame(animate);
-      }
-    });
+    let observer;
+    if (el && typeof IntersectionObserver !== "undefined") {
+      observer = new IntersectionObserver(
+        ([entry]) => {
+          if (entry.isIntersecting) {
+            startCarousel();
+            observer.disconnect();
+          }
+        },
+        { rootMargin: "350px" }
+      );
+      observer.observe(el);
+    } else {
+      startCarousel();
+    }
 
     return () => {
       cancelled = true;
       cancelAnimationFrame(raf);
+      if (observer) observer.disconnect();
     };
   }, []);
 
   return (
-    <div className="relative w-full overflow-hidden py-10 bg-gray-50">
+    <div ref={containerRef} className="relative w-full overflow-hidden py-10 bg-gray-50">
       <div
         ref={trackRef}
         className="flex flex-nowrap w-max will-change-transform"

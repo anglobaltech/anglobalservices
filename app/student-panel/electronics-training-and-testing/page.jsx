@@ -169,6 +169,7 @@ export default function ElectronicsTrainingTestingPage() {
             alt="Electronics Training and Testing Services — Free Laboratory Course by AN Global Services"
             fill
             priority
+          fetchPriority="high"
             className="object-cover"
           />
           <div className="absolute inset-0 bg-gradient-to-b from-black/75 via-black/55 to-black/75" />

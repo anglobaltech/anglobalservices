@@ -76,6 +76,7 @@ export default function ProtectiveHelmets() {
               height={320}
               className="w-full h-auto object-cover"
               priority
+          fetchPriority="high"
             />
           </div>
 

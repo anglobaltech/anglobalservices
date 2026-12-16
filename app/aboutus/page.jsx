@@ -117,6 +117,7 @@ export default function AboutPage() {
           alt="About AN Global Services - BIS Certification, ISI Mark, FMCS & NABL Compliance Consultancy"
           fill
           priority
+          fetchPriority="high"
           className="object-cover object-center md:object-fill pointer-events-none brightness-[1.18] contrast-105"
         />
         <div className="absolute inset-0 bg-[radial-gradient(circle_at_center,rgba(2,6,23,0.28)_0%,rgba(2,6,23,0.02)_75%)]"></div>

@@ -118,6 +118,7 @@ export default function ToysTestingEquipment() {
             alt="Latest Notifications"
             fill
             priority
+          fetchPriority="high"
             className="object-cover"
           />
           <div className="absolute inset-0 bg-[#0a3d62]/40 flex items-center justify-center">
