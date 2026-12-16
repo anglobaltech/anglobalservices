@@ -5,6 +5,9 @@ import Link from "next/link";
 import Image from "next/image";
 import { collection, query, getDocs, orderBy } from "firebase/firestore";
 import { db } from "@/src/lib/firebase";
+import WinterInternshipSection, {
+  WINTER_INTERNSHIP_TRACKS,
+} from "@/components/WinterInternshipSection";
 import {
   Briefcase,
   MapPin,
@@ -51,6 +54,7 @@ export default function CareersClient({ initialJobs = [] }) {
   const [isApplyModalOpen, setIsApplyModalOpen] = useState(false);
   const [applyJobTitle, setApplyJobTitle] = useState("");
   const [applyJobId, setApplyJobId] = useState("");
+  const [customRole, setCustomRole] = useState("");
 
   // Application Form state
   const [formData, setFormData] = useState({
@@ -103,11 +107,18 @@ export default function CareersClient({ initialJobs = [] }) {
     };
   }, [initialJobs]);
 
-  // Open apply modal for a specific job
-  const handleOpenApply = (job) => {
+  // Open apply modal for a specific job or internship track
+  const handleOpenApply = (job, presetTitle = "", isInternship = false) => {
     setSelectedJobForDetail(null); // Close detail modal if open
-    setApplyJobTitle(job ? job.title : "General / Spontaneous Application");
+    setApplyJobTitle(presetTitle || (job ? job.title : "General / Spontaneous Application"));
     setApplyJobId(job ? job.id : "");
+    setCustomRole("");
+    if (isInternship) {
+      setFormData((prev) => ({
+        ...prev,
+        experience: "Fresher (0-1 Year)",
+      }));
+    }
     setFormError("");
     setFormSuccess(null);
     setIsApplyModalOpen(true);
@@ -177,18 +188,27 @@ export default function CareersClient({ initialJobs = [] }) {
       return;
     }
 
+    if (applyJobTitle === "Other" && !customRole.trim()) {
+      setFormError("Please specify the position or role you are applying for.");
+      setFormLoading(false);
+      return;
+    }
+
     if (!resumeFile) {
       setFormError("Please attach your resume file (PDF or DOCX).");
       setFormLoading(false);
       return;
     }
 
+    const finalJobTitle =
+      applyJobTitle === "Other" ? customRole.trim() : applyJobTitle;
+
     try {
       const payload = new FormData();
       payload.append("fullName", formData.fullName.trim());
       payload.append("email", formData.email.trim());
       payload.append("phone", formData.phone.trim());
-      payload.append("jobTitle", applyJobTitle);
+      payload.append("jobTitle", finalJobTitle);
       payload.append("jobId", applyJobId || "");
       payload.append("experience", formData.experience);
       payload.append("currentLocation", formData.currentLocation.trim());
@@ -223,6 +243,7 @@ export default function CareersClient({ initialJobs = [] }) {
           whyJoin: "",
         });
         setResumeFile(null);
+        setCustomRole("");
       } else {
         setFormError(data.message || "Failed to submit application. Please try again.");
       }
@@ -304,7 +325,7 @@ export default function CareersClient({ initialJobs = [] }) {
       {/* ============================================================== */}
       {/* 1. HERO SECTION (YOUR CAREER WITHOUT BORDERS • LUXURY GLOBE)   */}
       {/* ============================================================== */}
-      <section className="relative w-full bg-[#00091a] text-white overflow-hidden border-b border-white/10 shadow-2xl flex flex-col justify-start sm:justify-between pt-1 sm:pt-0 md:pt-0 lg:pt-0 2xl:pt-4 pb-2 sm:pb-1 md:pb-1 lg:pb-2.5 xl:pb-3 2xl:pb-4 h-auto sm:h-[320px] md:h-[340px] lg:h-[480px] xl:min-h-[550px] xl:h-[570px] 2xl:min-h-[660px] 2xl:h-[700px]">
+      <section className="relative w-full bg-[#00091a] text-white overflow-hidden border-b border-white/10 shadow-2xl flex flex-col justify-between pt-2 pb-1.5 sm:pt-1 sm:pb-1 md:pt-2 md:pb-1.5 lg:pt-3 lg:pb-2 xl:pt-4 xl:pb-3 h-[470px] sm:h-[358px] md:h-auto md:aspect-[2.25]">
         {/* Layer 1: High-Resolution Visual Artwork with Glowing Earth & 4 Floating Vignettes (FULL BLEED • ZERO SEAMS • 100% VISIBLE) */}
         <div className="absolute inset-0 pointer-events-none select-none overflow-hidden z-0">
           <div className="absolute right-0 top-0 bottom-0 w-full h-full pointer-events-none select-none overflow-hidden">
@@ -314,16 +335,16 @@ export default function CareersClient({ initialJobs = [] }) {
               fill
               priority
               sizes="100vw"
-              className="object-cover object-right md:object-cover md:object-right lg:object-contain lg:object-right"
+              className="object-cover object-right"
               quality={100}
             />
             {/* Smooth left-edge fade into section background #00091a on ultra-wide / 4K */}
             <div className="absolute inset-y-0 left-0 w-32 bg-gradient-to-r from-[#00091a] to-transparent pointer-events-none hidden 2xl:block"></div>
           </div>
-          {/* Mobile Overlay for guaranteed text legibility */}
-          <div className="absolute inset-0 bg-gradient-to-b from-[#00091a]/95 via-[#00091a]/85 to-[#00091a]/95 sm:hidden"></div>
-          {/* Left Contrast Fade — wider gradient ensures text never overlaps right-side globe/photo cards */}
-          <div className="absolute inset-y-0 left-0 w-full sm:w-[48%] md:w-[48%] lg:w-[47%] xl:w-[46%] 2xl:w-[45%] bg-gradient-to-r from-[#00091a] from-30% via-[#00091a]/90 via-60% to-transparent hidden sm:block pointer-events-none z-[1]"></div>
+          {/* Mobile Overlay for legibility without hiding lower Earth */}
+          <div className="absolute inset-0 bg-gradient-to-b from-[#00091a]/90 via-[#00091a]/75 to-[#00091a]/45 sm:hidden"></div>
+          {/* Left Contrast Fade — keeps text legible while keeping right/bottom Earth clear */}
+          <div className="absolute inset-y-0 left-0 w-full sm:w-[48%] md:w-[47%] lg:w-[46%] xl:w-[45%] 2xl:w-[44%] bg-gradient-to-r from-[#00091a] from-30% via-[#00091a]/85 via-60% to-transparent hidden sm:block pointer-events-none z-[1]"></div>
         </div>
 
         {/* Layer 2: Subtle Ambient Atmospheric Aurora Glow */}
@@ -420,55 +441,55 @@ export default function CareersClient({ initialJobs = [] }) {
             </div>
           </div>
 
-          {/* Bottom Horizontal Stats Bar (Exact 100% Copy of Live Metric Highlights) */}
-          <div className="w-full mt-2 sm:mt-auto pt-1 sm:pt-1 md:pt-1 lg:pt-1.5 xl:pt-2 2xl:pt-3 pb-1 sm:pb-0.5 md:pb-1 lg:pb-1.5 xl:pb-2 2xl:pb-3.5 border-t border-white/10 backdrop-blur-sm">
-            <div className="grid grid-cols-4 gap-1 sm:gap-1.5 md:gap-3 lg:gap-5 xl:gap-7 2xl:gap-8 w-full items-center">
+          {/* Bottom Horizontal Stats Bar (Completely Transparent & Unblurred so Earth Behind Remains Crisp) */}
+          <div className="w-full mt-auto pt-1.5 sm:pt-1 md:pt-1.5 lg:pt-2 xl:pt-2.5 2xl:pt-3 pb-1 sm:pb-0.5 md:pb-1 lg:pb-1.5 xl:pb-2 2xl:pb-3 bg-transparent border-t border-white/15">
+            <div className="grid grid-cols-4 gap-1 sm:gap-1.5 md:gap-3 lg:gap-5 xl:gap-7 2xl:gap-8 w-full items-center drop-shadow-[0_2px_8px_rgba(0,0,0,0.95)]">
               {/* Stat 1: REACH 50+ Countries */}
               <div className="flex flex-col items-center justify-center text-center px-0.5 sm:px-1 md:px-1.5">
                 <div className="flex items-center gap-1 text-cyan-300 mb-0.5">
                   <Globe2 size={11} className="hidden sm:inline" />
-                  <span className="text-[8px] sm:text-[6.5px] md:text-[7px] lg:text-[8.5px] xl:text-[10px] 2xl:text-[11px] font-extrabold uppercase tracking-wider text-blue-200">
+                  <span className="text-[8px] sm:text-[6.5px] md:text-[7px] lg:text-[8.5px] xl:text-[10px] 2xl:text-[11px] font-extrabold uppercase tracking-wider text-blue-100">
                     Reach
                   </span>
                 </div>
                 <h3 className="text-[12px] sm:text-[9.5px] md:text-[11px] lg:text-[15px] xl:text-[19px] 2xl:text-2xl font-black text-white leading-tight">50+</h3>
-                <p className="text-[7.5px] sm:text-[6px] md:text-[6.5px] lg:text-[8.5px] xl:text-[10px] 2xl:text-xs text-blue-100/90 font-medium truncate">Countries</p>
+                <p className="text-[7.5px] sm:text-[6px] md:text-[6.5px] lg:text-[8.5px] xl:text-[10px] 2xl:text-xs text-white/95 font-medium truncate">Countries</p>
               </div>
 
               {/* Stat 2: ENTERPRISES 1,500+ Clients */}
               <div className="flex flex-col items-center justify-center text-center px-0.5 sm:px-1 md:px-1.5">
                 <div className="flex items-center gap-1 text-sky-300 mb-0.5">
                   <Building2 size={11} className="hidden sm:inline" />
-                  <span className="text-[8px] sm:text-[6.5px] md:text-[7px] lg:text-[8.5px] xl:text-[10px] 2xl:text-[11px] font-extrabold uppercase tracking-wider text-blue-200">
+                  <span className="text-[8px] sm:text-[6.5px] md:text-[7px] lg:text-[8.5px] xl:text-[10px] 2xl:text-[11px] font-extrabold uppercase tracking-wider text-blue-100">
                     Enterprises
                   </span>
                 </div>
                 <h3 className="text-[12px] sm:text-[9.5px] md:text-[11px] lg:text-[15px] xl:text-[19px] 2xl:text-2xl font-black text-white leading-tight">1,500+</h3>
-                <p className="text-[7.5px] sm:text-[6px] md:text-[6.5px] lg:text-[8.5px] xl:text-[10px] 2xl:text-xs text-blue-100/90 font-medium truncate">Clients</p>
+                <p className="text-[7.5px] sm:text-[6px] md:text-[6.5px] lg:text-[8.5px] xl:text-[10px] 2xl:text-xs text-white/95 font-medium truncate">Clients</p>
               </div>
 
               {/* Stat 3: TRAJECTORY 100% Merit Growth */}
               <div className="flex flex-col items-center justify-center text-center px-0.5 sm:px-1 md:px-1.5">
                 <div className="flex items-center gap-1 text-emerald-400 mb-0.5">
                   <TrendingUp size={11} className="hidden sm:inline" />
-                  <span className="text-[8px] sm:text-[6.5px] md:text-[7px] lg:text-[8.5px] xl:text-[10px] 2xl:text-[11px] font-extrabold uppercase tracking-wider text-blue-200">
+                  <span className="text-[8px] sm:text-[6.5px] md:text-[7px] lg:text-[8.5px] xl:text-[10px] 2xl:text-[11px] font-extrabold uppercase tracking-wider text-blue-100">
                     Trajectory
                   </span>
                 </div>
                 <h3 className="text-[12px] sm:text-[9.5px] md:text-[11px] lg:text-[15px] xl:text-[19px] 2xl:text-2xl font-black text-white leading-tight">100%</h3>
-                <p className="text-[7.5px] sm:text-[6px] md:text-[6.5px] lg:text-[8.5px] xl:text-[10px] 2xl:text-xs text-blue-100/90 font-medium truncate">Merit Growth</p>
+                <p className="text-[7.5px] sm:text-[6px] md:text-[6.5px] lg:text-[8.5px] xl:text-[10px] 2xl:text-xs text-white/95 font-medium truncate">Merit Growth</p>
               </div>
 
               {/* Stat 4: SATISFACTION 4.9 ★ Trust Rating */}
               <div className="flex flex-col items-center justify-center text-center px-0.5 sm:px-1 md:px-1.5">
                 <div className="flex items-center gap-1 text-yellow-400 mb-0.5">
                   <Award size={11} className="hidden sm:inline" />
-                  <span className="text-[8px] sm:text-[6.5px] md:text-[7px] lg:text-[8.5px] xl:text-[10px] 2xl:text-[11px] font-extrabold uppercase tracking-wider text-blue-200">
+                  <span className="text-[8px] sm:text-[6.5px] md:text-[7px] lg:text-[8.5px] xl:text-[10px] 2xl:text-[11px] font-extrabold uppercase tracking-wider text-blue-100">
                     Satisfaction
                   </span>
                 </div>
                 <h3 className="text-[12px] sm:text-[9.5px] md:text-[11px] lg:text-[15px] xl:text-[19px] 2xl:text-2xl font-black text-white leading-tight">4.9 ★</h3>
-                <p className="text-[7.5px] sm:text-[6px] md:text-[6.5px] lg:text-[8.5px] xl:text-[10px] 2xl:text-xs text-blue-100/90 font-medium truncate">Trust Rating</p>
+                <p className="text-[7.5px] sm:text-[6px] md:text-[6.5px] lg:text-[8.5px] xl:text-[10px] 2xl:text-xs text-white/95 font-medium truncate">Trust Rating</p>
               </div>
             </div>
           </div>
@@ -674,6 +695,13 @@ export default function CareersClient({ initialJobs = [] }) {
           </div>
         </div>
       </section>
+
+      {/* ============================================================== */}
+      {/* 3. TEMPORARY SECTION: WINTER INTERNSHIP PROGRAM                */}
+      {/* ============================================================== */}
+      <WinterInternshipSection
+        onApply={(roleTitle) => handleOpenApply(null, roleTitle, true)}
+      />
 
       {/* ============================================================== */}
       {/* 4. CURRENT OPENINGS SECTION (LIVE JOB BOARD)                   */}
@@ -1175,7 +1203,12 @@ export default function CareersClient({ initialJobs = [] }) {
                 Submit Your Details to Apply
               </h3>
               <p className="text-xs text-slate-200 mt-1 truncate">
-                Applying for: <strong className="text-cyan-300">{applyJobTitle}</strong>
+                Applying for:{" "}
+                <strong className="text-cyan-300">
+                  {applyJobTitle === "Other"
+                    ? customRole.trim() || "Other Role"
+                    : applyJobTitle}
+                </strong>
               </p>
             </div>
 
@@ -1230,18 +1263,55 @@ export default function CareersClient({ initialJobs = [] }) {
                     </label>
                     <select
                       value={applyJobTitle}
-                      onChange={(e) => setApplyJobTitle(e.target.value)}
+                      onChange={(e) => {
+                        const val = e.target.value;
+                        setApplyJobTitle(val);
+                        if (val !== "Other") {
+                          setCustomRole("");
+                        }
+                      }}
                       className="w-full px-3.5 py-2.5 bg-slate-50 border border-slate-200 rounded-xl text-xs sm:text-sm font-semibold focus:bg-white focus:outline-none focus:ring-2 focus:ring-[#0075B6]/20 focus:border-[#0075B6]"
                     >
-                      {activeJobs.map((j) => (
-                        <option key={j.id} value={j.title}>
-                          {j.title} ({j.department})
+                      <optgroup label="Full-Time & Specialist Positions">
+                        {activeJobs.map((j) => (
+                          <option key={j.id} value={j.title}>
+                            {j.title} ({j.department})
+                          </option>
+                        ))}
+                      </optgroup>
+                      <optgroup label="Winter Internship Program">
+                        {WINTER_INTERNSHIP_TRACKS.map((track) => (
+                          <option key={track.roleValue} value={track.roleValue}>
+                            {track.roleValue} ({track.tag})
+                          </option>
+                        ))}
+                        <option value="Winter Internship Program (General)">
+                          Winter Internship Program (General / Open Track)
                         </option>
-                      ))}
-                      <option value="General / Spontaneous Application">
-                        Other / Spontaneous Application (All Profiles)
-                      </option>
+                      </optgroup>
+                      <optgroup label="General & Custom">
+                        <option value="General / Spontaneous Application">
+                          General / Spontaneous Application (All Profiles)
+                        </option>
+                        <option value="Other">Other (Write Custom Role)</option>
+                      </optgroup>
                     </select>
+
+                    {applyJobTitle === "Other" && (
+                      <div className="mt-2.5">
+                        <label className="block text-xs font-bold text-slate-600 uppercase tracking-wider mb-1.5">
+                          Specify Other Role <span className="text-red-500">*</span>
+                        </label>
+                        <input
+                          type="text"
+                          required
+                          placeholder="Write the role or internship you are applying for..."
+                          value={customRole}
+                          onChange={(e) => setCustomRole(e.target.value)}
+                          className="w-full px-3.5 py-2.5 bg-slate-50 border border-slate-200 rounded-xl text-xs sm:text-sm font-medium focus:bg-white focus:outline-none focus:ring-2 focus:ring-[#0075B6]/20 focus:border-[#0075B6]"
+                        />
+                      </div>
+                    )}
                   </div>
 
                   {/* Full Name & Email */}
@@ -1431,6 +1501,7 @@ export default function CareersClient({ initialJobs = [] }) {
                           type="button"
                           onClick={() => {
                             setResumeFile(null);
+        setCustomRole("");
                             if (fileInputRef.current) fileInputRef.current.value = "";
                           }}
                           className="cursor-pointer text-slate-400 hover:text-red-500 text-xs font-bold p-1"
