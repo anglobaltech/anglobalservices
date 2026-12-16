@@ -4,7 +4,7 @@ export const revalidate = 86400
 
 export const metadata = {
   title:
-    "ISI Certification for PVC Insulated Cables IS 694 | AN Global Services",
+    "ISI Certification for PVC Insulated Cables IS 694",
 
   description:
     "Get BIS ISI Certification for PVC Insulated Cables as per IS 694:2010. Complete assistance for BIS documentation, product testing, factory inspection, and ISI license approval for electrical cables in India.",
@@ -51,6 +51,11 @@ export const metadata = {
   alternates: {
     canonical:
       "https://www.anglobalservices.com/isi-products/isi-certificate-pvc-insulated-cables-694",
+  },
+  twitter: {
+    card: "summary_large_image",
+    title: "ISI Certification for PVC Insulated Cables IS 694",
+    description: "Get BIS ISI Certification for PVC Insulated Cables as per IS 694:2010. Complete assistance for BIS documentation, product testing, factory inspection, and ISI license approval for electrical cables in India.",
   },
 };
 export default function PVCInsulatedCables() {

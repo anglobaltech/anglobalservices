@@ -1,11 +1,10 @@
 import Image from "next/image";
 import Link from "next/link";
-import Script from "next/script";
 import { ArrowRight, CheckCircle2, ShieldCheck, Sparkles } from "lucide-react";
 import AutoclaveBreadcrumbs from "@/components/AutoclaveBreadcrumbs";
 
 export const metadata = {
-  title: "Horizontal Autoclave Cylindrical | AN Global Services",
+  title: "Horizontal Autoclave Cylindrical",
   description:
     "High-capacity horizontal autoclave sterilizer for medical, laboratory, and industrial use. Features robust stainless steel build, front-loading radial door, and advanced safety controls.",
   keywords: [
@@ -25,14 +24,26 @@ export const metadata = {
     index: true,
     follow: true,
   },
+  openGraph: {
+    title: "Horizontal Autoclave Cylindrical | AN Global Services",
+    description: "High-capacity horizontal autoclave sterilizer for medical, laboratory, and industrial use. Features robust stainless steel build, front-loading radial door, and advanced safety controls.",
+    url: "https://www.anglobalservices.com/horizontal-autoclave-cylindrical",
+    siteName: "AN Global Services",
+    locale: "en_IN",
+    type: "website",
+  },
+  twitter: {
+    card: "summary_large_image",
+    title: "Horizontal Autoclave Cylindrical",
+    description: "High-capacity horizontal autoclave sterilizer for medical, laboratory, and industrial use. Features robust stainless steel build, front-loading radial door, and advanced safety controls.",
+  },
 };
 
 export default function HorizontalAutoclavePage() {
   return (
     <main className="w-full bg-gray-50 min-h-screen">
       {/* Schema Markup */}
-      <Script id="horizontal-autoclave-schema" type="application/ld+json" strategy="afterInteractive">
-        {`
+      <script id="horizontal-autoclave-schema" type="application/ld+json" dangerouslySetInnerHTML={{ __html: `
         {
           "@context": "https://schema.org",
           "@graph": [
@@ -77,8 +88,7 @@ export default function HorizontalAutoclavePage() {
             }
           ]
         }
-        `}
-      </Script>
+        ` }} />
 
       {/* Hero Banner Section */}
       <section className="relative w-full bg-gradient-to-r from-[#001c3d] via-[#002f63] to-[#004e8c] text-white py-14 md:py-20 overflow-hidden shadow-md">

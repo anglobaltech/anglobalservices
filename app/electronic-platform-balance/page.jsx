@@ -1,11 +1,10 @@
 import Image from "next/image";
 import Link from "next/link";
-import Script from "next/script";
 import { CheckCircle2, ShieldCheck, ArrowRight, Sparkles } from "lucide-react";
 import BalanceBreadcrumbs from "@/components/BalanceBreadcrumbs";
 
 export const metadata = {
-  title: "Heavy-Duty Electronic Platform Balance | AN Global Services",
+  title: "Heavy-Duty Electronic Platform Balance",
   description:
     "Industrial-grade Electronic Platform Balance designed for heavy-duty weighing in warehouses and labs. Features stainless steel pan, high precision load cell, and LED indicator. Setup by AN Global Services.",
   keywords: [
@@ -25,14 +24,26 @@ export const metadata = {
     index: true,
     follow: true,
   },
+  openGraph: {
+    title: "Heavy-Duty Electronic Platform Balance | AN Global Services",
+    description: "Industrial-grade Electronic Platform Balance designed for heavy-duty weighing in warehouses and labs. Features stainless steel pan, high precision load cell, and LED indicator. Setup by AN Global Services.",
+    url: "https://www.anglobalservices.com/electronic-platform-balance",
+    siteName: "AN Global Services",
+    locale: "en_IN",
+    type: "website",
+  },
+  twitter: {
+    card: "summary_large_image",
+    title: "Heavy-Duty Electronic Platform Balance",
+    description: "Industrial-grade Electronic Platform Balance designed for heavy-duty weighing in warehouses and labs. Features stainless steel pan, high precision load cell, and LED indicator. Setup by AN Global Services.",
+  },
 };
 
 export default function ElectronicPlatformBalancePage() {
   return (
     <main className="w-full bg-gray-50 min-h-screen">
       {/* Schema Markup */}
-      <Script id="platform-balance-schema" type="application/ld+json" strategy="afterInteractive">
-        {`
+      <script id="platform-balance-schema" type="application/ld+json" dangerouslySetInnerHTML={{ __html: `
         {
           "@context": "https://schema.org",
           "@graph": [
@@ -84,8 +95,7 @@ export default function ElectronicPlatformBalancePage() {
             }
           ]
         }
-        `}
-      </Script>
+        ` }} />
 
       {/* Hero Banner Section */}
       <section className="relative w-full bg-gradient-to-r from-[#001c3d] via-[#002f63] to-[#004e8c] text-white py-14 md:py-20 overflow-hidden shadow-md">

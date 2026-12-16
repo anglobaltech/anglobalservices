@@ -1,11 +1,10 @@
 import Image from "next/image";
 import Link from "next/link";
-import Script from "next/script";
 import { CheckCircle2, ShieldCheck, ArrowRight, Sparkles } from "lucide-react";
 import WaterTestingBreadcrumbs from "@/components/WaterTestingBreadcrumbs";
 
 export const metadata = {
-  title: "pH Meter MP Based Table Model Manufacturer & Supplier | Microprocessor pH Meter | AN Global Services",
+  title: "pH Meter MP Based Table Model Manufacturer & Supplier | Microprocessor pH Meter",
   description:
     "Leading manufacturer, supplier & exporter of high-accuracy pH Meter MP Based Table Model (Microprocessor Based Benchtop pH Meter) in India. Features -2.000 to +18.000 pH and ±1999.9 mV measurement spans, selectable 0.001 / 0.01 pH resolution, ±0.002 pH accuracy, 1 to 5-point auto-buffer calibration (USA, NIST, DIN), Automatic Temperature Compensation (ATC -10°C–110°C), 500-record GLP data storage, USB/RS-232 communication, and articulated electrode stand. Complete with glass combination electrode and calibration buffers. Certified by AN Global Services.",
   keywords: [
@@ -70,6 +69,11 @@ export const metadata = {
     ],
     locale: "en_US",
     type: "website",
+  },
+  twitter: {
+    card: "summary_large_image",
+    title: "pH Meter MP Based Table Model Manufacturer & Supplier | Microprocessor pH Meter",
+    description: "Leading manufacturer, supplier & exporter of high-accuracy pH Meter MP Based Table Model (Microprocessor Based Benchtop pH Meter) in India. Features -2.000 to +18.000 pH and \u00b11999.9 mV measurement spans, selectable 0.001 / 0.01 pH resolution, \u00b10.002 pH accuracy, 1 to 5-point auto-buffer calibration (USA, NIST, DIN), Automatic Temperature Compensation (ATC -10\u00b0C\u2013110\u00b0C), 500-record GLP data storage, USB/RS-232 communication, and articulated electrode stand. Complete with glass combination electrode and calibration buffers. Certified by AN Global Services.",
   },
 };
 
@@ -219,10 +223,9 @@ export default function PhMeterMpBasedTableModelPage() {
   return (
     <main className="w-full bg-gray-50 min-h-screen">
       {/* Schema Markup for Top-Notch SEO Ranking */}
-      <Script
+      <script
         id="ph-meter-mp-based-table-model-schema"
         type="application/ld+json"
-        strategy="afterInteractive"
         dangerouslySetInnerHTML={{ __html: JSON.stringify(schemaData) }}
       />
 

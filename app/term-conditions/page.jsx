@@ -1,12 +1,24 @@
 export const revalidate = 86400
 
 export const metadata = {
-  title: "Terms & Conditions | AN Global Services",
+  title: "Terms & Conditions",
   description:
     "Read the Terms and Conditions governing the use of AN Global Services website and consultancy services, including compliance, certification, payments, liability, and legal policies.",
-
   alternates: {
     canonical: "https://www.anglobalservices.com/term-conditions",
+  },
+  openGraph: {
+    title: "Terms & Conditions | AN Global Services",
+    description: "Read the Terms and Conditions governing the use of AN Global Services website and consultancy services, including compliance, certification, payments, liability, and legal policies.",
+    url: "https://www.anglobalservices.com/term-conditions",
+    siteName: "AN Global Services",
+    locale: "en_IN",
+    type: "website",
+  },
+  twitter: {
+    card: "summary_large_image",
+    title: "Terms & Conditions",
+    description: "Read the Terms and Conditions governing the use of AN Global Services website and consultancy services, including compliance, certification, payments, liability, and legal policies.",
   },
 };
 

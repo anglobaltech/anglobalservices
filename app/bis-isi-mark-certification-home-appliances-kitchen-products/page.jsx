@@ -5,7 +5,7 @@ export const revalidate = 86400;
 
 export const metadata = {
   title:
-    "BIS ISI Certification for Home Appliances & Kitchen Products in India | AN Global Services",
+    "BIS ISI Certification for Home Appliances & Kitchen Products in India",
 
   description:
     "Get BIS ISI Certification for home appliances and kitchen products in India. Expert support for BIS testing, factory inspection, ISI license approval, and compliance with BIS Quality Control Orders.",
@@ -36,6 +36,11 @@ export const metadata = {
   alternates: {
     canonical:
       "https://www.anglobalservices.com/bis-isi-mark-certification-home-appliances-kitchen-products",
+  },
+  twitter: {
+    card: "summary_large_image",
+    title: "BIS ISI Certification for Home Appliances & Kitchen Products in India",
+    description: "Get BIS ISI Certification for home appliances and kitchen products in India. Expert support for BIS testing, factory inspection, ISI license approval, and compliance with BIS Quality Control Orders.",
   },
 };
 

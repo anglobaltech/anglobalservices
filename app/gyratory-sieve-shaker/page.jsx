@@ -1,11 +1,10 @@
 import Image from "next/image";
 import Link from "next/link";
-import Script from "next/script";
 import { CheckCircle2, ShieldCheck, ArrowRight, Sparkles, Activity, Gauge, Settings, Zap } from "lucide-react";
 import ShakerBreadcrumbs from "@/components/ShakerBreadcrumbs";
 
 export const metadata = {
-  title: "Gyratory Sieve Shaker Manufacturer & Supplier | Laboratory Motorized Gyratory Sieve Shaker Machine | AN Global Services",
+  title: "Gyratory Sieve Shaker Manufacturer & Supplier | Laboratory Motorized Gyratory Sieve Shaker Machine",
   description: "Leading manufacturer & supplier of heavy-duty Gyratory Sieve Shakers in India. Planetary orbital gyratory motion (280–320 RPM) with vertical tapping oscillation. For 200mm (8-inch) & 300mm (12-inch) sieves. Complies with ASTM C136, IS 2720, AASHTO T27.",
   keywords: [
     "Gyratory Sieve Shaker",
@@ -46,14 +45,18 @@ export const metadata = {
     locale: "en_US",
     type: "website",
   },
+  twitter: {
+    card: "summary_large_image",
+    title: "Gyratory Sieve Shaker Manufacturer & Supplier | Laboratory Motorized Gyratory Sieve Shaker Machine",
+    description: "Leading manufacturer & supplier of heavy-duty Gyratory Sieve Shakers in India. Planetary orbital gyratory motion (280\u2013320 RPM) with vertical tapping oscillation. For 200mm (8-inch) & 300mm (12-inch) sieves. Complies with ASTM C136, IS 2720, AASHTO T27.",
+  },
 };
 
 export default function GyratorySieveShakerPage() {
   return (
     <main className="w-full bg-gray-50 min-h-screen">
       {/* Schema Markup for Top-Notch SEO Ranking */}
-      <Script id="gyratory-sieve-shaker-schema" type="application/ld+json" strategy="afterInteractive">
-        {`
+      <script id="gyratory-sieve-shaker-schema" type="application/ld+json" dangerouslySetInnerHTML={{ __html: `
         {
           "@context": "https://schema.org",
           "@graph": [
@@ -177,8 +180,7 @@ export default function GyratorySieveShakerPage() {
             }
           ]
         }
-        `}
-      </Script>
+        ` }} />
 
       {/* Hero Banner Section with Expanded Width */}
       <section className="relative w-full bg-gradient-to-r from-[#001c3d] via-[#002f63] to-[#004e8c] text-white py-14 md:py-20 overflow-hidden shadow-md">

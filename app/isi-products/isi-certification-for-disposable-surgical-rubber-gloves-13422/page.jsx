@@ -5,7 +5,7 @@ export const revalidate = 86400;
 
 export const metadata = {
   title:
-    "ISI Certification for Disposable Surgical Rubber Gloves | AN Global Services",
+    "ISI Certification for Disposable Surgical Rubber Gloves",
 
   description:
     "Get ISI Certification for Disposable Surgical Rubber Gloves. Expert BIS support for documentation, product testing, factory inspection, and ISI license approval for Indian and foreign manufacturers.",
@@ -51,6 +51,11 @@ export const metadata = {
   alternates: {
     canonical:
       "https://www.anglobalservices.com/isi-products/isi-certification-for-disposable-surgical-rubber-gloves-13422",
+  },
+  twitter: {
+    card: "summary_large_image",
+    title: "ISI Certification for Disposable Surgical Rubber Gloves",
+    description: "Get ISI Certification for Disposable Surgical Rubber Gloves. Expert BIS support for documentation, product testing, factory inspection, and ISI license approval for Indian and foreign manufacturers.",
   },
 };
 

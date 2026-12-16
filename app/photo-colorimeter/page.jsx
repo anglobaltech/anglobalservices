@@ -1,11 +1,10 @@
 import Image from "next/image";
 import Link from "next/link";
-import Script from "next/script";
 import { CheckCircle2, ShieldCheck, ArrowRight, Sparkles } from "lucide-react";
 import WaterTestingBreadcrumbs from "@/components/WaterTestingBreadcrumbs";
 
 export const metadata = {
-  title: "Photo Colorimeter Manufacturer & Supplier | Digital Photoelectric Colorimeter | AN Global Services",
+  title: "Photo Colorimeter Manufacturer & Supplier | Digital Photoelectric Colorimeter",
   description:
     "Leading manufacturer, supplier & exporter of high-accuracy Digital Photo Colorimeters (Photoelectric Colorimeters) in India. Features 8 high-standard optical glass filters spanning 400 to 700 nm, 0.00 to 1.99 Abs (Optical Density), 0% to 100% Transmission (%T), 0 to 1999 direct concentration readout, high-sensitivity silicon photodiode detector, and smooth zero-adjustment knob. Complete with matched optical test tubes, cuvette holder, and dust cover. Certified by AN Global Services.",
   keywords: [
@@ -64,6 +63,11 @@ export const metadata = {
     ],
     locale: "en_US",
     type: "website",
+  },
+  twitter: {
+    card: "summary_large_image",
+    title: "Photo Colorimeter Manufacturer & Supplier | Digital Photoelectric Colorimeter",
+    description: "Leading manufacturer, supplier & exporter of high-accuracy Digital Photo Colorimeters (Photoelectric Colorimeters) in India. Features 8 high-standard optical glass filters spanning 400 to 700 nm, 0.00 to 1.99 Abs (Optical Density), 0% to 100% Transmission (%T), 0 to 1999 direct concentration readout, high-sensitivity silicon photodiode detector, and smooth zero-adjustment knob. Complete with matched optical test tubes, cuvette holder, and dust cover. Certified by AN Global Services.",
   },
 };
 
@@ -212,10 +216,9 @@ export default function PhotoColorimeterPage() {
   return (
     <main className="w-full bg-gray-50 min-h-screen">
       {/* Schema Markup for Top-Notch SEO Ranking */}
-      <Script
+      <script
         id="photo-colorimeter-schema"
         type="application/ld+json"
-        strategy="afterInteractive"
         dangerouslySetInnerHTML={{ __html: JSON.stringify(schemaData) }}
       />
 

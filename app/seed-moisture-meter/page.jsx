@@ -1,11 +1,10 @@
 import Image from "next/image";
 import Link from "next/link";
-import Script from "next/script";
 import { CheckCircle2, ShieldCheck, ArrowRight, Sparkles } from "lucide-react";
 import MoistureMeterBreadcrumbs from "@/components/MoistureMeterBreadcrumbs";
 
 export const metadata = {
-  title: "Seed Moisture Meter Manufacturer & Supplier | Digital Seed Moisture Tester | AN Global Services",
+  title: "Seed Moisture Meter Manufacturer & Supplier | Digital Seed Moisture Tester",
   description:
     "Leading manufacturer, supplier & exporter of high-precision Digital Seed Moisture Meters in India. Features non-destructive capacitance testing, funnel volumetric drop mechanism, automatic temperature compensation (ATC), 3.0%–35.0% wide moisture range, ±0.5% accuracy, 0.01% resolution, and heavy-duty aluminum carrying kit. Standard for certified seeds, vegetable seeds, oilseeds & pulses. Conforms to ISTA & NSC standards. Certified by AN Global Services.",
   keywords: [
@@ -60,14 +59,18 @@ export const metadata = {
     locale: "en_US",
     type: "website",
   },
+  twitter: {
+    card: "summary_large_image",
+    title: "Seed Moisture Meter Manufacturer & Supplier | Digital Seed Moisture Tester",
+    description: "Leading manufacturer, supplier & exporter of high-precision Digital Seed Moisture Meters in India. Features non-destructive capacitance testing, funnel volumetric drop mechanism, automatic temperature compensation (ATC), 3.0%\u201335.0% wide moisture range, \u00b10.5% accuracy, 0.01% resolution, and heavy-duty aluminum carrying kit. Standard for certified seeds, vegetable seeds, oilseeds & pulses. Conforms to ISTA & NSC standards. Certified by AN Global Services.",
+  },
 };
 
 export default function SeedMoistureMeterPage() {
   return (
     <main className="w-full bg-gray-50 min-h-screen">
       {/* Schema Markup for Top-Notch SEO Ranking */}
-      <Script id="seed-moisture-meter-schema" type="application/ld+json" strategy="afterInteractive">
-        {`
+      <script id="seed-moisture-meter-schema" type="application/ld+json" dangerouslySetInnerHTML={{ __html: `
         {
           "@context": "https://schema.org",
           "@graph": [
@@ -201,8 +204,7 @@ export default function SeedMoistureMeterPage() {
             }
           ]
         }
-        `}
-      </Script>
+        ` }} />
 
       {/* Hero Banner Section */}
       <section className="relative w-full bg-gradient-to-r from-[#001c3d] via-[#002f63] to-[#004e8c] text-white py-14 md:py-20 overflow-hidden shadow-md">

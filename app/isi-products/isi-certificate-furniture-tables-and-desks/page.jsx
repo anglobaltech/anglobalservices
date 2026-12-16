@@ -3,7 +3,7 @@ import Link from "next/link";
 export const revalidate = 86400
 export const metadata = {
   title:
-    "ISI Certificate for Wooden Tables & Desks IS 17633:2022 | AN Global Services",
+    "ISI Certificate for Wooden Tables & Desks IS 17633:2022",
 
   description:
     "Get ISI Certification for Wooden Tables and Desks as per IS 17633:2022. Expert BIS consultancy support for documentation, product testing, factory inspection, and ISI license approval under Scheme-I.",
@@ -48,6 +48,11 @@ export const metadata = {
   alternates: {
     canonical:
       "https://www.anglobalservices.com/isi-products/isi-certificate-furniture-tables-and-desks",
+  },
+  twitter: {
+    card: "summary_large_image",
+    title: "ISI Certificate for Wooden Tables & Desks IS 17633:2022",
+    description: "Get ISI Certification for Wooden Tables and Desks as per IS 17633:2022. Expert BIS consultancy support for documentation, product testing, factory inspection, and ISI license approval under Scheme-I.",
   },
 };
 export default function WoodenTablesDesks() {

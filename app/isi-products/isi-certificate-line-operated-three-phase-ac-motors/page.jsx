@@ -5,7 +5,7 @@ export const revalidate = 86400;
 
 export const metadata = {
   title:
-    "BIS ISI Certification for Line Operated Three Phase AC Motors (IS 12615:2018) | AN Global Services",
+    "BIS ISI Certification for Line Operated Three Phase AC Motors (IS 12615:2018)",
 
   description:
     "Get BIS ISI Certification for Line Operated Three Phase AC Motors as per IS 12615:2018. Complete assistance for BIS documentation, product testing, factory inspection, and ISI license approval for energy efficient squirrel cage induction motor manufacturers in India.",
@@ -56,6 +56,11 @@ export const metadata = {
   alternates: {
     canonical:
       "https://www.anglobalservices.com/isi-products/isi-certificate-line-operated-three-phase-ac-motors",
+  },
+  twitter: {
+    card: "summary_large_image",
+    title: "BIS ISI Certification for Line Operated Three Phase AC Motors (IS 12615:2018)",
+    description: "Get BIS ISI Certification for Line Operated Three Phase AC Motors as per IS 12615:2018. Complete assistance for BIS documentation, product testing, factory inspection, and ISI license approval for energy efficient squirrel cage induction motor manufacturers in India.",
   },
 };
 export default function LineOperatedThreePhaseACMotors() {

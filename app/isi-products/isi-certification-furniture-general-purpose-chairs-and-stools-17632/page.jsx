@@ -5,7 +5,7 @@ export const revalidate = 86400
 
 export const metadata = {
   title:
-    "ISI Certification for General Purpose Chairs & Stools IS 17632:2022 | AN Global Services",
+    "ISI Certification for General Purpose Chairs & Stools IS 17632:2022",
 
   description:
     "Get ISI Certification for General Purpose Chairs and Stools as per IS 17632:2022. Expert BIS consultancy support for documentation, product testing, factory inspection, and ISI license approval under Scheme-I.",
@@ -51,6 +51,11 @@ export const metadata = {
   alternates: {
     canonical:
       "https://www.anglobalservices.com/isi-products/isi-certification-furniture-general-purpose-chairs-and-stools-17632",
+  },
+  twitter: {
+    card: "summary_large_image",
+    title: "ISI Certification for General Purpose Chairs & Stools IS 17632:2022",
+    description: "Get ISI Certification for General Purpose Chairs and Stools as per IS 17632:2022. Expert BIS consultancy support for documentation, product testing, factory inspection, and ISI license approval under Scheme-I.",
   },
 };
 export default function GeneralChairStool() {

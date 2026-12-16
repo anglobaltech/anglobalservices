@@ -30,6 +30,19 @@ export const metadata = {
     index: true,
     follow: true,
   },
+  openGraph: {
+    title: "BIS FMCS Certification in India for Foreign Manufacturers | FMCS Registration, Cost & Process | AN Global Services",
+    description: "Get BIS FMCS Certification in India for foreign manufacturers. Complete support for FMCS registration, process, documentation, cost, AIR services, and BIS approval. Fast FMCS consultancy in India.",
+    url: "https://www.anglobalservices.com/foreign-manufacturers-certification-scheme-fmcs",
+    siteName: "AN Global Services",
+    locale: "en_IN",
+    type: "website",
+  },
+  twitter: {
+    card: "summary_large_image",
+    title: "BIS FMCS Certification in India for Foreign Manufacturers | FMCS Registration, Cost & Process",
+    description: "Get BIS FMCS Certification in India for foreign manufacturers. Complete support for FMCS registration, process, documentation, cost, AIR services, and BIS approval. Fast FMCS consultancy in India.",
+  },
 };
 
 const faqSchema = {

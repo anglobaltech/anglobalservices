@@ -1,11 +1,10 @@
 import Image from "next/image";
 import Link from "next/link";
-import Script from "next/script";
 import { CheckCircle2, ShieldCheck, ArrowRight, Sparkles, Activity, Gauge, Settings, Zap } from "lucide-react";
 import ShakerBreadcrumbs from "@/components/ShakerBreadcrumbs";
 
 export const metadata = {
-  title: "Wrist Action Shaking Machine Manufacturer & Supplier | Laboratory Flask & Funnel Shaker | AN Global Services",
+  title: "Wrist Action Shaking Machine Manufacturer & Supplier | Laboratory Flask & Funnel Shaker",
   description: "Leading manufacturer of Wrist Action Shaking Machines in India. Simulates natural human wrist-swirling action (380–400 oscillations/min) with dual side arms holding up to 8 separatory funnels and Erlenmeyer flasks (100ml–1000ml).",
   keywords: [
     "Wrist Action Shaking Machine",
@@ -40,14 +39,18 @@ export const metadata = {
     locale: "en_US",
     type: "website",
   },
+  twitter: {
+    card: "summary_large_image",
+    title: "Wrist Action Shaking Machine Manufacturer & Supplier | Laboratory Flask & Funnel Shaker",
+    description: "Leading manufacturer of Wrist Action Shaking Machines in India. Simulates natural human wrist-swirling action (380\u2013400 oscillations/min) with dual side arms holding up to 8 separatory funnels and Erlenmeyer flasks (100ml\u20131000ml).",
+  },
 };
 
 export default function WristActionShakingMachinePage() {
   return (
     <main className="w-full bg-gray-50 min-h-screen">
       {/* Schema Markup for Top-Notch SEO Ranking */}
-      <Script id="wrist-action-shaking-machine-schema" type="application/ld+json" strategy="afterInteractive">
-        {`
+      <script id="wrist-action-shaking-machine-schema" type="application/ld+json" dangerouslySetInnerHTML={{ __html: `
         {
           "@context": "https://schema.org",
           "@graph": [
@@ -171,8 +174,7 @@ export default function WristActionShakingMachinePage() {
             }
           ]
         }
-        `}
-      </Script>
+        ` }} />
 
       {/* Hero Banner Section with Expanded Width */}
       <section className="relative w-full bg-gradient-to-r from-[#001c3d] via-[#002f63] to-[#004e8c] text-white py-14 md:py-20 overflow-hidden shadow-md">

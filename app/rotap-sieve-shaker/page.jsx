@@ -1,11 +1,10 @@
 import Image from "next/image";
 import Link from "next/link";
-import Script from "next/script";
 import { CheckCircle2, ShieldCheck, ArrowRight, Sparkles, RefreshCw, Gauge, Settings, Zap } from "lucide-react";
 import ShakerBreadcrumbs from "@/components/ShakerBreadcrumbs";
 
 export const metadata = {
-  title: "Rotap Sieve Shaker Manufacturer & Supplier | Laboratory Ro-Tap Sieve Shaker Machine | AN Global Services",
+  title: "Rotap Sieve Shaker Manufacturer & Supplier | Laboratory Ro-Tap Sieve Shaker Machine",
   description:
     "Leading manufacturer & supplier of heavy-duty Rotap Sieve Shakers (Ro-Tap Shaker Machines) in India. Features 278–300 RPM circular motion, 150 taps/min mechanical hammer action, digital 0–99 min timer, and capacity for 6–7 full-height or 12–14 half-height 8\" (200mm) test sieves. Compliant with ASTM E11 & ISO 3310. Complete lab setup & calibration by AN Global Services.",
   keywords: [
@@ -63,14 +62,18 @@ export const metadata = {
     locale: "en_US",
     type: "website",
   },
+  twitter: {
+    card: "summary_large_image",
+    title: "Rotap Sieve Shaker Manufacturer & Supplier | Laboratory Ro-Tap Sieve Shaker Machine",
+    description: "Leading manufacturer & supplier of heavy-duty Rotap Sieve Shakers (Ro-Tap Shaker Machines) in India. Features 278\u2013300 RPM circular motion, 150 taps/min mechanical hammer action, digital 0\u201399 min timer, and capacity for 6\u20137 full-height or 12\u201314 half-height 8\" (200mm) test sieves. Compliant with ASTM E11 & ISO 3310. Complete lab setup & calibration by AN Global Services.",
+  },
 };
 
 export default function RotapSieveShakerPage() {
   return (
     <main className="w-full bg-gray-50 min-h-screen">
       {/* Schema Markup for Top-Notch SEO Ranking */}
-      <Script id="rotap-sieve-shaker-schema" type="application/ld+json" strategy="afterInteractive">
-        {`
+      <script id="rotap-sieve-shaker-schema" type="application/ld+json" dangerouslySetInnerHTML={{ __html: `
         {
           "@context": "https://schema.org",
           "@graph": [
@@ -211,8 +214,7 @@ export default function RotapSieveShakerPage() {
             }
           ]
         }
-        `}
-      </Script>
+        ` }} />
 
       {/* Hero Banner Section */}
       <section className="relative w-full bg-gradient-to-r from-[#001c3d] via-[#002f63] to-[#004e8c] text-white py-14 md:py-20 overflow-hidden shadow-md">

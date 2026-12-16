@@ -1,11 +1,10 @@
 import Image from "next/image";
 import Link from "next/link";
-import Script from "next/script";
 import { CheckCircle2, ShieldCheck, ArrowRight, Sparkles } from "lucide-react";
 import CentrifugeBreadcrumbs from "@/components/CentrifugeBreadcrumbs";
 
 export const metadata = {
-  title: "Bench Top Low Speed Centrifuge | Clinical Lab Centrifuge - AN Global Services",
+  title: "Bench Top Low Speed Centrifuge | Clinical Lab Centrifuge",
   description:
     "Buy a reliable bench top low speed centrifuge. Perfect for PRP, blood separation, and routine clinical processing. Commonly sought as Low Speed Centrifuge or Clinical Centrifuge. Request a quote.",
   keywords: [
@@ -35,6 +34,11 @@ export const metadata = {
   robots: {
     index: true,
     follow: true,
+  },
+  twitter: {
+    card: "summary_large_image",
+    title: "Bench Top Low Speed Centrifuge | Clinical Lab Centrifuge",
+    description: "Buy a reliable bench top low speed centrifuge. Perfect for PRP, blood separation, and routine clinical processing. Commonly sought as Low Speed Centrifuge or Clinical Centrifuge. Request a quote.",
   },
 };
 
@@ -142,10 +146,9 @@ export default function BenchTopLowSpeedCentrifugePage() {
   return (
     <main className="w-full bg-gray-50 min-h-screen">
       {/* Schema Markup */}
-      <Script
+      <script
         id="low-speed-centrifuge-schema"
         type="application/ld+json"
-        strategy="afterInteractive"
         dangerouslySetInnerHTML={{ __html: JSON.stringify(schemaData) }}
       />
 

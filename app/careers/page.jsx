@@ -6,7 +6,7 @@ import CareersClient from "./CareersClient";
 export const revalidate = 3600;
 
 export const metadata = {
-  title: "Careers & Job Openings in Delhi NCR | Regulatory & BIS Compliance Jobs | AN Global Services",
+  title: "Careers & Job Openings in Delhi NCR | Regulatory & BIS Compliance Jobs",
   description:
     "Explore high-growth career opportunities at AN Global Services. Join India's premier regulatory compliance, BIS certification, FMCS, and turnkey laboratory machinery consulting firm in Delhi NCR. Apply online today!",
   keywords:

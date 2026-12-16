@@ -5,7 +5,7 @@ export const revalidate = 86400;
 
 export const metadata = {
   title:
-    "BIS ISI Certification for Wall Putty (IS 17545:2021) | AN Global Services",
+    "BIS ISI Certification for Wall Putty (IS 17545:2021)",
 
   description:
     "Get BIS ISI Certification for Wall Putty as per IS 17545:2021. Complete assistance for BIS documentation, product testing, factory inspection, and ISI license approval for wall putty manufacturers in India.",
@@ -59,6 +59,11 @@ export const metadata = {
   },
 
   metadataBase: new URL("https://www.anglobalservices.com"),
+  twitter: {
+    card: "summary_large_image",
+    title: "BIS ISI Certification for Wall Putty (IS 17545:2021)",
+    description: "Get BIS ISI Certification for Wall Putty as per IS 17545:2021. Complete assistance for BIS documentation, product testing, factory inspection, and ISI license approval for wall putty manufacturers in India.",
+  },
 };
 export default function WallPutty() {
   return (

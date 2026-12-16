@@ -8,12 +8,24 @@ import BlogList from "./BlogList";
 export const revalidate = 300;
 
 export const metadata = {
-  title: "Blogs | AN Global Services",
+  title: "Blogs",
   description:
     "Expert Insights, Compliance Updates, and Industry Guidance on BIS Certification, ISI Mark, and more in India.",
-
   alternates: {
     canonical: "https://www.anglobalservices.com/blogs",
+  },
+  openGraph: {
+    title: "Blogs | AN Global Services",
+    description: "Expert Insights, Compliance Updates, and Industry Guidance on BIS Certification, ISI Mark, and more in India.",
+    url: "https://www.anglobalservices.com/blogs",
+    siteName: "AN Global Services",
+    locale: "en_IN",
+    type: "website",
+  },
+  twitter: {
+    card: "summary_large_image",
+    title: "Blogs",
+    description: "Expert Insights, Compliance Updates, and Industry Guidance on BIS Certification, ISI Mark, and more in India.",
   },
 };
 

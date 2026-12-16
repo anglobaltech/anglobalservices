@@ -1,11 +1,10 @@
 import Image from "next/image";
 import Link from "next/link";
-import Script from "next/script";
 import { CheckCircle2, ShieldCheck, ArrowRight, Sparkles } from "lucide-react";
 import CentrifugeBreadcrumbs from "@/components/CentrifugeBreadcrumbs";
 
 export const metadata = {
-  title: "Bench Top High Speed Centrifuge | High Speed Lab Centrifuge - AN Global Services",
+  title: "Bench Top High Speed Centrifuge | High Speed Lab Centrifuge",
   description:
     "High-performance bench top high speed centrifuge (microcentrifuge) for clinical research, molecular biology, and DNA/RNA separation. Commonly sought as High Speed Centrifuge or Lab Centrifuge. Request a quote.",
   keywords: [
@@ -37,6 +36,11 @@ export const metadata = {
   robots: {
     index: true,
     follow: true,
+  },
+  twitter: {
+    card: "summary_large_image",
+    title: "Bench Top High Speed Centrifuge | High Speed Lab Centrifuge",
+    description: "High-performance bench top high speed centrifuge (microcentrifuge) for clinical research, molecular biology, and DNA/RNA separation. Commonly sought as High Speed Centrifuge or Lab Centrifuge. Request a quote.",
   },
 };
 
@@ -145,10 +149,9 @@ export default function BenchTopHighSpeedCentrifugePage() {
   return (
     <main className="w-full bg-gray-50 min-h-screen">
       {/* Schema Markup */}
-      <Script
+      <script
         id="bench-top-high-speed-centrifuge-schema"
         type="application/ld+json"
-        strategy="afterInteractive"
         dangerouslySetInnerHTML={{ __html: JSON.stringify(schemaData) }}
       />
 

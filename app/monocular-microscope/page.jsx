@@ -1,11 +1,10 @@
 import Image from "next/image";
 import Link from "next/link";
-import Script from "next/script";
 import { CheckCircle2, ShieldCheck, ArrowRight, Sparkles, Activity, Gauge, Settings, Zap } from "lucide-react";
 import MicroscopeBreadcrumbs from "@/components/MicroscopeBreadcrumbs";
 
 export const metadata = {
-  title: "Monocular Microscope Manufacturer & Supplier | Student & Educational Lab Microscope | AN Global Services",
+  title: "Monocular Microscope Manufacturer & Supplier | Student & Educational Lab Microscope",
   description: "Manufacturer & supplier of durable Monocular Student Microscopes in India. 45° inclined 360° rotating head, 40x–1000x magnification, quadruple nosepiece, safety stage rack stop, and cordless rechargeable LED illumination.",
   keywords: [
     "Monocular Microscope",
@@ -39,14 +38,18 @@ export const metadata = {
     locale: "en_US",
     type: "website",
   },
+  twitter: {
+    card: "summary_large_image",
+    title: "Monocular Microscope Manufacturer & Supplier | Student & Educational Lab Microscope",
+    description: "Manufacturer & supplier of durable Monocular Student Microscopes in India. 45\u00b0 inclined 360\u00b0 rotating head, 40x\u20131000x magnification, quadruple nosepiece, safety stage rack stop, and cordless rechargeable LED illumination.",
+  },
 };
 
 export default function MonocularMicroscopePage() {
   return (
     <main className="w-full bg-gray-50 min-h-screen">
       {/* Schema Markup for Top-Notch SEO Ranking */}
-      <Script id="monocular-microscope-schema" type="application/ld+json" strategy="afterInteractive">
-        {`
+      <script id="monocular-microscope-schema" type="application/ld+json" dangerouslySetInnerHTML={{ __html: `
         {
           "@context": "https://schema.org",
           "@graph": [
@@ -170,8 +173,7 @@ export default function MonocularMicroscopePage() {
             }
           ]
         }
-        `}
-      </Script>
+        ` }} />
 
       {/* Hero Banner Section with Expanded Width */}
       <section className="relative w-full bg-gradient-to-r from-[#001c3d] via-[#002f63] to-[#004e8c] text-white py-14 md:py-20 overflow-hidden shadow-md">

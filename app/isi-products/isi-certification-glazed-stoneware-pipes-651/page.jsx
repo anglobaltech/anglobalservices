@@ -5,7 +5,7 @@ export const revalidate = 86400;
 
 export const metadata = {
   title:
-    "ISI Certification for Glazed Stoneware Pipes & Fittings IS 651 | AN Global Services",
+    "ISI Certification for Glazed Stoneware Pipes & Fittings IS 651",
 
   description:
     "Get ISI Certification for Glazed Stoneware Pipes and Fittings as per IS 651:2007. Expert BIS support for documentation, product testing, factory inspection, and ISI license approval for Indian and foreign manufacturers.",
@@ -52,6 +52,11 @@ export const metadata = {
   alternates: {
     canonical:
       "https://www.anglobalservices.com/isi-products/isi-certification-glazed-stoneware-pipes-651",
+  },
+  twitter: {
+    card: "summary_large_image",
+    title: "ISI Certification for Glazed Stoneware Pipes & Fittings IS 651",
+    description: "Get ISI Certification for Glazed Stoneware Pipes and Fittings as per IS 651:2007. Expert BIS support for documentation, product testing, factory inspection, and ISI license approval for Indian and foreign manufacturers.",
   },
 };
 

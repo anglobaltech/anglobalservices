@@ -815,6 +815,12 @@ export default function Footer() {
                   </Link>
                 </li>
                 <li>
+                  <Link href="/bis-isi-mark-certification" prefetch={false} className="flex items-center gap-2 hover:text-[#0075B6] transition-colors group">
+                    <ChevronRight className="w-4 h-4 text-[#0075B6] group-hover:translate-x-1 transition-transform" strokeWidth={3} />
+                    BIS ISI Mark Certification
+                  </Link>
+                </li>
+                <li>
                   <Link href="/laboratory-equipment-and-setup-services" prefetch={false} className="flex items-center gap-2 hover:text-[#0075B6] transition-colors group">
                     <ChevronRight className="w-4 h-4 text-[#0075B6] group-hover:translate-x-1 transition-transform" strokeWidth={3} />
                     Laboratory Setup

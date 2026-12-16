@@ -3,12 +3,24 @@ import Link from "next/link";
 export const revalidate = 86400;
 
 export const metadata = {
-  title: "Latest Notifications & Updates | AN Global Services",
+  title: "Latest Notifications & Updates",
   description:
     "Stay updated with the latest notifications, regulatory updates, certification announcements, and compliance-related information from AN Global Services.",
-
   alternates: {
     canonical: "https://www.anglobalservices.com/latest-notifications",
+  },
+  openGraph: {
+    title: "Latest Notifications & Updates | AN Global Services",
+    description: "Stay updated with the latest notifications, regulatory updates, certification announcements, and compliance-related information from AN Global Services.",
+    url: "https://www.anglobalservices.com/latest-notifications",
+    siteName: "AN Global Services",
+    locale: "en_IN",
+    type: "website",
+  },
+  twitter: {
+    card: "summary_large_image",
+    title: "Latest Notifications & Updates",
+    description: "Stay updated with the latest notifications, regulatory updates, certification announcements, and compliance-related information from AN Global Services.",
   },
 };
 

@@ -3,12 +3,24 @@ import Link from "next/link";
 
 export const metadata = {
   title:
-    "Laboratory Equipment & Setup – ISI Mark Certification | AN Global Services",
+    "Laboratory Equipment & Setup \u2013 ISI Mark Certification",
   description:
     "AN Global Services provides professional support for Laboratory Equipment & Setup under ISI Mark Certification. We assist with BIS laboratory recognition, compliance with BIS Act provisions, and quality testing requirements for well-equipped laboratories.",
-
   alternates: {
     canonical: "https://www.anglobalservices.com/laboratory-equipment-and-setup-services",
+  },
+  openGraph: {
+    title: "Laboratory Equipment & Setup \u2013 ISI Mark Certification | AN Global Services",
+    description: "AN Global Services provides professional support for Laboratory Equipment & Setup under ISI Mark Certification. We assist with BIS laboratory recognition, compliance with BIS Act provisions, and quality testing requirements for well-equipped laboratories.",
+    url: "https://www.anglobalservices.com/laboratory-equipment-and-setup-services",
+    siteName: "AN Global Services",
+    locale: "en_IN",
+    type: "website",
+  },
+  twitter: {
+    card: "summary_large_image",
+    title: "Laboratory Equipment & Setup \u2013 ISI Mark Certification",
+    description: "AN Global Services provides professional support for Laboratory Equipment & Setup under ISI Mark Certification. We assist with BIS laboratory recognition, compliance with BIS Act provisions, and quality testing requirements for well-equipped laboratories.",
   },
 };
 
@@ -25,7 +37,7 @@ export default function LaboratoryServices() {
         />
         <div className="absolute inset-0 bg-[#0a3d62]/40 flex items-center justify-center">
           <div className="max-w-6xl mx-auto px-4">
-            <h1 className="text-white text-3xl md:text-4xl font-extrabold tracking-wide drop-shadow-[0_4px_4px_rgba(0,0,0,0.9)]">
+            <h1 className="text-white text-center text-3xl md:text-4xl font-extrabold tracking-wide drop-shadow-[0_4px_4px_rgba(0,0,0,0.9)]">
               LABORATORY EQUIPMENT AND SETUP
             </h1>
           </div>

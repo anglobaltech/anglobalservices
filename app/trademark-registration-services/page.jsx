@@ -3,7 +3,7 @@ import Link from "next/link";
 export const revalidate = 86400
 
 export const metadata = {
-  title: "Trademark Registration in India | AN Global Services",
+  title: "Trademark Registration in India",
   description:
     "Apply for trademark registration in India with expert legal support. Online trademark search, filing, objection handling, journal publication and registration certificate by AN Global Services.",
 
@@ -27,6 +27,19 @@ export const metadata = {
   },
 
   authors: [{ name: "AN Global Services" }],
+  openGraph: {
+    title: "Trademark Registration in India | AN Global Services",
+    description: "Apply for trademark registration in India with expert legal support. Online trademark search, filing, objection handling, journal publication and registration certificate by AN Global Services.",
+    url: "https://www.anglobalservices.com/trademark-registration-services",
+    siteName: "AN Global Services",
+    locale: "en_IN",
+    type: "website",
+  },
+  twitter: {
+    card: "summary_large_image",
+    title: "Trademark Registration in India",
+    description: "Apply for trademark registration in India with expert legal support. Online trademark search, filing, objection handling, journal publication and registration certificate by AN Global Services.",
+  },
 };
 
 export default function TrademarkPage() {
@@ -42,7 +55,7 @@ export default function TrademarkPage() {
         />
         <div className="absolute inset-0 bg-[#0a3d62]/40 flex items-center justify-center">
           <div className="max-w-6xl mx-auto px-4">
-            <h1 className="text-white text-3xl md:text-4xl font-extrabold tracking-wide drop-shadow-[0_4px_4px_rgba(0,0,0,0.9)]">
+            <h1 className="text-white text-center text-3xl md:text-4xl font-extrabold tracking-wide drop-shadow-[0_4px_4px_rgba(0,0,0,0.9)]">
               TRADEMARK REGISTRATION SERVICES
             </h1>
           </div>

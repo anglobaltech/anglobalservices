@@ -1,11 +1,10 @@
 import Image from "next/image";
 import Link from "next/link";
-import Script from "next/script";
 import { CheckCircle2, ShieldCheck, ArrowRight, Sparkles } from "lucide-react";
 import MoistureMeterBreadcrumbs from "@/components/MoistureMeterBreadcrumbs";
 
 export const metadata = {
-  title: "Grain Moisture Meter Manufacturer & Supplier | Digital Multi-Grain Moisture Tester | AN Global Services",
+  title: "Grain Moisture Meter Manufacturer & Supplier | Digital Multi-Grain Moisture Tester",
   description:
     "Leading manufacturer, supplier & exporter of high-precision Digital Grain Moisture Meters in India. Features instant non-destructive capacitance testing, automatic temperature compensation (ATC), wide 3.0%–35.0% moisture range, ±0.5% accuracy, 0.1% readability, top funnel sample cup, and multi-grain pre-calibrations for wheat, paddy, rice, maize, barley & pulses. Certified by AN Global Services for FCI, mandi procurement, silos & seed laboratories.",
   keywords: [
@@ -65,14 +64,18 @@ export const metadata = {
     locale: "en_US",
     type: "website",
   },
+  twitter: {
+    card: "summary_large_image",
+    title: "Grain Moisture Meter Manufacturer & Supplier | Digital Multi-Grain Moisture Tester",
+    description: "Leading manufacturer, supplier & exporter of high-precision Digital Grain Moisture Meters in India. Features instant non-destructive capacitance testing, automatic temperature compensation (ATC), wide 3.0%\u201335.0% moisture range, \u00b10.5% accuracy, 0.1% readability, top funnel sample cup, and multi-grain pre-calibrations for wheat, paddy, rice, maize, barley & pulses. Certified by AN Global Services for FCI, mandi procurement, silos & seed laboratories.",
+  },
 };
 
 export default function GrainMoistureMeterPage() {
   return (
     <main className="w-full bg-gray-50 min-h-screen">
       {/* Schema Markup for Top-Notch SEO Ranking */}
-      <Script id="grain-moisture-meter-schema" type="application/ld+json" strategy="afterInteractive">
-        {`
+      <script id="grain-moisture-meter-schema" type="application/ld+json" dangerouslySetInnerHTML={{ __html: `
         {
           "@context": "https://schema.org",
           "@graph": [
@@ -209,8 +212,7 @@ export default function GrainMoistureMeterPage() {
             }
           ]
         }
-        `}
-      </Script>
+        ` }} />
 
       {/* Hero Banner Section */}
       <section className="relative w-full bg-gradient-to-r from-[#001c3d] via-[#002f63] to-[#004e8c] text-white py-14 md:py-20 overflow-hidden shadow-md">

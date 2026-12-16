@@ -5,7 +5,7 @@ export const revalidate = 86400
 
 export const metadata = {
     title:
-        "ISI Certification for Work Chairs IS 17631:2022 | AN Global Services",
+        "ISI Certification for Work Chairs IS 17631:2022",
 
     description:
         "Get ISI Certification for Furniture – Work Chairs as per IS 17631:2022. Expert BIS support for documentation, product testing, factory inspection, and ISI license approval for Indian manufacturers under Scheme-I.",
@@ -52,6 +52,11 @@ export const metadata = {
         canonical:
             "https://www.anglobalservices.com/isi-products/isi-certification-office-work-chair-17631",
     },
+  twitter: {
+    card: "summary_large_image",
+    title: "ISI Certification for Work Chairs IS 17631:2022",
+    description: "Get ISI Certification for Furniture \u2013 Work Chairs as per IS 17631:2022. Expert BIS support for documentation, product testing, factory inspection, and ISI license approval for Indian manufacturers under Scheme-I.",
+  },
 };
 
 export default function WorkChair() {

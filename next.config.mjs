@@ -69,7 +69,7 @@ const nextConfig = {
       },
       {
         source: "/blogs/bis-isi-mark-product-certification-guide",
-        destination: "blogs/bis-isi-mark-product-certificate-guide",
+        destination: "/blogs/bis-isi-mark-product-certificate-guide",
         permanent: true, 
       },
       {
@@ -166,7 +166,7 @@ const nextConfig = {
         headers: [
           {
             key: "Cache-Control",
-            value: "public, max-age=86400, stale-while-revalidate=604800",
+            value: "public, max-age=604800, stale-while-revalidate=2592000",
           },
         ],
       },
