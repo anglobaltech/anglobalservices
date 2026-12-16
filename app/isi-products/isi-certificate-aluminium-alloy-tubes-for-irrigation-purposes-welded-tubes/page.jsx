@@ -73,6 +73,7 @@ export default function AluminiumAlloyTubesForIrrigation() {
               height={300}
               className="w-full h-auto object-cover"
               priority
+          fetchPriority="high"
             />
           </div>
 

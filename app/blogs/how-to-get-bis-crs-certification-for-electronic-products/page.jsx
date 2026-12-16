@@ -76,6 +76,7 @@ export default function BISISIPage() {
             alt="BIS CRS Registration for Electronic Products in India"
             fill
             priority
+          fetchPriority="high"
             className="object-cover"
           />
         </div>

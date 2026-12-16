@@ -119,6 +119,7 @@ export default function FurnitureISI() {
           alt="BIS ISI Certification Service"
           fill
           priority
+          fetchPriority="high"
           className="object-cover object-center"
         />
         <div className="absolute inset-0 bg-[#0a3d62]/40" />
@@ -137,7 +138,6 @@ export default function FurnitureISI() {
                 width={420}
                 height={520}
                 className="w-full h-auto object-cover"
-                priority
               />
             </div>
           </div>

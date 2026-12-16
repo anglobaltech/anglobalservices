@@ -78,6 +78,7 @@ export default function CalibrationCertificatePage() {
           alt="Calibration Certificate Services"
           fill
           priority
+          fetchPriority="high"
           className="object-cover object-center"
         />
         <div className="absolute inset-0 bg-[#0a3d62]/40" />
@@ -96,7 +97,6 @@ export default function CalibrationCertificatePage() {
                 width={800}
                 height={800}
                 className="w-full h-auto object-contain"
-                priority
               />
             </div>
           </div>

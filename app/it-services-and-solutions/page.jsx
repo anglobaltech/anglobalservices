@@ -240,6 +240,7 @@ export default function ITServicesPage() {
             alt="IT Services and Solutions — Professional Website Development and CRM Development Company in India"
             fill
             priority
+          fetchPriority="high"
             className="object-cover"
           />
           <div className="absolute inset-0 bg-[#041029]/80 sm:bg-transparent sm:bg-gradient-to-r sm:from-[#041029] sm:via-[#041029]/80 sm:to-transparent" />

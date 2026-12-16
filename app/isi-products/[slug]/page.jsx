@@ -144,6 +144,7 @@ export default async function DynamicProductPage({ params }) {
               height={320}
               className="w-full h-auto object-cover"
               priority
+          fetchPriority="high"
               unoptimized 
             />
           </div>

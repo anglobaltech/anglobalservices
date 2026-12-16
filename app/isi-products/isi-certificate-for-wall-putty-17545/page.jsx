@@ -78,6 +78,7 @@ export default function WallPutty() {
               height={320}
               className="w-full h-auto object-cover"
               priority
+          fetchPriority="high"
             />
           </div>
 

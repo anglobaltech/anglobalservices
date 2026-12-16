@@ -142,6 +142,7 @@ export default function BISPage() {
           alt="BIS Certification Service India"
           fill
           priority
+          fetchPriority="high"
           className="object-cover"
         />
         <div className="absolute inset-0 bg-[#0a3d62]/40 flex items-center justify-center">

@@ -74,6 +74,7 @@ export default function BISISIPage() {
             alt="BIS ISI Certificate India"
             fill
             priority
+          fetchPriority="high"
             className="object-cover"
           />
         </div>
