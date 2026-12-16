@@ -900,7 +900,8 @@ export default function Footer() {
               </h3>
               <div className="w-full h-48 rounded-xl overflow-hidden mb-6 shadow-xl border-[3px] border-white">
                 <iframe
-                  src="https://www.google.com/maps?q=NPX%20Tower%20Noida&output=embed"
+                  title="AN Global Services - Urbtech NPX Sector 153 Noida"
+                  src="https://www.google.com/maps?q=AN%20Global%20Services%2C%20S-63%2C%207th%20Floor%2C%20Urbtech%20NPX%2C%20Sector%20153%2C%20Noida%2C%20Uttar%20Pradesh%20201310&output=embed"
                   width="100%"
                   height="100%"
                   loading="lazy"
