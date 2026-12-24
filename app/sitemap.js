@@ -124,7 +124,6 @@ export default async function sitemap() {
     "isi-products/isi-certification-for-marine-plywood",
     "isi-products/isi-certification-for-non-pressure-upvc-pipes-15328",
     "isi-products/isi-certification-for-respiratory-protective-devices-filtering-half-masks-9473",
-    "isi-products/isi-certification-for-steel-pipes-for-water-sewage-3589",
     "isi-products/isi-certification-for-steel-tubes-tubulars-part-1-1239",
     "isi-products/isi-certification-for-surgical-face-masks-16289",
     "isi-products/isi-certification-for-upvc-pipes-for-soil-and-waste-discharge-13592",

@@ -611,14 +611,16 @@ export default function Hero() {
           {extendedHeroSlides.map((slide, idx) => (
             <div key={idx} className="w-full shrink-0 relative h-[470px] sm:h-[358px] md:h-auto md:aspect-[2.25]">
 
-              {/* IMAGE - absolute, fills container perfectly */}
-              <img
+              {/* IMAGE - absolute, fills container perfectly; Slide 0 uses priority for SSR preload */}
+              <Image
                 src={slide.image}
                 alt={typeof slide.headingMain === "string" ? slide.headingMain : "AN Global Services"}
+                fill
+                sizes="100vw"
+                priority={idx === 0}
                 fetchPriority={idx === 0 ? "high" : "low"}
                 loading={idx === 0 ? "eager" : "lazy"}
-                decoding={idx === 0 ? "sync" : "async"}
-                className="absolute inset-0 w-full h-full object-cover object-left sm:object-center"
+                className="object-cover object-left sm:object-center"
               />
               {/* Subtle overlay to enhance text contrast over the graphic */}
               <div className="absolute inset-0 bg-black/10 z-[1]"></div>

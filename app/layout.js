@@ -2,6 +2,8 @@ import "./globals.css";
 
 import Script from "next/script";
 import SiteShell from "@/components/SiteShell";
+import TopBar from "@/components/TopBar";
+import Header from "@/components/Header";
 
 export const revalidate = 86400;
 
@@ -18,6 +20,12 @@ export const metadata = {
     "AN Global Services offers BIS (ISI Mark) certification, CRS registration for electronics, FMCS certification, NABL certification, WPC approval, EPR registration, GEM registration, and calibration services with complete compliance support across India.",
 
   applicationName: "AN Global Services",
+
+  icons: {
+    icon: [{ url: "/favicon-3.png", type: "image/png", sizes: "192x192" }],
+    shortcut: "/favicon-3.png",
+    apple: "/favicon-3.png",
+  },
 
   openGraph: {
     title: "BIS Certification Consultants | ISI Mark, FMCS, CRS & Calibration",
@@ -41,13 +49,14 @@ export default function RootLayout({ children }) {
   return (
     <html lang="en">
       <head>
+        <link rel="dns-prefetch" href="https://www.googletagmanager.com" />
         {/* Google Tag (GA4 + Ads) */}
         <Script
           src={`https://www.googletagmanager.com/gtag/js?id=${process.env.NEXT_PUBLIC_GA_TRACKING_ID}`}
-          strategy="afterInteractive"
+          strategy="lazyOnload"
         />
 
-        <Script id="google-analytics" strategy="afterInteractive">
+        <Script id="google-analytics" strategy="lazyOnload">
           {`
       window.dataLayer = window.dataLayer || [];
       function gtag(){dataLayer.push(arguments);}
@@ -86,7 +95,9 @@ export default function RootLayout({ children }) {
         />
       </head>
       <body className="antialiased">
-        <SiteShell>{children}</SiteShell>
+        <SiteShell topBar={<TopBar />} header={<Header />}>
+          {children}
+        </SiteShell>
       </body>
     </html>
   );
