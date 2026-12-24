@@ -315,7 +315,7 @@ Equipping engineering graduates with practical hands-on industrial laboratory ex
 Direct access to our published ISI mark compliance guides by standard:
 - Steel Wire Ropes (IS 2266): https://www.anglobalservices.com/isi-products/bis-isi-certification-steel-wire-ropes-general-engineering-purposes-is-2266
 - Steel Tubes & Tubulars (IS 1239): https://www.anglobalservices.com/isi-products/isi-certification-for-steel-tubes-tubulars-part-1-1239
-- Steel Pipes for Water & Sewage (IS 3589): https://www.anglobalservices.com/isi-products/isi-certification-for-steel-pipes-for-water-sewage-3589
+- Steel Pipes for Water & Sewage (IS 3589): https://www.anglobalservices.com/isi-products/bis-isi-certification-steel-pipes-water-sewage-168-3-to-2540-mm-outside-diameter-is-3589
 - Stainless Steel Butt Hinges: https://www.anglobalservices.com/isi-products/isi-certificate-stainless-steel-butt-hinges
 - CPVC Pipes for Potable Water (IS 15778): https://www.anglobalservices.com/isi-products/isi-certification-for-cpvc-pipes-for-potable-hot-and-cold-water-distribution-supplies-15778
 - UPVC Pipes for Water Supplies (IS 4985): https://www.anglobalservices.com/isi-products/isi-certification-for-upvc-pipes-for-water-supplies-4985

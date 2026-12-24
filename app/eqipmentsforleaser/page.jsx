@@ -121,6 +121,7 @@ export default function LaserSolderingMachine() {
               width={420}
               height={280}
               className="object-contain"
+          loading="eager"
             />
           </div>
 

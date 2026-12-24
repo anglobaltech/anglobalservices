@@ -316,7 +316,7 @@ export default function BISLandingPage() {
           <div className="max-w-7xl mx-auto flex items-center justify-between">
             <div className="flex items-center gap-3">
               <img
-                src="/company-logo.png"
+                src="/logo-for-christmas.png"
                 alt="AN Global Services"
                 className="h-14 w-auto"
               />

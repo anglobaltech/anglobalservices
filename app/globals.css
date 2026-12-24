@@ -159,6 +159,11 @@ body.ads-page .layout-item {
   display: none !important;
 }
 
+.layout-footer {
+  content-visibility: auto;
+  contain-intrinsic-size: auto 700px;
+}
+
 /* =========================================
    PREMIUM RESPONSIVE SCROLLBARS
    ========================================= */

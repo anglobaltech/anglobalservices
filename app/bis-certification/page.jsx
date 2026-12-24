@@ -169,6 +169,7 @@ export default function BISPage() {
               width={800}
               height={800}
               className="w-full h-auto"
+          loading="eager"
             />
           </div>
         </div>
