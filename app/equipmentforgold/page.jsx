@@ -52,6 +52,7 @@ export default function GoldTestingEquipmentPage() {
               width={420}
               height={520}
               className="object-cover w-full"
+          loading="eager"
             />
           </div>
 

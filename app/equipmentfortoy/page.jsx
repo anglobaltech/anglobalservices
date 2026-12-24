@@ -140,6 +140,7 @@ export default function ToysTestingEquipment() {
               alt="Toys Testing Laboratory"
               fill
               className="object-cover"
+          loading="eager"
             />
           </div>
 

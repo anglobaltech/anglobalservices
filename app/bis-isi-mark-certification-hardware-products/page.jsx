@@ -131,6 +131,7 @@ export default function  HardwareISIPage() {
               width={420}
               height={520}
               className="w-full h-auto object-cover"
+          loading="eager"
             />
           </div>
 

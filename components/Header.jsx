@@ -8,7 +8,7 @@ export default function Header() {
         <Link href="/" prefetch={false} className="cursor-pointer">
           <div className="flex items-center gap-2 lg:gap-3 h-full">
             <Image
-              src="/company-logo.png"
+              src="/logo-for-christmas.png"
               alt="AN Global Services Logo"
               width={280}
               height={64}

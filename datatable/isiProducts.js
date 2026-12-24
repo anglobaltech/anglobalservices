@@ -31,7 +31,6 @@ export const isiProductsList = [
     { sNo: 33, isNo: "IS 710", name: "Marine Plywood", slug: "isi-certification-for-marine-plywood" },
     { sNo: 34, isNo: "IS 15328", name: "Non-Pressure UPVC Pipes", slug: "isi-certification-for-non-pressure-upvc-pipes-15328" },
     { sNo: 35, isNo: "IS 9473", name: "Respiratory Protective Devices (Masks)", slug: "isi-certification-for-respiratory-protective-devices-filtering-half-masks-9473" },
-    { sNo: 36, isNo: "IS 3589", name: "Steel Pipes for Water and Sewage", slug: "isi-certification-for-steel-pipes-for-water-sewage-3589" },
     { sNo: 37, isNo: "IS 1239 : Part 1", name: "Steel Tubes and Tubulars", slug: "isi-certification-for-steel-tubes-tubulars-part-1-1239" },
     { sNo: 38, isNo: "IS 16289", name: "Surgical Face Masks", slug: "isi-certification-for-surgical-face-masks-16289" },
     { sNo: 39, isNo: "IS 13592", name: "UPVC Pipes for Soil and Waste", slug: "isi-certification-for-upvc-pipes-for-soil-and-waste-discharge-13592" },

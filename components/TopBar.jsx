@@ -1,6 +1,6 @@
-"use client";
 import Image from "next/image";
-import { Phone, MapPin } from "lucide-react";
+import Link from "next/link";
+import { MapPin } from "lucide-react";
 
 const news = [
   "UPCOMING QCO ON TEXTILE GOODS BY MINISTRY OF TEXTILE",
@@ -42,13 +42,14 @@ export default function TopBar() {
 
         <div className="hidden md:flex items-center gap-4 whitespace-nowrap">
           {/* Contact Text */}
-          <a
+          <Link
             href="/contact-us"
+            prefetch={false}
             className="flex items-center gap-1 text-gray-700 hover:text-blue-600 transition"
           >
             <MapPin className="w-4 h-4 text-black text-xs" />
             Contact
-          </a>
+          </Link>
         </div>
       </div>
     </div>

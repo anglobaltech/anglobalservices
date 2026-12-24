@@ -112,6 +112,11 @@ const nextConfig = {
         destination: "/isi-products/bis-isi-certification-steel-wire-ropes-general-engineering-purposes-is-2266",
         permanent: true,
       },
+      {
+        source: "/isi-products/isi-certification-for-steel-pipes-for-water-sewage-3589",
+        destination: "/isi-products/bis-isi-certification-steel-pipes-water-sewage-168-3-to-2540-mm-outside-diameter-is-3589",
+        permanent: true,
+      },
        {
         source: "/bis-isi-mark-certification-electronics-products",
         destination: "/bis-isi-mark-certification-electrical-electronics-products",

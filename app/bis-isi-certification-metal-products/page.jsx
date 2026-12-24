@@ -70,7 +70,7 @@ const products = [
     id: 2,
     name: "Steel Pipes for Water Supply",
     standard: "IS 3589",
-    link: "/isi-products/isi-certification-for-steel-pipes-for-water-sewage-3589",
+    link: "/isi-products/bis-isi-certification-steel-pipes-water-sewage-168-3-to-2540-mm-outside-diameter-is-3589",
   },
   {
     id: 3,
@@ -186,6 +186,7 @@ export default function ISIMetalProductsPage() {
               width={500}
               height={500}
               className="w-full h-auto"
+          loading="eager"
             />
           </div>
         </div>
