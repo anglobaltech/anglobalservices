@@ -730,10 +730,11 @@ export default function Footer() {
             {/* Column 1: Contact Info */}
             <div className="flex flex-col h-full">
               <Image
-                src="/logo-for-christmas.png"
+                src="/logo-for-newyear.gif"
                 alt="AN Global Services"
                 width={260}
                 height={80}
+                unoptimized
                 className="mb-2 object-contain mix-blend-multiply"
               />
               <p className="text-[13px] font-bold text-[#032b4d] mb-8 tracking-wide mt-2 drop-shadow-[0_0_5px_rgba(255,255,255,0.8)]">
