@@ -21,12 +21,6 @@ export const metadata = {
 
   applicationName: "AN Global Services",
 
-  icons: {
-    icon: [{ url: "/favicon-3.png", type: "image/png", sizes: "192x192" }],
-    shortcut: "/favicon-3.png",
-    apple: "/favicon-3.png",
-  },
-
   openGraph: {
     title: "BIS Certification Consultants | ISI Mark, FMCS, CRS & Calibration",
     description:
