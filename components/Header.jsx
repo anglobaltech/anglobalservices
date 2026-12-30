@@ -8,11 +8,12 @@ export default function Header() {
         <Link href="/" prefetch={false} className="cursor-pointer">
           <div className="flex items-center gap-2 lg:gap-3 h-full">
             <Image
-              src="/logo-for-christmas.png"
+              src="/logo-for-newyear.gif"
               alt="AN Global Services Logo"
               width={280}
               height={64}
               loading="eager"
+              unoptimized
               className="h-10 md:h-12 lg:h-16 w-auto object-contain cursor-pointer transition-transform duration-300 hover:scale-105"
             />
           </div>

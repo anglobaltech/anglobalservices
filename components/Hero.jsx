@@ -18,7 +18,7 @@ const slides = ["/dash-image1-2.webp", "/dash-image2-2.webp", "/dash-image3-2.we
 
 const heroSlidesData = [
   {
-    image: "/dash-image-bis-isi-certification-1-1.webp",
+    image: "/dash-image-bis-isi-certification-1-1.webp?v=hd",
     headingMain: "BIS, ISI & FMCS Certification",
     headingSub: "CRS & Approval Services",
     containerClass: "w-full sm:w-[65%] md:w-[60%] lg:w-[55%] xl:w-full xl:max-w-3xl",
@@ -29,7 +29,7 @@ const heroSlidesData = [
     )
   },
   {
-    image: "/dash-image-hallmarking-2.webp",
+    image: "/dash-image-hallmarking-2.webp?v=hd",
     headingMain: "BIS Gold & Silver Hallmarking",
     headingSub: "Center Setup & Registration",
     exploreLink: "https://www.anglobalservices.com/hallmarking",
@@ -41,7 +41,7 @@ const heroSlidesData = [
     )
   },
   {
-    image: "/dash-image-food-ingredients-3.webp",
+    image: "/dash-image-food-ingredients-3.webp?v=hd",
     headingMain: "Premium Food Ingredients",
     headingSub: "Global Import & Export Solutions",
     exploreLink: "https://www.anglobalservices.com/food-ingredients",
